@@ -2,6 +2,7 @@
 import copy
 import gzip
 import json
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -23,7 +24,9 @@ SOURCE_BY_SUFFIX = {
 
 PAST_HOURS = 8
 FUTURE_DAYS = 3
-USER_AGENT = "uhf-favorites-epg/1.0"
+USER_AGENT = "uhf-favorites-epg/1.1"
+DOWNLOAD_TIMEOUT = 300
+MAX_ATTEMPTS = 3
 
 
 def load_ids():
@@ -49,26 +52,71 @@ def parse_xmltv_time(value):
     return None
 
 
-def fetch_relevant(url, wanted_ids, window_start, window_end):
+def output_id_for(source_id, wanted_ids):
+    """Match exact XMLTV IDs, or the preferred @East feed for a base ID."""
+    if source_id in wanted_ids:
+        return source_id
+    if source_id.endswith("@East"):
+        base = source_id[:-5]
+        if base in wanted_ids:
+            return base
+    return None
+
+
+def fetch_relevant_once(url, wanted_ids, window_start, window_end):
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     channels = []
     programmes = []
-    with urllib.request.urlopen(req, timeout=180) as response:
+
+    with urllib.request.urlopen(req, timeout=DOWNLOAD_TIMEOUT) as response:
         with gzip.GzipFile(fileobj=response) as stream:
             for _, elem in ET.iterparse(stream, events=("end",)):
                 if elem.tag == "channel":
-                    if elem.get("id") in wanted_ids:
-                        channels.append(copy.deepcopy(elem))
+                    source_id = elem.get("id", "")
+                    out_id = output_id_for(source_id, wanted_ids)
+                    if out_id:
+                        item = copy.deepcopy(elem)
+                        item.set("id", out_id)
+                        channels.append(item)
                     elem.clear()
+
                 elif elem.tag == "programme":
-                    if elem.get("channel") in wanted_ids:
+                    source_id = elem.get("channel", "")
+                    out_id = output_id_for(source_id, wanted_ids)
+                    if out_id:
                         start = parse_xmltv_time(elem.get("start"))
                         stop = parse_xmltv_time(elem.get("stop"))
-                        in_window = start is None or stop is None or (stop >= window_start and start <= window_end)
+                        in_window = (
+                            start is None
+                            or stop is None
+                            or (stop >= window_start and start <= window_end)
+                        )
                         if in_window:
-                            programmes.append(copy.deepcopy(elem))
+                            item = copy.deepcopy(elem)
+                            item.set("channel", out_id)
+                            programmes.append(item)
                     elem.clear()
+
     return channels, programmes
+
+
+def fetch_relevant(url, wanted_ids, window_start, window_end):
+    last_error = None
+    for attempt in range(1, MAX_ATTEMPTS + 1):
+        try:
+            return fetch_relevant_once(url, wanted_ids, window_start, window_end)
+        except Exception as exc:
+            last_error = exc
+            if attempt == MAX_ATTEMPTS:
+                break
+            delay = 10 * attempt
+            print(
+                f"Download/parse attempt {attempt}/{MAX_ATTEMPTS} failed for {url}: "
+                f"{exc}. Retrying in {delay}s...",
+                flush=True,
+            )
+            time.sleep(delay)
+    raise last_error
 
 
 def main():
@@ -87,23 +135,28 @@ def main():
     per_source = {}
 
     for suffix in suffixes:
-        source_ids = {cid for cid in wanted if cid.lower().endswith('.' + suffix)}
+        source_ids = {cid for cid in wanted if cid.lower().endswith("." + suffix)}
         url = SOURCE_BY_SUFFIX[suffix]
         channels, shows = fetch_relevant(url, source_ids, window_start, window_end)
+
         for channel in channels:
             found_channels[channel.get("id")] = channel
+
         programmes.extend(shows)
         per_source[suffix] = {
             "requested_channels": len(source_ids),
-            "found_channels": len({c.get('id') for c in channels}),
+            "found_channels": len({c.get("id") for c in channels}),
             "programmes": len(shows),
             "source": url,
         }
 
-    tv = ET.Element("tv", {
-        "generator-info-name": "UHF Favorites EPG Filter",
-        "generator-info-url": "https://iptv-epg.org/",
-    })
+    tv = ET.Element(
+        "tv",
+        {
+            "generator-info-name": "UHF Favorites EPG Filter",
+            "generator-info-url": "https://iptv-epg.org/",
+        },
+    )
 
     for channel_id in sorted(found_channels):
         tv.append(found_channels[channel_id])
