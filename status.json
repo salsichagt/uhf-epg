@@ -1,15 +1,15 @@
 {
-  "updated_utc": "2026-12-06T21:57:15.543714+00:00",
-  "requested_unique_channels": 90,
-  "found_channels": 89,
+  "updated_utc": "2026-12-06T22:17:59.042388+00:00",
+  "requested_unique_channels": 91,
+  "found_channels": 90,
   "missing_channels": [
     "ShowtimeFamilyZone.us"
   ],
-  "programmes": 6812,
-  "window_start_utc": "2026-12-06T13:57:15.543714+00:00",
-  "window_end_utc": "2026-12-09T21:57:15.543714+00:00",
-  "epg_xml_bytes": 5811106,
-  "epg_gz_bytes": 1910180,
+  "programmes": 6918,
+  "window_start_utc": "2026-12-06T14:17:59.042388+00:00",
+  "window_end_utc": "2026-12-09T22:17:59.042388+00:00",
+  "epg_xml_bytes": 5885350,
+  "epg_gz_bytes": 1923626,
   "sources": {
     "au": {
       "requested_channels": 2,
@@ -26,19 +26,19 @@
     "mx": {
       "requested_channels": 1,
       "found_channels": 1,
-      "programmes": 173,
+      "programmes": 174,
       "source": "https://iptv-epg.org/files/epg-mx.xml.gz"
     },
     "uk": {
       "requested_channels": 23,
       "found_channels": 23,
-      "programmes": 1628,
+      "programmes": 1629,
       "source": "https://iptv-epg.org/files/epg-gb.xml.gz"
     },
     "us": {
-      "requested_channels": 63,
-      "found_channels": 62,
-      "programmes": 4820,
+      "requested_channels": 64,
+      "found_channels": 63,
+      "programmes": 4924,
       "source": "https://iptv-epg.org/files/epg-us.xml.gz"
     }
   }

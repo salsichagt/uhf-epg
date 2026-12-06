@@ -36,6 +36,10 @@
     <display-name>US - CBS WTVY Dothan AL</display-name>
     <icon src="https://iptv-epg.org/images/1Hwqpa_0yhbzt7hoFUsvgaC0ZrLAcy9eJNxQ-h--NpeTV-vDAcbnMgtFXasmAvLMeCSASv-Imgjw53vucXIL5Dk8oAW1pGQDs4Hjsls" />
   </channel>
+  <channel id="CBSWWL.us">
+    <display-name>US - CBS WWL New Orleans LA</display-name>
+    <icon src="https://iptv-epg.org/images/f2Hk_WZsD_rBaFqwdIVeC-zXZUIXM1VrgwUDQfqCPKnCl1SlaXcPSah2efjv0rQJN4jOgq4rNOdc0PSOAXPIBN1nqC6mxE9FwGgn8A" />
+  </channel>
   <channel id="CBSWest_KCBS.us">
     <display-name>US - CBS West KCBS</display-name>
     <icon src="https://iptv-epg.org/images/jquXIYkHajx8IymTApEC_wOWWLfbtUHCr0cms3y719BPfIO29Az_Pcb14jaO6nggkcfihSf9otDAA841m9AV-kuzbQu9I8_xW-hcha0xfYgd0Q" />
@@ -356,39 +360,6 @@
     <display-name>US - USA Network</display-name>
     <icon src="https://iptv-epg.org/images/LG1yQ6aw7ksxqOwVimD8GRb-gXJ4lwWa8IADHj4jw3PepT0lN6bAjNInKeV0dSB4JqIYpmcOXszxE6dD8mI9bffEl0nMpxYMq5RUxaFJ8IY" />
   </channel>
-  <programme start="20261206100000 +0000" stop="20261206140000 +0000" channel="TNTSportsUltimate.uk">
-    <category lang="en">Entertainment</category>
-    <desc lang="en">This is TNT Sports Ultimate; the home of the Champions League, Europa League, Premier League and Gallagher Premiership in stunning 4K.</desc>
-    <icon src="https://iptv-epg.org/images/evPSeQA3oSQ4JSM80YlKk4X0bb8Bd-i9b4XnVcGjxr9KG6lH29o_TmrE_FWNiFN6MKSaDpBn5Kr0dRjzq3L70Dq-g5cPyo8BBKvsR8Cm-mtxtR81AZ8xb4NsV4HvS-2M7iDYYpZsiQvhOu7VVuRI0z75bKR8-cwCvgSkL-81mOysYWx2ddfThhEfV3NoKzbkC9Ha9zwCmdC3thzk2iv2EjVpXqDEwHBZLU1FCou9N1c4PIJxffCJNF74adXoJZ4giqI0n0SkQu_hzicTPDd2s82m_Zp_9gY1StJIhBJJqPyHmj7sm7uxuQ5IFsf-hjg1R7ldhT6bSU9rEO0U6yQlZUw" />
-    <title lang="en">This is TNT Sports Ultimate</title>
-  </programme>
-  <programme start="20261206110000 +0000" stop="20261206140000 +0000" channel="ESPNU.us">
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Series</category>
-    <desc lang="en">American Conference Championship: North Texas at Texas-San Antonio
-The UTSA Roadrunners (10-2, 7-1 American) host the North Texas Mean Green (8-4, 6-2 American) in the 2026 American Football Championship at the Alamodome. UTSA previously defeated North Texas 35-16 in the Homecoming game at the Alamodome on Nov. 14.</desc>
-    <icon src="https://iptv-epg.org/images/cp9AdfgXCFiIcELYq5Ypn0pzWcqhv2Ed2v8LjuRG0_aITyx6ta9pX7XpmRj8KhVJDfLysJdaMRQQnAp1mXBR-k1VFZyCB44Tr_6KvN_0kAo" />
-    <previously-shown />
-    <title lang="en">College Football</title>
-  </programme>
-  <programme start="20261206113000 +0000" stop="20261206140000 +0000" channel="FOXWJBK.us">
-    <category lang="en">News</category>
-    <desc lang="en">News coverage to start the day.</desc>
-    <icon src="https://iptv-epg.org/images/yqDW1vubSZ0zrCxVtq4A16yYcHIKtuGJa0mScCE1hov3qQTOenrn4qO7Kovqn5D6B6Timpoo1cDqo6LywSWmMtySMczDDJ4ytsvCiVQcyY0" />
-    <title lang="en">FOX2 News Weekend</title>
-    <new />
-  </programme>
-  <programme start="20261206113000 +0000" stop="20261206140000 +0000" channel="SNY.us">
-    <category lang="en">Sports</category>
-    <category lang="en">Hockey</category>
-    <category lang="en">Series</category>
-    <desc lang="en">Cornell at St. Lawrence
-From the Appleton Arena in Canton, N.Y.</desc>
-    <icon src="https://iptv-epg.org/images/b9Or087HZBs_3UXr2iaUUlQP-KLewMIOaYArnZ68OI38CJeys_RQiJV1qUxnQpEke1BBiAtLSV7cndOgo5rWNozMugA830iiy9pnfwcQjPQ" />
-    <previously-shown />
-    <title lang="en">Women's College Hockey</title>
-  </programme>
   <programme start="20261206113000 +0000" stop="20261206143000 +0000" channel="SkySportsFootball.uk">
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
@@ -398,32 +369,6 @@ Scrapping at the foot of the Sky Bet Championship table, Burnley and Preston col
     <icon src="https://iptv-epg.org/images/6eRttl4XPEW4pLGqr4eEHEa2mSelyJBp0YzNoos6jE6JveSJxa87jPlaUc4MiL7QjEqzyp5HKKh43fKrc6hG4Grpz769-hGMqQP44a8E6CsBMAV_xGM2SJ9BA8YBhNFbGpOtpCQgJuz2cyA9Jey6_aB6ggVqv8y2pjMa61TPHv58EgYGFKQQI9oOuj-2MSn98jY79_n8cIb1-2_XI7prWq6w6x_LeTq-uZwNZ6Se-W2hysSAJR8xj3xhh3Wl2ek3b6XOewxxDNKh5mqzr8WozDVpMEnm9_XVyEINVydCSPZbYIlyN7EBlKfcPvh_zcVXUOiUlMg-" />
     <title lang="en">EFL Championship</title>
     <live />
-  </programme>
-  <programme start="20261206114500 +0000" stop="20261206141500 +0000" channel="AMC.us">
-    <category lang="en">Comedy</category>
-    <category lang="en">Holiday</category>
-    <category lang="en">Movie</category>
-    <credits>
-      <director>David Dobkin</director>
-      <producer>Joel Silver</producer>
-      <producer>David Dobkin</producer>
-      <actor>Vince Vaughn</actor>
-      <actor>Paul Giamatti</actor>
-      <actor>Miranda Richardson</actor>
-      <actor>John Higgins</actor>
-      <actor>Rachel Weisz</actor>
-      <actor>Kevin Spacey</actor>
-      <actor>Elizabeth Banks</actor>
-      <actor>Kathy Bates</actor>
-      <actor>Trevor Peacock</actor>
-      <actor>Ludacris</actor>
-      <actor>Rio Hackford</actor>
-      <actor>Bobb'e Thompson</actor>
-    </credits>
-    <date>2007</date>
-    <desc lang="en">The yuletide season brings headaches for Santa Claus, who bails his ne'er-do-well brother Fred out of trouble and puts him to work in his factory.</desc>
-    <icon src="https://iptv-epg.org/images/OCKtVbzf9_QJtijfhf9Q24OIOKq-d_tffBXPzdz7VTXddb2M-7WhvqWJR4pU-vxQn2re-EYBemnHshZapF5CsWRe7I0YmXJEbXb4Jhwd10g" />
-    <title lang="en">Fred Claus</title>
   </programme>
   <programme start="20261206114500 +0000" stop="20261206143000 +0000" channel="SundanceTV.us">
     <category lang="en">Western</category>
@@ -472,14 +417,6 @@ Scrapping at the foot of the Sky Bet Championship table, Burnley and Preston col
     <icon src="https://iptv-epg.org/images/BWjuC6X1l8o2am9GFSK9KKyBjM320ptkrNsEbexc_qAH6dMxWJpEAmn11MyzgqaNaqxI183gsYKbRt81nXlNKz9h-LVHa1BAsCmBsgSn7hk" />
     <title lang="en">Molly's Game</title>
   </programme>
-  <programme start="20261206120000 +0000" stop="20261206140000 +0000" channel="ESPN.au">
-    <category lang="en">Sports</category>
-    <category lang="en">Series</category>
-    <desc lang="en">Buffalo (Championship) vs. Toledo
-The intense athletic competition continues with the best afternoon games each and every week.</desc>
-    <icon src="https://iptv-epg.org/images/N1k-4ki54SOC-ZxE6r-v6nu9FuCixom0HgwXpYqhqjj5cA3n708e2s_u989VWncENLCuvILdXu5ybdOu9SrEbHZlglh6Z4NkDGd5rJVMQl8wZJAT_O1J_17sasKaWzJvBnk2xCzaN_JzNHYOaljhrztvTaarDaUrlXiBL41KGTAaIKoAGcLRFy7HJcMJEqxK84rc6ygugs5uetKUAg" />
-    <title lang="en">College Football Scoreboard</title>
-  </programme>
   <programme start="20261206120000 +0000" stop="20261206143000 +0000" channel="TNTSports2.uk">
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
@@ -521,15 +458,6 @@ Loughborough Lightning and Exeter Chiefs both seek their first win of the JAECOO
     <icon src="https://iptv-epg.org/images/c88tIeSeT5a5q8VlMkRnPF7rVgOo3tDu9mhW2HxsltLqvta8o7iHkCTxnzI6FoP_cDNw1eSDIZLkEMvFuzt3BS-bnQzvw7GgpAHNwt_wbhs" />
     <title lang="en">Pike River</title>
   </programme>
-  <programme start="20261206123000 +0000" stop="20261206140000 +0000" channel="ESPN2.us">
-    <category lang="en">Documentary</category>
-    <category lang="en">Series</category>
-    <desc lang="en">Boo-Yah: A Portrait of Stuart Scott
-A tribute to the late ESPN anchor Stuart Scott, chronicling his life, career and immense cultural impact.</desc>
-    <icon src="https://iptv-epg.org/images/ocRZ0l6IVQ8lZLpL_95rVjAXTZiVBpTBfkid7c6yuybc9OBObyJLtKVAP8LBLYo25ewZJkms0i7S5_Pi5VG5KmwWgxfv8cvwNTW9yYBre20" />
-    <previously-shown />
-    <title lang="en">30 for 30</title>
-  </programme>
   <programme start="20261206123000 +0000" stop="20261206153000 +0000" channel="MLBNetwork.us">
     <category lang="en">Baseball</category>
     <category lang="en">Series</category>
@@ -564,30 +492,6 @@ Features some of Major League Baseball's greatest games.</desc>
     <desc lang="en">Charlie Heller is a brilliant CIA decoder whose world comes crashing down when his wife dies in a London terrorist attack. When his supervisors refuse to take action, he embarks on a dangerous trek across the globe to track down those responsible.</desc>
     <icon src="https://iptv-epg.org/images/XuN9XunSFt5Ay-8QskXRO2mcTHEMeqN5QuPVpXSvxMKHU1Rm39TwJpWJpxPGuh5moXIx5rqfUFyIWJxFn07KrC1IgxTkGS0fEalDrjmRAq8" />
     <title lang="en">The Amateur</title>
-  </programme>
-  <programme start="20261206124000 +0000" stop="20261206141500 +0000" channel="FXMovies.us">
-    <category lang="en">Musical comedy</category>
-    <category lang="en">Movie</category>
-    <credits>
-      <director>Howard Hawks</director>
-      <producer>Sol Siegel</producer>
-      <actor>Jane Russell</actor>
-      <actor>Marilyn Monroe</actor>
-      <actor>Charles Coburn</actor>
-      <actor>Elliott Reid</actor>
-      <actor>Tommy Noonan</actor>
-      <actor>George Winslow</actor>
-      <actor>Marcel Dalio</actor>
-      <actor>Taylor Holmes</actor>
-      <actor>Norma Varden</actor>
-      <actor>Howard Wendell</actor>
-      <actor>Steven Geray</actor>
-      <actor>Henri Letondal</actor>
-    </credits>
-    <date>1953</date>
-    <desc lang="en">Two showgirls on the lookout for rich eligible bachelors run into numerous complications during a trip to Paris.</desc>
-    <icon src="https://iptv-epg.org/images/g9gXfyCBtKxXJ_c9LJUc5kENT5_EHnBUcM6io4Ype-hOPqyc2-ZKgjROUpqfK2cyVlXs-QJpmU_Y84dUn2t8k3xzgNQTTsWDCzNqxUSK1Hg" />
-    <title lang="en">Gentlemen Prefer Blondes</title>
   </programme>
   <programme start="20261206124500 +0000" stop="20261206142000 +0000" channel="Paramount+withShowtime.us">
     <category lang="en">Action</category>
@@ -720,39 +624,6 @@ It's lights out at Yas Marina Circuit for the season-ending Abu Dhabi Grand Prix
     <icon src="https://iptv-epg.org/images/-iINlWw1yI9uEhtGvsFRo40dJS9ccUuGby9fjYnVM6n7fKoCpdFkr3AiaTD4BmjHX_wmkVmD32uPwogNekeu52yLpL76H_F45QZrNCBULNQ" />
     <title lang="en">Smallfoot</title>
   </programme>
-  <programme start="20261206130000 +0000" stop="20261206140000 +0000" channel="ABCKABC.us">
-    <category lang="en">News</category>
-    <desc lang="en">News coverage to start the day.</desc>
-    <icon src="https://iptv-epg.org/images/7w-3NfoF_JgU6Fj9GISjIzNVZTyoWkNJk_PD51uQdTyu84jg2YDIfuf6mz0_RL9meGJU5LghM_1_uTJQKdj2zwjw9i6f95AgHZiO8y6MZpg" />
-    <title lang="en">Eyewitness News 5AM</title>
-    <new />
-  </programme>
-  <programme start="20261206130000 +0000" stop="20261206140000 +0000" channel="ACCNetwork.us">
-    <category lang="en">Football</category>
-    <category lang="en">Sports talk</category>
-    <category lang="en">Series</category>
-    <category>Sports</category>
-    <desc lang="en">Final Score
-Host Taylor Tannebaum and analysts Jimbo Fisher, Eddie Royal and Eric Mac Lain go on the road to preview the slate of ACC football games.</desc>
-    <icon src="https://iptv-epg.org/images/5ESenGbg1ZPgFygeUki4lItRJlEvEZepV5g6sKzRl6GcysP3XiiwVKDnZORsfyZgxEWgi-SGKq5593IdiNPiibiLukE_u73JZiHcDP5lunM" />
-    <previously-shown />
-    <title lang="en">ACC Huddle</title>
-  </programme>
-  <programme start="20261206130000 +0000" stop="20261206140000 +0000" channel="AandENetwork.us">
-    <category lang="en">Crime</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Outdoors</category>
-    <category lang="en">Reality</category>
-    <category lang="en">Series</category>
-    <category>Sports</category>
-    <date>2013</date>
-    <desc lang="en">S05 E03 — Bear Aware
-Trooper Joe Miller tries to catch a reported knife-wielding man; a wanted criminal; a man plows his truck off the road.</desc>
-    <episode-num>S05 E03</episode-num>
-    <icon src="https://iptv-epg.org/images/HR5hryLwBbFQ_IVYMJKSvWkNADbIFx7yQgOQyFXTg4telLTI2_qlzsxjvg5_XNPerb2RY5Kw1nrBQbJVR2ajOk4Uo5wXm2wcj9IFXVZs-Fg" />
-    <previously-shown />
-    <title lang="en">Alaska State Troopers</title>
-  </programme>
   <programme start="20261206130000 +0000" stop="20261206143000 +0000" channel="BigTen.us">
     <category lang="en">Sports talk</category>
     <category lang="en">Series</category>
@@ -761,69 +632,6 @@ Trooper Joe Miller tries to catch a reported knife-wielding man; a wanted crimin
     <icon src="https://iptv-epg.org/images/r3XoRBRgLcJnHp43lfw_ZojhPJyggWiVuTUWtVARQ96c3N3zyXApnJteKabap5DDPQXTJw7jhQm-4UaCu7xSsRMxEdAPkrwrMUYId_FZ3gA" />
     <previously-shown />
     <title lang="en">The B1G Show</title>
-  </programme>
-  <programme start="20261206130000 +0000" stop="20261206140000 +0000" channel="CBSWest_KCBS.us">
-    <category lang="en">News</category>
-    <desc lang="en">Start your day with CBS LA Mornings, covering breaking stories from The Desk, and NEXT Weather and Traffic for Southern California.</desc>
-    <icon src="https://iptv-epg.org/images/_i9DyCI-kWpTqg3rRydIHz9CVe0rCswdQrF75yi84pYSlsEZ1W_yPUvftU0q6RKUtumPhwjrzU5ENtLq4UTcwoGAH90wrZ0bye0EhIMCHWo" />
-    <title lang="en">CBS LA Mornings at 5am</title>
-    <new />
-  </programme>
-  <programme start="20261206130000 +0000" stop="20261206140000 +0000" channel="CrimeandInvestigationNetwork.us">
-    <category lang="en">Crime</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Series</category>
-    <credits>
-      <producer>Melissa Widjaja</producer>
-      <producer>Marques Miles</producer>
-      <actor>Cornell Womack</actor>
-      <actor>Christian Cipollini</actor>
-      <actor>I. Baughman</actor>
-      <actor>Vince Romo</actor>
-      <actor>Azie Faison</actor>
-      <actor>Jemeker Hairston</actor>
-      <actor>Angelo Parisi</actor>
-      <actor>Sean Cazades</actor>
-      <actor>Agyei Tyehimba</actor>
-      <actor>John Dominguez</actor>
-      <actor>Scott Yow</actor>
-      <actor>T. Cimino</actor>
-    </credits>
-    <date>2013</date>
-    <desc lang="en">S02 E11 — Sex, Money, Murder, Inc.: \"Pistol Pete\" Rollack
-Pistol Pete and his underlings incorporated the gang Sex, Money, Murder in an effort to launder drug money and expanded their operations outside New York.</desc>
-    <episode-num>S02 E11</episode-num>
-    <icon src="https://iptv-epg.org/images/-LHUkFB0Etl7PQ5frRcP3-5Jzp_BJaPrzp6eT45-bkTCUX-vZKZj3sfhEvx2CNVxCMoEusENeVImBC-GIqfzEkPXTU7NjDgitX204q9GFqk" />
-    <previously-shown />
-    <title lang="en">Gangsters: America's Most Evil</title>
-  </programme>
-  <programme start="20261206130000 +0000" stop="20261206140000 +0000" channel="ESPN.us">
-    <category lang="en">News</category>
-    <category lang="en">Sports talk</category>
-    <category>Sports</category>
-    <date>1979</date>
-    <desc lang="en">ESPN's flagship program provides sports news, highlights and analysis.</desc>
-    <icon src="https://iptv-epg.org/images/AZc-LpdcctpAyHbpxVdEVEtKtx3i3PI4oyhzmgaZABn1Mr1iw4ZDlh8VQfm3V9v6MU4eMQss_TQbrTyjIoN7EsTO3KqjSBGjXjx1V0Tc2ok" />
-    <title lang="en">SportsCenter</title>
-    <live />
-  </programme>
-  <programme start="20261206130000 +0000" stop="20261206140000 +0000" channel="FOXWSVN.us">
-    <category lang="en">News</category>
-    <desc lang="en">Weekend news coverage.</desc>
-    <icon src="https://iptv-epg.org/images/YjFkK8wEAjYhonFMD-XyGATXgy8A_Dz4u-KX0xNce__wmLMWkHZAzX6eMd9bhGAFdNSQHV8VJfaB40a0XrT1rIHZ_U9iF7ps1-WxPDwmRkM" />
-    <title lang="en">Today in Florida Sunday Edition</title>
-    <new />
-  </programme>
-  <programme start="20261206130000 +0000" stop="20261206140000 +0000" channel="FoxDeportes.us">
-    <category lang="en">Debate</category>
-    <category lang="en">Soccer</category>
-    <category lang="en">Special</category>
-    <category lang="en">Sports talk</category>
-    <category>Sports</category>
-    <date>2025</date>
-    <desc lang="en">Aquí el fútbol se habla como lo vive el jugador, sin gritos, ni poses, solo debate auténtico.</desc>
-    <icon src="https://iptv-epg.org/images/8u0to09_PF1qMqpnZNCTxDOzq6cu9ufYZAMmR3t05W_VY6-u7xOSq7oAHoRWT1R4B9ytCrajyVESk_ToaPAolu3C19U2ILunDIAwF5xMxdY" />
-    <title lang="en">Cuadro titular</title>
   </programme>
   <programme start="20261206130000 +0000" stop="20261206150000 +0000" channel="Freeform.us">
     <category lang="en">Adventure</category>
@@ -845,102 +653,6 @@ Pistol Pete and his underlings incorporated the gang Sex, Money, Murder in an ef
     <desc lang="en">Budderball, B-Dawg, Rosebud, Buddha, and Mudbud help Puppy Paws, the feisty son of Santa Paws, to remember the true meaning of Christmas.</desc>
     <icon src="https://iptv-epg.org/images/qVaWtuZVQZ6LcmTYYk3b39R2lYPak1BuekoFVpveCuGoVeQpJQ5jzhNuaqQTL5YfrDhKcGz1YWOJaYBMwsoWxQdZyPQfbcNS1hkl2V7jEI0" />
     <title lang="en">Santa Buddies: The Legend of Santa Paws</title>
-  </programme>
-  <programme start="20261206130000 +0000" stop="20261206140000 +0000" channel="InvestigationDiscovery.us">
-    <category lang="en">Crime</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Law</category>
-    <category lang="en">Series</category>
-    <credits>
-      <actor>Tom Scorzone</actor>
-      <actor>Roger Hervas</actor>
-      <actor>Fran Kravitz</actor>
-      <actor>Eric Robertson</actor>
-      <actor>Briana Aceti</actor>
-    </credits>
-    <desc lang="en">S25 E02 — Jenny's Story
-A homicide and its disturbing details devastate a teenager's loving family, leaving a tight-knit community to wonder if their loved one could become the next victim.</desc>
-    <episode-num>S25 E02</episode-num>
-    <icon src="https://iptv-epg.org/images/HX_ZQtDfola0Cd68aZyH3xc4vDZqct2kW67XPoT4rn0FNwGOGl1WDAYV7XRa9TQzahhr8y3lv3o8BJvgNYcHamhoqAyE8um7VEnuik5hmnU" />
-    <previously-shown />
-    <title lang="en">On the Case With Paula Zahn</title>
-  </programme>
-  <programme start="20261206130000 +0000" stop="20261206140000 +0000" channel="NBCKXAS.us">
-    <category lang="en">News</category>
-    <category lang="en">Newsmagazine</category>
-    <category lang="en">Politics</category>
-    <category lang="en">Public affairs</category>
-    <category lang="en">Talk</category>
-    <category lang="en">Series</category>
-    <desc lang="en">S11 E11
-Sharp conversational coverage of the week's news, along with in-depth profiles of the people and personalities shaping American culture, assessing the highs and lows of the week and looking ahead to the next one.</desc>
-    <episode-num>S11 E11</episode-num>
-    <icon src="https://iptv-epg.org/images/pl-ONlExD_sn4i_6jU3cab-YFEunMxhyeXmx8U5gDNj7aAvpG2MJ4B34xKUqRzy622pMkOZepVg6QUWDb3Tz7EqwZvfEUbwUZPtBPMuEOvQ" />
-    <title lang="en">Sunday Today With Willie Geist</title>
-    <new />
-  </programme>
-  <programme start="20261206130000 +0000" stop="20261206140000 +0000" channel="NationalGeographicWild.us">
-    <category lang="en">Animals</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Nature</category>
-    <category lang="en">Series</category>
-    <desc lang="en">S01 E04 — Badlands
-Badlands National Park in South Dakota is a land of rugged beauty, home to a sea of grass, rocky spires and some of America's most iconic species.</desc>
-    <episode-num>S01 E04</episode-num>
-    <icon src="https://iptv-epg.org/images/X674-02LmbMJ31gQ0Oel8RKXrm9z5b3OYEDQWTs2BVZtxv6RrIdTUmdHy0v1De2uP7EzCZz5UXiIOV1pDqp77q6edh_pNqbMemK9b3f8IMA" />
-    <previously-shown />
-    <title lang="en">America's National Parks</title>
-  </programme>
-  <programme start="20261206130000 +0000" stop="20261206140000 +0000" channel="SECNetwork.us">
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <desc lang="en">Recaps the biggest storylines, highlights and scores of the day.</desc>
-    <icon src="https://iptv-epg.org/images/lqQD2RmJ9noO6C5or0ZI3miuiqLNgcW9UQ6lVTXTkNaYfBlLsihjgTNFr-HEEuJJqW6J05z2k1SGdBnyNG_MlDBedcophW2ZL8nc6K12-cY" />
-    <title lang="en">SEC Football Final</title>
-    <new />
-  </programme>
-  <programme start="20261206130000 +0000" stop="20261206140000 +0000" channel="Showcase.ca">
-    <category lang="en">Drama</category>
-    <category lang="en">Series</category>
-    <credits>
-      <actor>Jason Priestley</actor>
-      <actor>Cindy Sampson</actor>
-      <actor>Jordyn Negri</actor>
-      <actor>Barry Flatman</actor>
-      <actor>Clé Bennett</actor>
-      <actor>Ennis Esmer</actor>
-    </credits>
-    <desc lang="en">S04 E02 — Gumbo for Hire
-The proud owner of a new food truck, Don finds himself the prime suspect in a grocery store heist during the Langtree Food Truck Festival; Shade and Angie explore the petty world of retail, racing against time and the cops to exonerate the Soup Don.</desc>
-    <episode-num>S04 E02</episode-num>
-    <icon src="https://iptv-epg.org/images/EBJPWXmXiwwzYpzg6BuzGNg1YfA6EjkUFzicUOqWShA3DCaNadM-tKnPO60QfrXbTyFhGja7W1ROhcu16tWVXrRM1E6soy2WqLuq2OfIdgM" />
-    <previously-shown />
-    <title lang="en">Private Eyes</title>
-  </programme>
-  <programme start="20261206130000 +0000" stop="20261206140000 +0000" channel="SkyAtlantic.uk">
-    <category lang="en">Comedy</category>
-    <category lang="en">Crime/detective</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Thriller</category>
-    <category lang="en">Mystery</category>
-    <credits>
-      <actor>Juno Temple</actor>
-      <actor>Jennifer Jason Leigh</actor>
-      <actor>David Rysdahl</actor>
-      <actor>Joe Keery</actor>
-      <actor>Lamorne Morris</actor>
-      <actor>Richa Moorjani</actor>
-      <actor>Sam Spruell</actor>
-      <actor>Sienna King</actor>
-      <actor>David Foley</actor>
-      <actor>Jon Hamm</actor>
-    </credits>
-    <date>2023</date>
-    <desc lang="en">S5 E2 — Trials and Tribulations
-Rancher and North Dakota county Sheriff Roy Tillman tries to re-establish the 'natural order of things', with help from his deputy-son Gator and the enigmatic Ole Munch. However, his methods raise suspicion with the FBI. Meanwhile, Officer Indira Olmstead pays a visit to Dot about some violent goings on she might know something about, and Dot's mother-in-law Lorraine becomes increasingly suspicious.</desc>
-    <episode-num>S5 E2</episode-num>
-    <icon src="https://iptv-epg.org/images/U2un_W2MuesY5urm6NdlIkH37f_DKlWbJf25f9vh8oFod-eSNkMukoB711SHqNbmEyTnrEOp9EGH7OZArkZ6rlCQnzKp-8RPRteeAuEkRpwvQZiG9Gfzt3Tn5QlSbwlgPwl9MLpd9_fo0bLQzsymFiiVONv91H_SXPpv6vz7-Ls89p2UZ5b1snJg-Q" />
-    <title lang="en">Fargo</title>
   </programme>
   <programme start="20261206130000 +0000" stop="20261206145500 +0000" channel="SkyCinemaComedy.uk">
     <category lang="en">Film</category>
@@ -966,16 +678,6 @@ Rancher and North Dakota county Sheriff Roy Tillman tries to re-establish the 'n
     <icon src="https://iptv-epg.org/images/xnk98mTQKmDO2RacNIw2iEqQAwtTKY5LI_diSKdYD9k8KLP1rmmrMCCwpf0_tyWg7OxHp1sXVap9D2JomRH-TAMKefsk7_j1bSjDAkKnRgv7VParY01yHUaXpFt66tM3h0XMtz9EUeYYwRRZBKvYJq-Ao_WEEIGe7PBwplMxYdNhN-7wEyKfF1w7KOWCSrzCFsF7bucLNAysRog2Q3aiirYGt_zrQFQZLQ8a9nyURtsR1uzw5EJpn-rcuxu0h7PoDR_oxFD6GgZAr3DCyPIcrCyHVGuBSbKaT24p50TuWlx_RoobrmRnJ5ljFPzTynysRwA3" />
     <title lang="en">Kindergarten Cop</title>
   </programme>
-  <programme start="20261206130000 +0000" stop="20261206140000 +0000" channel="SkySportsAction.uk">
-    <category lang="en">Sports</category>
-    <category lang="en">American Football</category>
-    <date>2026</date>
-    <desc lang="en">E408 — Kansas City Chiefs at Los Angeles Rams
-The Los Angeles Rams and the Kansas City Chiefs launch week 13 of the 2026 NFL season with a match-up at SoFi Stadium.</desc>
-    <episode-num>E408</episode-num>
-    <icon src="https://iptv-epg.org/images/ctD6nR23VBLTcPHZn3Kp35fsj1TNnDGav7OPiRycAQrhMxsw8QPLBl1CkW7Fr-SeMgg0LWDxmZsjVQvWmoZgTW6aSqC_9uwnTwMwkqh6RpVK97nBHmgHlLtcS0Q1qiV2xBiC2y6UjS5elKIWjxArHMIy4W588wsAPv3r3m9Jc9YA6eBxGEOyV1Zi9cmwUcvO9bAHepl-yRPXdLy6PZBvwroZlXliZ6ejrO3GSblP0k0Xil7zMyh3OIjkwwjcW7_RchPW0FJZyboAyQRT3SHwqtagBOeQ7WBfVg1U86lxLKEubKyaYggenGgbFd_o4wxkZrCpPsXq" />
-    <title lang="en">NFL Football</title>
-  </programme>
   <programme start="20261206130000 +0000" stop="20261206160000 +0000" channel="SkySportsMainEventUHD.uk">
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
@@ -994,29 +696,6 @@ On Super Sunday, Newcastle United play host to Sunderland at St James' Park in t
 Chasing a place inside the top six, St Helens' play-off hopes are on the line with the visit of the pace-setting Leeds Rhinos in this heavyweight clash during round 25 of the season.</desc>
     <icon src="https://iptv-epg.org/images/MyuGOWVPStmjdV3LQYrXaqOJS5RKHNPukSIvYOACcScDIt7JWBe0bKgF6T-RyGm3SbbXxPvbidUljCqDAK0yvUoWbqLyUd9AvSJb0n6fQLAzjeF2S3DHUVzU2Y4X2bahob9k-x-pUoXVxU7-Vp-Cy2nl5Zpoas9i7FIUBkFS8vzN2wLlH2ds_yEH3BNqdcsPTIdcBMkfEMwInRNVOLc33L4zbBq_MjbxICRZGqfaqgGwh5S7a-Oh18VEzjjbHwBnUvXxY-V1EgX1xOE88OanpabDNtpv7Riy2Koi1f1V06SWl2dz0Qa2NubFIUfZWXNcM8xTVz6e" />
     <title lang="en">Super League Rugby</title>
-  </programme>
-  <programme start="20261206130000 +0000" stop="20261206140000 +0000" channel="TNT.us">
-    <category lang="en">Action</category>
-    <category lang="en">Crime drama</category>
-    <category lang="en">Series</category>
-    <credits>
-      <actor>Missy Peregrym</actor>
-      <actor>Zeeko Zaki</actor>
-      <actor>Jeremy Sisto</actor>
-      <actor>Alana De La Garza</actor>
-      <actor>John Boyd</actor>
-      <actor>Katherine Renee Kane</actor>
-      <actor>Juliana Martinez</actor>
-      <actor>Ebonée Noel</actor>
-      <actor>Sela Ward</actor>
-    </credits>
-    <date>2024</date>
-    <desc lang="en">S07 E01 — Abandoned
-The assassination of a seemingly ordinary Brooklyn plumber launches the team into a globe-spanning investigation that ruffles feathers with the CIA; Tiffany struggles with fieldwork in the aftermath of the Hakim case.</desc>
-    <episode-num>S07 E01</episode-num>
-    <icon src="https://iptv-epg.org/images/df21JZYqtFYITQfq3B1UKwAnel0qGGFaGS2sKhE5bpr3YI5QtAg_-PoxrqmdW-lvK8wdXm-XysmWKTR2yh7_U5jvXI6fHWwtZtwsCNGqVvU" />
-    <previously-shown />
-    <title lang="en">FBI</title>
   </programme>
   <programme start="20261206130000 +0000" stop="20261206163000 +0000" channel="TNTSports4.uk">
     <category lang="en">Sports</category>
@@ -1073,19 +752,6 @@ Snooker action from the UK Championship.</desc>
     <desc lang="en">Forced to relocate to a remote village, members of a big-city family discover a magical tree whose enchanted inhabitants take the children on adventures to fantastical worlds.</desc>
     <icon src="https://iptv-epg.org/images/Z9zzUleNJNFiivJNgHdKMPZIhxW5pI3WNzPCW_DNY2WCOe0tV4ECHhKAR_Cz-jlcHn2tcJWtzxfi_ez4cZ-n1BEJcxp8HUWBLx4f5GvpNc4" />
     <title lang="en">The Magic Faraway Tree</title>
-  </programme>
-  <programme start="20261206130600 +0000" stop="20261206141400 +0000" channel="HBOMovies.us">
-    <category lang="en">Documentary</category>
-    <category lang="en">Special</category>
-    <credits>
-      <director>Jon Alpert</director>
-      <director>Ellen Goosenberg Kent</director>
-      <producer>Ellen Goosenberg Kent</producer>
-    </credits>
-    <date>2010</date>
-    <desc lang="en">Post-traumatic stress disorder affects U.S. soldiers since the Civil War.</desc>
-    <icon src="https://iptv-epg.org/images/ssm_Wnb33JY4xdCzKPm0Qmh6FtRRbLrFQltbBh5IzsQV_vk_9nHoTsPcpRlKhJ1vjg8MeAPbYoUNNZ1qoO7WrwiaMs4fewIuNZ7bdGPy8F0" />
-    <title lang="en">Wartorn 1861-2010</title>
   </programme>
   <programme start="20261206131000 +0000" stop="20261206144100 +0000" channel="Starz.us">
     <category lang="en">Action</category>
@@ -1323,64 +989,6 @@ Benson and Barba ask witnesses to risk their jobs after a news anchor makes an o
     <icon src="https://iptv-epg.org/images/0Ms4u_l4rLNt0ajuPtohXmQNmXrIiIAEgIk4J7JJLLQgSI7ztcLslX2nbJqAY6aQVEcb0x1hiWXuJr7bS-XRZp7a4wrKFo-T4tAXS3M16qU" />
     <title lang="en">Color Theories by Julio Torres</title>
   </programme>
-  <programme start="20261206133000 +0000" stop="20261206140000 +0000" channel="CBSSportsNetwork.us">
-    <category lang="en">Interview</category>
-    <category lang="en">Series</category>
-    <date>2026</date>
-    <desc lang="en">Fred Hoiberg
-Basketball coaches share their thoughts.</desc>
-    <icon src="https://iptv-epg.org/images/68G7tbUE0fX5hdzGf14EdXu1iS3rmayA_uxdlDuPh74WW2e3hcewg2o-qauFHdO704TcXRn8ayzSln_we832BstmpfnZM1nL2oJ_rTnQBPM" />
-    <previously-shown />
-    <title lang="en">Home Court</title>
-  </programme>
-  <programme start="20261206133000 +0000" stop="20261206140000 +0000" channel="CBSWTVY.us">
-    <category lang="en">News</category>
-    <category lang="en">Public affairs</category>
-    <category lang="en">Talk</category>
-    <credits>
-      <actor>Greta Van Susteren</actor>
-    </credits>
-    <desc lang="en">Journalist and guests discuss current events.</desc>
-    <icon src="https://iptv-epg.org/images/ZGEU_FGwVs3RbFjKqAckDJ1YsFF9ZgZtSKwbKSNjP93BfucFoxVpZOMzvhDFDHTNDARefudckxvwRyUtssNjH1TxxZYJRPgYZC0HJ9rtP-w" />
-    <title lang="en">On the Record</title>
-  </programme>
-  <programme start="20261206133000 +0000" stop="20261206140000 +0000" channel="CWKTLA.us">
-    <category lang="en">Politics</category>
-    <desc lang="en">Inside California Politics</desc>
-    <icon src="https://iptv-epg.org/images/V4HmXcuRymtZLvncFFI44okHK4ITSG_Wcm-O8NM3TlS_CJ04ZzhwWiw4Zub7Di054DvZnsLhVsXZFhokkNGse5C4DYx7Qd3PYlxO_-yOujY" />
-    <title lang="en">Inside California Politics</title>
-  </programme>
-  <programme start="20261206133000 +0000" stop="20261206140000 +0000" channel="CartoonNetwork.us">
-    <category lang="en">Adventure</category>
-    <category lang="en">Animated</category>
-    <category lang="en">Children</category>
-    <category lang="en">Mystery</category>
-    <category lang="en">Family</category>
-    <category lang="en">Series</category>
-    <credits>
-      <producer>Charles Nichols</producer>
-    </credits>
-    <date>1976</date>
-    <desc lang="en">S01 E10 — A Frightened Hound Meets Demons Underground
-The gang investigates the weird happenings of ancient demons who are after a talisman that will drive them back into the iron lid of an underground city where they belong.</desc>
-    <episode-num>S01 E10</episode-num>
-    <icon src="https://iptv-epg.org/images/ir3sULBuofGiCe_j5RtVM1pO08V7StRcka-vvyi2-pn3SbO_nQ1iOEb8mXU_2WYctnOIkH_HC2uPvr2bm6avtdDm8YX0g8XD_YIC2ZwgCrg" />
-    <previously-shown />
-    <title lang="en">The Scooby-Doo Show</title>
-  </programme>
-  <programme start="20261206133000 +0000" stop="20261206140000 +0000" channel="ChicagoSportsNetwork.us">
-    <category lang="en">Consumer</category>
-    <date>1000</date>
-    <desc lang="en">Unleash the power of My Best Heart's patented Red Spinach-Potassium Nitrate combination, plus 8 natural dietary blood pressure regulators to maintain a normal healthy range. Improve circulation and restore more youthful energy and vitality.</desc>
-    <icon src="https://iptv-epg.org/images/u79tBDh53XqOTQOcupseTm-DFH9mQE4c0oeDQ-J0399Y2V7FZWqUx6RVY1skNtB48ola0IPtdU5sfp3LWKfEkkMe9FS6b4nobwcFPKxpSPc" />
-    <title lang="en">Natural Blood Pressure Management</title>
-  </programme>
-  <programme start="20261206133000 +0000" stop="20261206140000 +0000" channel="DiscoveryChannel.us">
-    <category lang="en">Science</category>
-    <desc lang="en">A cutting-edge approach to exploring concepts in science and technology that are changing lives today and making a difference tomorrow; introducing innovative pioneers around the world who are forming new ways to utilize resources.</desc>
-    <icon src="https://iptv-epg.org/images/x4eXIqLJ2xHXYo0cLmbD0LhCPRCamvemg2TIROnlf3cZOVmF-EXv-hXaw0rGl4Bdpo8Q2vXrtRUjbhF7USU2dDh07Te-Lyj8ZoqITRq3GzU" />
-    <title lang="en">Tomorrow's World Today</title>
-  </programme>
   <programme start="20261206133000 +0000" stop="20261206143000 +0000" channel="FOXWNYW.us">
     <category lang="en">News</category>
     <category lang="en">Politics</category>
@@ -1391,110 +999,6 @@ The gang investigates the weird happenings of ancient demons who are after a tal
     <icon src="https://iptv-epg.org/images/fTaibJyYqXDXjI3poDPREC1MF4kQKlTT5a9K730sRahhorFxFkNILC0MBbo3wqPzSdXUHpj_yHpHSYQU0wqlEs5T2C4Nd7znbcAWQkRnZts" />
     <title lang="en">FOX News Sunday</title>
     <new />
-  </programme>
-  <programme start="20261206133000 +0000" stop="20261206140000 +0000" channel="FXPacific.us">
-    <category lang="en">Consumer</category>
-    <date>1000</date>
-    <desc lang="en">Kills 99% of Bacteria, Viruses, and Germs with Steam! The 5-in-1 Lightweight, Fast, Powerful, And Completely Chemical Free Steam Cleaner! Lift and remove dirt and stains all around the home!</desc>
-    <icon src="https://iptv-epg.org/images/fFT7GiPmC4YYMvNIcpStr7_dc88Fzp4y4o4X0Vn2oLTEwepg1JGYvHoqA2Onl73sa1TNa0rSIox3d6TanzxC8mJ9SpNlWmnGCpPhhH1-4gU" />
-    <title lang="en">H2O X5 - Super Powerful 5-In-1 Multi-Use Steam Cleaner</title>
-  </programme>
-  <programme start="20261206133000 +0000" stop="20261206140000 +0000" channel="MASN.us">
-    <category lang="en">Golf</category>
-    <category lang="en">Sports</category>
-    <desc lang="en">Golfers improve through instruction, evaluate current equipment and discover ideal features of premier global courses.</desc>
-    <icon src="https://iptv-epg.org/images/DCFe31-6evonE8o10SwVfsaT79Y5WAgmRGK5iLOuCcxvEaEvuc8ubiPfij838kJ3hOAR3vdu1oejy1HNylDuNmIR9AfbcuBfP1uVJx_zO6E" />
-    <title lang="en">Golf Life</title>
-  </programme>
-  <programme start="20261206133000 +0000" stop="20261206140000 +0000" channel="MarqueeSports.us">
-    <category lang="en">Consumer</category>
-    <category lang="en">Shopping</category>
-    <category lang="en">Variety</category>
-    <desc lang="en">Paid programming.</desc>
-    <icon src="https://iptv-epg.org/images/l94SjPcRIYJoiCooeiuJ5OEF2D-vKypyantKVvBqCdCZP1bTHxkzIP6knENKzfJtois3t9ITpMtFVo6_sN2NtFkdNxN06lpAntGm27jcm64" />
-    <title lang="en">Paid Programming</title>
-  </programme>
-  <programme start="20261206133000 +0000" stop="20261206140000 +0000" channel="NBCKNSD.us">
-    <category lang="en">Home improvement</category>
-    <category lang="en">House/garden</category>
-    <category lang="en">How-to</category>
-    <category lang="en">Series</category>
-    <desc lang="en">S17 E19 — Luxury in New York
-Katharine Hepburn's former townhouse; a stunning penthouse.</desc>
-    <episode-num>S17 E19</episode-num>
-    <icon src="https://iptv-epg.org/images/KvYo_3kooz6FK1x27F_hXGc2n0QWSZEyyNxoWiGJtv2Q5J_DDLGcTFnekNn-CbVUFT7DqybjT9zX59_a7WrLERZPSKT_QQHaiQagcU_O_vk" />
-    <previously-shown />
-    <title lang="en">Open House</title>
-  </programme>
-  <programme start="20261206133000 +0000" stop="20261206140000 +0000" channel="NBCSportsBayArea.us">
-    <category lang="en">Consumer</category>
-    <date>1000</date>
-    <desc lang="en">Unleash the power of My Best Heart's patented Red Spinach-Potassium Nitrate combination, plus 8 natural dietary blood pressure regulators to maintain a normal healthy range. Improve circulation and restore more youthful energy and vitality.</desc>
-    <icon src="https://iptv-epg.org/images/u79tBDh53XqOTQOcupseTm-DFH9mQE4c0oeDQ-J0399Y2V7FZWqUx6RVY1skNtB48ola0IPtdU5sfp3LWKfEkkMe9FS6b4nobwcFPKxpSPc" />
-    <title lang="en">Natural Blood Pressure Management</title>
-  </programme>
-  <programme start="20261206133000 +0000" stop="20261206140000 +0000" channel="NESN.us">
-    <category lang="en">Cooking</category>
-    <category lang="en">Travel</category>
-    <category lang="en">Series</category>
-    <desc lang="en">Beefie Boys
-Host Anthony Moore travels to The Modern Butcher in Newburyport, Mass., Nick's Place in Raymond, N.H., Jamie's Roast Beef in Peabody, Mass., as well as a few other roast beef joints. Anthony searches for the best roast beef sandwich in the area.</desc>
-    <icon src="https://iptv-epg.org/images/2G98vyUk_LSPyyiB1PyyWTYyiJ3KJv3fJzsV2EPOwfqNH9Kwxt3kuExbkz8pn8rAMg0H9dFoczKF2gky9q3LNhtaPD_PUo75OQUl99t1Xp8" />
-    <previously-shown />
-    <title lang="en">Travel Moore With Anthony Moore</title>
-  </programme>
-  <programme start="20261206133000 +0000" stop="20261206140000 +0000" channel="NESNplus.us">
-    <category lang="en">Entertainment</category>
-    <category lang="en">Series</category>
-    <desc lang="en">Igloos and Great Food
-Riverhouse in Taunton with custom-designed dining igloos; BBQ at a Gas Station in Manchester, N.H.; Italian takeout in Windham; and Union Oyster House, America's oldest restaurant.</desc>
-    <icon src="https://iptv-epg.org/images/og10QE62SwSXdgaRaYSRZlTDmEAk35UV6Q81n7oTCBKoBzPvjDHKv9ZcmQeFe3dz4nwwtnamGXrS81S9EaC2YqVqn0hs6txml236y4XRqFo" />
-    <previously-shown />
-    <title lang="en">Wicked Bites</title>
-  </programme>
-  <programme start="20261206133000 +0000" stop="20261206140000 +0000" channel="NationalGeographic.us">
-    <category lang="en">Consumer</category>
-    <date>1000</date>
-    <desc lang="en">Save thousands on car repairs.</desc>
-    <icon src="https://iptv-epg.org/images/XxXWgqd3wNZuFk-ergRGhB5R8bWaH__VWGokDexAbs1z1bdbsTPn_ZqAEyLPXoFRHGG_C5CA3ShcVrqMVSYMzVKrbRa1gdfPnGJtV2TmHbo" />
-    <title lang="en">Car Repair Secrets!</title>
-  </programme>
-  <programme start="20261206133000 +0000" stop="20261206140000 +0000" channel="SkyOne.uk">
-    <category lang="en">Sitcom</category>
-    <credits>
-      <actor>America Ferrera</actor>
-      <actor>Ben Feldman</actor>
-      <actor>Mark McKinney</actor>
-      <actor>Lauren Ash</actor>
-      <actor>Colton Dunn</actor>
-      <actor>Nichole Sakura</actor>
-      <actor>Nico Santos</actor>
-      <actor>Kaliko Kauahi</actor>
-      <actor>Jon Barinholtz</actor>
-      <actor>Linda Porter</actor>
-      <producer>Justin Spitzer</producer>
-      <producer>David Bernad</producer>
-      <producer>Ruben Fleischer</producer>
-    </credits>
-    <date>2016</date>
-    <desc lang="en">S2 E13 — Ladies' Lunch
-Rumours spread about the state of Amy's marriage. In an attempt to cheer Amy up, Dina organises a ladies' lunch and forces everyone to participate.</desc>
-    <episode-num>S2 E13</episode-num>
-    <icon src="https://iptv-epg.org/images/DxuhSJZFelor5B13J9StO8GOAJUWeYnvyOiFpDDBAbGhGLR_EGvxUINWKonJBGvWl8EVWZx89eYU4ZW5XZJ-9FcIQ_jT_W2QivYfmVQXjf7bfolbVkC2PiXYtxx5Mj_6gFs5a7fqqAUdo6FBn5HzEZNxogb6XzbPeOTE78xF3rVxjHrbX4dlZLEuQEPFdkPlvukFNAKHUNKweym_1shuCUfB4dUUP6Bd1Ol3XiEMZSav9SsCHqKP68eKO914A1Pn63AUhmIoiQNEhxPhXcSBKG5rQd5LqQ5z9Lu702MvDeTtW0E7x-7f9NkFAZhRaVjz9I7PMoIA" />
-    <title lang="en">Superstore</title>
-  </programme>
-  <programme start="20261206133000 +0000" stop="20261206140000 +0000" channel="SpectrumSportsNetLADodgers.us">
-    <category lang="en">Consumer</category>
-    <desc lang="en">Learn what's behind mental decline with age, and how to improve memory, focus and concentration with NeuroQ's Darrin Peterson and Dale Bredesen MD.</desc>
-    <icon src="https://iptv-epg.org/images/Kc-W6WgqGy3Aie1m3oihkRILP8n9WVPWRjwtugZAxu0CvxnXg2lU4aq8e_99r1Af22moWpmp5wv8RreQCMaUbhwa4fXS4mRdInVjhfGZMFY" />
-    <title lang="en">The Aging Brain</title>
-  </programme>
-  <programme start="20261206133000 +0000" stop="20261206140000 +0000" channel="SportsNetPittsburgh.us">
-    <category lang="en">Consumer</category>
-    <date>1000</date>
-    <desc lang="en">Unleash the power of My Best Heart's patented Red Spinach-Potassium Nitrate combination, plus 8 natural dietary blood pressure regulators to maintain a normal healthy range. Improve circulation and restore more youthful energy and vitality.</desc>
-    <icon src="https://iptv-epg.org/images/u79tBDh53XqOTQOcupseTm-DFH9mQE4c0oeDQ-J0399Y2V7FZWqUx6RVY1skNtB48ola0IPtdU5sfp3LWKfEkkMe9FS6b4nobwcFPKxpSPc" />
-    <title lang="en">Natural Blood Pressure Management</title>
   </programme>
   <programme start="20261206133000 +0000" stop="20261206160000 +0000" channel="Syfy.us">
     <category lang="en">Crime drama</category>
@@ -1516,19 +1020,6 @@ Rumours spread about the state of Amy's marriage. In an attempt to cheer Amy up,
     <desc lang="en">Leonard is an English tailor who makes suits on London's Savile Row. He must outsmart a group of criminals to survive a fateful night.</desc>
     <icon src="https://iptv-epg.org/images/_cvMhBYJI4aOkEPq2LiaOa3k6awy9oQh1-w4uM2SKaDIW3r5PimczOzixSi2caMkQvqcDon6aRw5PFdWD6DGgJ3oSWqbA-d214cOTXuZHlg" />
     <title lang="en">The Outfit</title>
-  </programme>
-  <programme start="20261206133000 +0000" stop="20261206140000 +0000" channel="TelemundoWSCV.us">
-    <category lang="en">Animals</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Nature</category>
-    <category lang="en">Science</category>
-    <category lang="en">Series</category>
-    <desc lang="en">S03 E02 — El líder de la manada
-Una misión para salvar al lobo mexicano reúne a científicos y conservacionistas que monitorean manadas silvestres e incorporan cachorros criados en cautiverio para fortalecer la especie.</desc>
-    <episode-num>S03 E02</episode-num>
-    <icon src="https://iptv-epg.org/images/NqO6DN66jpAkDI_KUkKhgbvC7JvNyOcUzCtvd6LAkX_DQCYv4Z5e48IXc4fJtAr2iiOHbrgLVN8JLrUIirr24gSRP8d2D4PAofub3PfbYwI" />
-    <previously-shown />
-    <title lang="en">El reino animal de Mutual of Omaha: Protegiendo la naturaleza</title>
   </programme>
   <programme start="20261206133600 +0000" stop="20261206153000 +0000" channel="AMCThrillers.us">
     <category lang="en">Comedy</category>
@@ -1554,16 +1045,6 @@ Una misión para salvar al lobo mexicano reúne a científicos y conservacionist
     <desc lang="en">Residents of an island off the coast of Ireland learn that the only way to survive an invasion of blood-sucking aliens is to stay drunk.</desc>
     <icon src="https://iptv-epg.org/images/fBUsKJoi_FnuFDRelSbhk8s7nWS8ufyFpGfOmQL6qY2TVhd1qg3hB_AkOy2_F51UTeK7dJjHODIBiYmWZNtkIfMaJfFZpkaxnhMOEBWcBlo" />
     <title lang="en">Grabbers</title>
-  </programme>
-  <programme start="20261206134500 +0000" stop="20261206140000 +0000" channel="TNTSports1.uk">
-    <category lang="en">Sports</category>
-    <category lang="en">Interview</category>
-    <date>2026</date>
-    <desc lang="en">S26 E48 — Episode 48
-The best bits from TNT Sports over the last week, including exclusive interviews, the best action and so much more.</desc>
-    <episode-num>S26 E48</episode-num>
-    <icon src="https://iptv-epg.org/images/R0nbbV8MKV_yXlgcXmKFp3Dqcflhf6IELRkeRJ3s5vFrfNcYQxSy5J4IwwUlXz3CODRMVZfzSyhGfaVQGKGkOwhNOFn9cNg1m3JQkcjjYbFjOOPa9J0SeNpxIPmwNGEfp64kouC42fezqOFSCsPcTe-NKdcrq_rgeJa7fu_yia22PqA93bjp9Px16pJ1FXcgyu0d6gO7pbsXab_m63IPTvXeG5xDl2QiOaSIqJFBRej9EFNh4FmJ558HZVjNa8-y3sAxRzt15sTNoHJ7Omg1O-ctO2pMOPBZCNKQm1udCzM7cBGp-17YV1qbqXMK0S7D4xw67zkN" />
-    <title lang="en">TNT Sports Reload</title>
   </programme>
   <programme start="20261206135000 +0000" stop="20261206153000 +0000" channel="Showtime2.us">
     <category lang="en">Dark comedy</category>
@@ -1636,14 +1117,6 @@ The best bits from TNT Sports over the last week, including exclusive interviews
     <desc lang="en">A troubled female cop must unravel the perfect murder as she matches wits with two homicidal schoolboys, who believe they can't be caught after committing a motiveless crime. As she gets ever closer to the truth she at once alienates her new partner and puts her own life in peril.</desc>
     <icon src="https://iptv-epg.org/images/xJfm6FBq4Mal9AqFGrWjQ11unreZpTBXfWuG8Oevq-8GTFiCf95szCGpqsiFg2xZX9yYx-10I2R3xk4fAanvtbOrQwoLAcWQw20FVHEFbNMUOVL3QvpoJfQ0a4dBeERF7e5Awle4AR1qncjqJK16t6NuNqTATI63zpJkecQ-iauvnxjm5TsyNO2bORGR8OAgnJiC54CVSLFMNHQgKzcpDkAqPwwPlXIyt7eaG5itZnFFzLLQKA6G4m5pWPOwL830Dq7W_LLTQ_8NUs4bgER8CCCMnYW6ntuJKwuism2cFKrE5QLAQs01TiBQvGPY_xhzWGm7" />
     <title lang="en">Murder by Numbers</title>
-  </programme>
-  <programme start="20261206135000 +0000" stop="20261206140000 +0000" channel="TBSPacific.us">
-    <category lang="en">Series</category>
-    <desc lang="en">There Will Be Blood - Daiyan Henley
-Anthony Davis pranks NFL star linebacker Daiyan Henley with a lost-pet charity gone wrong.</desc>
-    <icon src="https://iptv-epg.org/images/aBcjqcHKJej3WqcixePLYOW2nuwfIHxYKIPNIt8yrahWabT6z56YyEy-xijBb1o9rqzbp7QRDddjoj-h5sM8HNgmWRqlHaEbXxYHwhd2YSk" />
-    <previously-shown />
-    <title lang="en">Foul Play With Anthony Davis: Shorts</title>
   </programme>
   <programme start="20261206135500 +0000" stop="20261206144300 +0000" channel="AMCPlus.us">
     <category lang="en">Drama</category>
@@ -1748,6 +1221,15 @@ Italian Serie A Soccer</desc>
     <live />
   </programme>
   <programme start="20261206140000 +0000" stop="20261206153000 +0000" channel="CBSWTVY.us">
+    <category lang="en">Newsmagazine</category>
+    <category lang="en">Talk</category>
+    <category lang="en">Series</category>
+    <desc lang="en">Products sold as longevity aids; singer Ella Langley; The Kennedy Center under the Trump administration; the history and appeal of Advent calendars; behind the scenes of the new movie "The Debut."</desc>
+    <icon src="https://iptv-epg.org/images/HHb9IKiApVrW_WbuPhGgJKucDKbgpDbHArxPSEFtOU3WjjNr2mRmcFey6HkWe1aM5jvNFb0EqxR3wDG0C7Z-o3tiqsIFzGFzAggNaKF-zes" />
+    <title lang="en">CBS News Sunday Morning</title>
+    <new />
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206153000 +0000" channel="CBSWWL.us">
     <category lang="en">Newsmagazine</category>
     <category lang="en">Talk</category>
     <category lang="en">Series</category>
@@ -3386,6 +2868,17 @@ Claudia's transformation into a vampire teen completely changes Louis and Lestat
     <title lang="en">Face the Nation</title>
     <new />
   </programme>
+  <programme start="20261206153000 +0000" stop="20261206163000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <category lang="en">Politics</category>
+    <category lang="en">Public affairs</category>
+    <category lang="en">Talk</category>
+    <category lang="en">Series</category>
+    <desc lang="en">U.S. Attorney General Todd Blanche; Sen. Mark Warner (D-Va.); Clement Delangue, CEO of Hugging Face; panel discussion with Don Bacon, Brian Fitzpatrick, Michael McCaul and Mike Turner.</desc>
+    <icon src="https://iptv-epg.org/images/PBedsTrLKM4xfd4UBSU2Jt3Oyua8vMhWWmQl2kOSA8EAGOOpMXxV1TF5YeQSoMPS2SnmOMp_hbQpZ0nhLibDoh37cK0VM7-9lDxvJZYTdS0" />
+    <title lang="en">Face the Nation</title>
+    <new />
+  </programme>
   <programme start="20261206153000 +0000" stop="20261206163000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">News</category>
     <category lang="en">Politics</category>
@@ -4530,6 +4023,12 @@ From Allianz Stadium Twickenham in London.</desc>
     <icon src="https://iptv-epg.org/images/l94SjPcRIYJoiCooeiuJ5OEF2D-vKypyantKVvBqCdCZP1bTHxkzIP6knENKzfJtois3t9ITpMtFVo6_sN2NtFkdNxN06lpAntGm27jcm64" />
     <title lang="en">Paid Programming</title>
   </programme>
+  <programme start="20261206163000 +0000" stop="20261206170000 +0000" channel="CBSWWL.us">
+    <category lang="en">Consumer</category>
+    <desc lang="en">Ernie Burns discusses how you can enjoy a financially secure retirement.</desc>
+    <icon src="https://iptv-epg.org/images/k5eGLQesIGKdWlSirE-q_8UUtfOCJ60mrRvGbihlHwSYZBzPIh73_-PYir-fVEcZWzC5DqBeFgVXjeYu3yHhA_Ayb6epVZD68D-HPSFfSbs" />
+    <title lang="en">Total Retirement</title>
+  </programme>
   <programme start="20261206163000 +0000" stop="20261206170000 +0000" channel="CBSWest_KCBS.us">
     <desc lang="en">Sports Central: Countdown to Kickoff</desc>
     <icon src="https://iptv-epg.org/images/XQ69PTVXfLUbcVmJdo-SgjMMyZ5st7MC05sw5AhvvXbo-iOjOgE6WrJaNIysH0xAKA7Yz1zKzvYMv8LCMdMkfcwAmTdCWK_0V4UMT-Iyifw" />
@@ -4991,6 +4490,14 @@ The Maryland Terrapins clash with the Ohio State Buckeyes in Big Ten regular-sea
     <live />
   </programme>
   <programme start="20261206170000 +0000" stop="20261206180000 +0000" channel="CBSWTVY.us">
+    <category lang="en">Sports</category>
+    <category lang="en">Series</category>
+    <desc lang="en">Featuring highlights, analysis, and the latest news across the league with host James Brown alongside analysts Nate Burleson, Bill Cowher, Russell Wilson and Kyle Long.</desc>
+    <icon src="https://iptv-epg.org/images/KUqlugTEXhEjKJ2tjXNmV_8LieNSA9GfbIZqM3a21y6AbQcIMaznGvmL8iDPbLZ9igBkeqcJGqxNchQp-EgYD4YO-7Vh27Jd0iheN-LXbw0" />
+    <title lang="en">The NFL Today</title>
+    <live />
+  </programme>
+  <programme start="20261206170000 +0000" stop="20261206180000 +0000" channel="CBSWWL.us">
     <category lang="en">Sports</category>
     <category lang="en">Series</category>
     <desc lang="en">Featuring highlights, analysis, and the latest news across the league with host James Brown alongside analysts Nate Burleson, Bill Cowher, Russell Wilson and Kyle Long.</desc>
@@ -6019,6 +5526,16 @@ An unfiltered look at police departments in action.</desc>
     <title lang="en">Live PD: Police Patrol</title>
   </programme>
   <programme start="20261206180000 +0000" stop="20261206212500 +0000" channel="CBSWTVY.us">
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Series</category>
+    <desc lang="en">Cincinnati Bengals at Cleveland Browns
+The Browns host the Bengals in AFC North regular season NFL play at Huntington Bank Field. First in the division at 8-3, Cincinnati has won six of its last seven; Cleveland sits at 6-5 and looks to rebound from a 16-13 home loss last week.</desc>
+    <icon src="https://iptv-epg.org/images/FjW3ZcmX-wZb9ptffSZBck25VGKLB-B6gAhJ0uw0HuU0DqjWpOBb2-8OPAYZZJTZPE79oiAbDAJbx_7hxiAm_8LSBosSuZW8S8YBc9nrpfU" />
+    <title lang="en">NFL Football</title>
+    <live />
+  </programme>
+  <programme start="20261206180000 +0000" stop="20261206212500 +0000" channel="CBSWWL.us">
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Series</category>
@@ -9677,6 +9194,16 @@ The Vikings host the Panthers in NFL regular-season play at U.S. Bank Stadium. M
     <title lang="en">NFL Football</title>
     <live />
   </programme>
+  <programme start="20261206212500 +0000" stop="20261207003000 +0000" channel="CBSWWL.us">
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Series</category>
+    <desc lang="en">Carolina Panthers at Minnesota Vikings
+The Vikings host the Panthers in NFL regular-season play at U.S. Bank Stadium. Minnesota enters at 8-3 after beating Atlanta, 28-14, while Carolina arrives at 6-5 having edged Tampa Bay, 38-20, in its last outing.</desc>
+    <icon src="https://iptv-epg.org/images/ZXsVlds7cJ0MeDTuyWnCQt01LuPUWnl7f6IAXORB4SqLzC-oQJeSbOqUSu2q2SQGBI-8ge1GIixhwrZQ0kmnaK9gdLUPAyqgW-Elt6RlHGI" />
+    <title lang="en">NFL Football</title>
+    <live />
+  </programme>
   <programme start="20261206212500 +0000" stop="20261207003000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
@@ -12733,6 +12260,16 @@ Newsmagazine with features focusing on people, and events in the news and behind
     <title lang="en">60 Minutes</title>
     <new />
   </programme>
+  <programme start="20261207003000 +0000" stop="20261207013000 +0000" channel="CBSWWL.us">
+    <category lang="en">Newsmagazine</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S59 E12
+Newsmagazine with features focusing on people, and events in the news and behind the headlines.</desc>
+    <episode-num>S59 E12</episode-num>
+    <icon src="https://iptv-epg.org/images/KZZH-ifXUtlO1PZKRLyxkyg-8KDIFUft1Q6grNwly6D9RBo1L9uaezTEWF6hLsW96G9sYaUVI3EITGs93eGzwSXYXW2bEI8gCEc4vIuLFFM" />
+    <title lang="en">60 Minutes</title>
+    <new />
+  </programme>
   <programme start="20261207003000 +0000" stop="20261207013000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">News</category>
     <desc lang="en">Interviewing some of the sports and entertainment stars in Los Angeles.</desc>
@@ -13874,6 +13411,26 @@ Charged with protecting an extradited foreign president accused of working with 
     <title lang="en">Marshals</title>
     <new />
   </programme>
+  <programme start="20261207013000 +0000" stop="20261207023000 +0000" channel="CBSWWL.us">
+    <category lang="en">Drama</category>
+    <category lang="en">Series</category>
+    <credits>
+      <actor>Luke Grimes</actor>
+      <actor>Logan Marshall-Green</actor>
+      <actor>Arielle Kebbel</actor>
+      <actor>Ash Santos</actor>
+      <actor>Tatanka Means</actor>
+      <actor>Brecken Merrill</actor>
+      <actor>Gil Birmingham</actor>
+      <actor>Mo Brings Plenty</actor>
+    </credits>
+    <desc lang="en">S02 E09 — Off the Rails
+Charged with protecting an extradited foreign president accused of working with a powerful drug cartel, the Marshals are thrown into a desperate manhunt when a hit man is sent to silence the key witness in the high-profile federal trial.</desc>
+    <episode-num>S02 E09</episode-num>
+    <icon src="https://iptv-epg.org/images/Und7Of3QkCdExsyvwQiJjVvaOaa5pJ3lYhZFBkNmw5VN9uC8W9qTThOOJ7w8N3aQOw7uWsY6Fl8AoMNdNScIkLowXMpnmS_3-b7pHhoZi9o" />
+    <title lang="en">Marshals</title>
+    <new />
+  </programme>
   <programme start="20261207013000 +0000" stop="20261207020000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">News</category>
     <category lang="en">Series</category>
@@ -14946,6 +14503,24 @@ Snap-to-snap 60-minute presentation of a Big Ten Football game.</desc>
     <title lang="en">B1G Football in 60</title>
   </programme>
   <programme start="20261207023000 +0000" stop="20261207033000 +0000" channel="CBSWTVY.us">
+    <category lang="en">Crime drama</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Series</category>
+    <credits>
+      <actor>Justin Hartley</actor>
+      <actor>Fiona Rene</actor>
+      <actor>Abby McEnany</actor>
+      <actor>Eric Graise</actor>
+      <actor>Robin Weigert</actor>
+    </credits>
+    <desc lang="en">S04 E09 — The Retreat
+When a corporate wilderness retreat takes a dangerous turn in the Sierra Nevada Mountains, Colter reunites with search-and-rescue expert Roger McLaren to search for the missing employees; Reenie reconnects with her estranged sister.</desc>
+    <episode-num>S04 E09</episode-num>
+    <icon src="https://iptv-epg.org/images/_YlIjOc5UjusOhQol7JQKa-zstR2uC4J4XIxOYStLQVXJYqRMN1nde5C-WuEmvf2MGkwPHNAorXcr7eKfCMYR7e_aqpBrjJrS5tce4VLKh4" />
+    <title lang="en">Tracker</title>
+    <new />
+  </programme>
+  <programme start="20261207023000 +0000" stop="20261207033000 +0000" channel="CBSWWL.us">
     <category lang="en">Crime drama</category>
     <category lang="en">Drama</category>
     <category lang="en">Series</category>
@@ -16057,6 +15632,25 @@ Michael and Olivia defend a journalist who is framed for murder in a case that e
     <previously-shown />
     <title lang="en">Cupertino</title>
   </programme>
+  <programme start="20261207033000 +0000" stop="20261207043000 +0000" channel="CBSWWL.us">
+    <category lang="en">Drama</category>
+    <category lang="en">Law</category>
+    <category lang="en">Series</category>
+    <credits>
+      <actor>Mike Colter</actor>
+      <actor>Rachel Keller</actor>
+      <actor>Ella Stiller</actor>
+      <actor>Nik Dodani</actor>
+      <actor>Busy Philipps</actor>
+      <actor>Renée Goldsberry</actor>
+    </credits>
+    <desc lang="en">S01 E08 — Judith &amp; Michael
+Michael and Olivia defend a journalist who is framed for murder in a case that exposes the vast surveillance apparatus tracking every American; Bo tries to reconnect with Christy and the team.</desc>
+    <episode-num>S01 E08</episode-num>
+    <icon src="https://iptv-epg.org/images/PCntEJUx0CT3ssBNcHVk3fKGGI5HUav0mdsHrLNTCDbmCnmO28_r-hmXWSypd99rhOxS4Vpaz0N4O5TBEJ7MnKV8IL8uh0mVHdr_ZY4F74A" />
+    <previously-shown />
+    <title lang="en">Cupertino</title>
+  </programme>
   <programme start="20261207033000 +0000" stop="20261207060000 +0000" channel="CWKTLA.us">
     <category lang="en">Comedy</category>
     <category lang="en">Holiday</category>
@@ -17116,6 +16710,13 @@ El uso de magia por parte de Billie fuera de la guarida la mete en problemas con
     <title lang="en">News First at 10</title>
     <new />
   </programme>
+  <programme start="20261207043000 +0000" stop="20261207050000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <icon src="https://iptv-epg.org/images/281OahLQLOK1kgpPPLWL9uS0rRNM9bWJE_aueZslW_Fu2qRdmG4uIUqfwuj3yAPKYpXXcN6ljQqcv2ZaYQpLwgA5NCnU4wwfw7Q_ZNUv-e0" />
+    <title lang="en">WWL Louisiana News at 10pm</title>
+    <new />
+  </programme>
   <programme start="20261207043000 +0000" stop="20261207050000 +0000" channel="CartoonNetwork.us">
     <category lang="en">Action</category>
     <category lang="en">Adventure</category>
@@ -17629,6 +17230,12 @@ An in-depth look at topics from politics to personal finance, featuring watchdog
     <icon src="https://iptv-epg.org/images/6R8iRb_rWNGMYADJ3C0zLoXmhaZN-rc06UUGm8I3eJMALzcCJSipGSnExrzxWn3_jbdwI8nwUTk1NACxPp_YHe0hCZktJUXObBF2r-6OY2E" />
     <previously-shown />
     <title lang="en">InvestigateTV+ Weekend</title>
+  </programme>
+  <programme start="20261207050000 +0000" stop="20261207053000 +0000" channel="CBSWWL.us">
+    <category lang="en">Special</category>
+    <desc lang="en">4th Down on Four</desc>
+    <icon src="https://iptv-epg.org/images/9ADnLvOLD6QtRRHDsavEc_9wTFijOJr8hrOdAwtNLkZRM63lPtgIansLXFeK2dQt-5GFSPWQdpPpy7gCLLzPgT67_jMlJI3AXlXbqGYDO_k" />
+    <title lang="en">4th Down on Four</title>
   </programme>
   <programme start="20261207050000 +0000" stop="20261207060000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">Crime drama</category>
@@ -18419,6 +18026,13 @@ Gormley tries to locate a former NYPD detective he believes may be a threat to F
     <previously-shown />
     <title lang="en">Blue Bloods</title>
   </programme>
+  <programme start="20261207053000 +0000" stop="20261207060000 +0000" channel="CBSWWL.us">
+    <category lang="en">Religious</category>
+    <date>1999</date>
+    <desc lang="en">Joel and Victoria Osteen's message of unconditional love and unending hope reaches everyone across the world.</desc>
+    <icon src="https://iptv-epg.org/images/ky-i0NVYzm3y5OnNckS6Ahe_VfQIu25vlQwegOYkPQNUg9Kfv018vOJbULbq4akhRJJsku-nUH8YFv3RAKviLvZV4Tbt5guQ76x0wtOsxQg" />
+    <title lang="en">Joel Osteen</title>
+  </programme>
   <programme start="20261207053000 +0000" stop="20261207060000 +0000" channel="CartoonNetwork.us">
     <category lang="en">Comedy</category>
     <category lang="en">Thriller</category>
@@ -18867,6 +18481,18 @@ From Bedford, Va.</desc>
     <icon src="https://iptv-epg.org/images/Qcn9umelEJcesuzE47ZPsmY5pUNhyvAFJQfNECuZgL5QVfZ2-YuOIiSkCdWIEhzpzTEq0PU9dCXjJ19Dr_7CxOMYDeypZi5TiHfkvXCMIB4" />
     <previously-shown />
     <title lang="en">Disc Golf Pro Tour</title>
+  </programme>
+  <programme start="20261207060000 +0000" stop="20261207063000 +0000" channel="CBSWWL.us">
+    <category lang="en">Interview</category>
+    <category lang="en">Sports talk</category>
+    <category lang="en">Series</category>
+    <category>Sports</category>
+    <desc lang="en">S08 E14 — Chris Bosh
+Two-time NBA champion and Hall of Famer Chris Bosh.</desc>
+    <episode-num>S08 E14</episode-num>
+    <icon src="https://iptv-epg.org/images/IQDZE-Ze0E1gENmerjrXSyQZYQwmQkAzSFdsa3gh_R_jHPwn_ohOybEh12U8SWs6sP2pdB-qYeSO6AnhSBgB5pq9uxCRbr_jz-i8KW2AueY" />
+    <title lang="en">Game Time With Boomer Esiason</title>
+    <new />
   </programme>
   <programme start="20261207060000 +0000" stop="20261207070000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">Drama</category>
@@ -19652,6 +19278,18 @@ McCall races to find Dante when he's abducted by a pair of panicked deputies who
     <previously-shown />
     <title lang="en">The Equalizer</title>
   </programme>
+  <programme start="20261207063000 +0000" stop="20261207070000 +0000" channel="CBSWWL.us">
+    <category lang="en">Interview</category>
+    <category lang="en">Sports talk</category>
+    <category lang="en">Series</category>
+    <category>Sports</category>
+    <desc lang="en">S17 E09 — Chuck Lorre
+"In Depth" goes behind the scenes at the Warner Brothers lot with Chuck Lorre, the "King of Sitcoms"; Lorre reflects on four decades of creating some of television's biggest hits, and discusses his falling-out and reconciliation with Charlie Sheen.</desc>
+    <episode-num>S17 E09</episode-num>
+    <icon src="https://iptv-epg.org/images/8MlSnc0ANmeAY2R5qp78F51rjvojwqsAzoTw3qIRix_06ektUUTMF42jkCI9pTUwTVWqHg41YOJebqRduo1dlGz6vxujdlY_UnvXpqVryU4" />
+    <title lang="en">In Depth With Graham Bensinger</title>
+    <new />
+  </programme>
   <programme start="20261207063000 +0000" stop="20261207070000 +0000" channel="CartoonNetwork.us">
     <category lang="en">Animated</category>
     <category lang="en">Sitcom</category>
@@ -20041,6 +19679,16 @@ From Las Vegas to London and everywhere in-between such as Russia, Bahamas, Chin
     <icon src="https://iptv-epg.org/images/dEnP1AmAbWq2Xl2FzyqXy-gFpHlev5W4MtKw_0v2QsqeNrdpZUDL3NDmXJ4Uw6hGjSs922OnV6l-FRVX9U44p4ATQGxTau4d9GqyeFMKfCQ" />
     <previously-shown />
     <title lang="en">Super High Roller Bowl</title>
+  </programme>
+  <programme start="20261207070000 +0000" stop="20261207073000 +0000" channel="CBSWWL.us">
+    <category lang="en">Multi-sport event</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S02 E04 — Olympics - Diving
+China is the undeniable superpower of world diving.</desc>
+    <episode-num>S02 E04</episode-num>
+    <icon src="https://iptv-epg.org/images/EA61Mc1P3pIu-SGvKYC2f102WvzxWjDe4ROKXQ5a7AgRkI44tiHV7Bh7OfygVOkmPC4brgcgxPq5-UdsZPYI3WNHr2nV-05xJ8OXADOd09w" />
+    <previously-shown />
+    <title lang="en">The Iconic</title>
   </programme>
   <programme start="20261207070000 +0000" stop="20261207073500 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">News</category>
@@ -20775,6 +20423,16 @@ McCall receives a desperate plea for help, that leads her into a confrontation w
     <previously-shown />
     <title lang="en">The Equalizer</title>
   </programme>
+  <programme start="20261207073000 +0000" stop="20261207080000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S01 E72
+Host Matt Iseman goes beyond the field of play to break down the most important cultural, entertainment and business stories in the world of sports.</desc>
+    <episode-num>S01 E72</episode-num>
+    <icon src="https://iptv-epg.org/images/krJ3B2Eu6lxgfw3BXn3356FbFrEOJiTBB5rfcs5Zi0KuYYEOWKMX9ibWBJpT34Y-bIaHPqtpBq87WQwRnMbnFUIsSVh2f6HSi8fDA9G7RbA" />
+    <title lang="en">Front Office Sports Tonight</title>
+    <new />
+  </programme>
   <programme start="20261207073000 +0000" stop="20261207080000 +0000" channel="CartoonNetwork.us">
     <category lang="en">Action</category>
     <category lang="en">Adventure</category>
@@ -21377,6 +21035,14 @@ From Las Vegas to London and everywhere in-between such as Russia, Bahamas, Chin
     <icon src="https://iptv-epg.org/images/dEnP1AmAbWq2Xl2FzyqXy-gFpHlev5W4MtKw_0v2QsqeNrdpZUDL3NDmXJ4Uw6hGjSs922OnV6l-FRVX9U44p4ATQGxTau4d9GqyeFMKfCQ" />
     <previously-shown />
     <title lang="en">Super High Roller Bowl</title>
+  </programme>
+  <programme start="20261207080000 +0000" stop="20261207083000 +0000" channel="CBSWWL.us">
+    <category lang="en">Interview</category>
+    <category lang="en">Sports talk</category>
+    <category>Sports</category>
+    <desc lang="en">Renowned journalist Graham Bensinger interviews some of the biggest names in sports, discussing their lives and careers and some controversial topics.</desc>
+    <icon src="https://iptv-epg.org/images/8MlSnc0ANmeAY2R5qp78F51rjvojwqsAzoTw3qIRix_06ektUUTMF42jkCI9pTUwTVWqHg41YOJebqRduo1dlGz6vxujdlY_UnvXpqVryU4" />
+    <title lang="en">In Depth With Graham Bensinger</title>
   </programme>
   <programme start="20261207080000 +0000" stop="20261207083000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">Community</category>
@@ -22030,6 +21696,17 @@ When Grace admits she's not sure who's the father of her baby, Karen orchestrate
     <title lang="en">CBS News Roundup</title>
     <new />
   </programme>
+  <programme start="20261207083000 +0000" stop="20261207090000 +0000" channel="CBSWWL.us">
+    <category lang="en">Auto</category>
+    <category lang="en">Newsmagazine</category>
+    <category lang="en">Series</category>
+    <date>2024</date>
+    <desc lang="en">NHRA Drivers
+Alexis DeJoria; Shawn Reed; Antron Brown.</desc>
+    <icon src="https://iptv-epg.org/images/negaBzNyRcuIwSV4YiMtSh2pNFOkaIEJcvhGh2Sq__sqihdZoih4_aqmsQIkV5SAD93U34B0zoyTJRKTHkodwnX_wNK5a6HPkilKbz8tukw" />
+    <previously-shown />
+    <title lang="en">Cars.TV</title>
+  </programme>
   <programme start="20261207083000 +0000" stop="20261207090000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">Consumer</category>
     <desc lang="en">Explore the groundbreaking discoveries of Dianetics: The Modern Science of Mental Health. You'll learn how to eliminate stress, gain self-confidence and achieve your full potential. Begin the greatest adventure of all-the adventure you take.</desc>
@@ -22452,6 +22129,14 @@ From Las Vegas to London and everywhere in-between such as Russia, Bahamas, Chin
     <icon src="https://iptv-epg.org/images/dEnP1AmAbWq2Xl2FzyqXy-gFpHlev5W4MtKw_0v2QsqeNrdpZUDL3NDmXJ4Uw6hGjSs922OnV6l-FRVX9U44p4ATQGxTau4d9GqyeFMKfCQ" />
     <previously-shown />
     <title lang="en">Super High Roller Bowl</title>
+  </programme>
+  <programme start="20261207090000 +0000" stop="20261207100000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <date>2024</date>
+    <desc lang="en">The headlines one needs to know overnight... plus, a roundup of MoneyWatch, health, consumer and up-to-the-minute technology news, the latest weather, and inspiring stories of kindness and hope.</desc>
+    <icon src="https://iptv-epg.org/images/P1vuDo4UpYXRGHPxdn_FZlKDffkc-evvvTopC-EIAzx9V7w9KDdw1gYrskQcm1VEw2yusgppTCNNdduME7k-GIwnw-PYwONXagkgBAd6ICU" />
+    <title lang="en">CBS News Roundup</title>
+    <new />
   </programme>
   <programme start="20261207090000 +0000" stop="20261207100000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">Crime drama</category>
@@ -23674,6 +23359,14 @@ From Las Vegas to London and everywhere in-between such as Russia, Bahamas, Chin
     <title lang="en">CBS News Mornings</title>
     <new />
   </programme>
+  <programme start="20261207100000 +0000" stop="20261207103000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <date>2024</date>
+    <desc lang="en">CBS News Mornings broadcasts on weekdays and offers viewers up-to-date news, comprehensive weather forecasts, and highlights from the world of sports.</desc>
+    <icon src="https://iptv-epg.org/images/VSh0WwnnRguV7o4QzMwrl6JiXWB687KyYOMMeA9U2OCocpdNK-xEfWKLmgjiY_tmjplfMpp_El3bwQ13tKDsB3-JoBLDk8dHhOlErUPm7F8" />
+    <title lang="en">CBS News Mornings</title>
+    <new />
+  </programme>
   <programme start="20261207100000 +0000" stop="20261207110000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">Crime drama</category>
     <category lang="en">Series</category>
@@ -24375,6 +24068,14 @@ With Louis's help, Molloy delves into a haunted memory of his own.</desc>
     <title lang="en">CBS News Mornings</title>
     <new />
   </programme>
+  <programme start="20261207103000 +0000" stop="20261207110000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <date>2024</date>
+    <desc lang="en">CBS News Mornings broadcasts on weekdays and offers viewers up-to-date news, comprehensive weather forecasts, and highlights from the world of sports.</desc>
+    <icon src="https://iptv-epg.org/images/VSh0WwnnRguV7o4QzMwrl6JiXWB687KyYOMMeA9U2OCocpdNK-xEfWKLmgjiY_tmjplfMpp_El3bwQ13tKDsB3-JoBLDk8dHhOlErUPm7F8" />
+    <title lang="en">CBS News Mornings</title>
+    <new />
+  </programme>
   <programme start="20261207103000 +0000" stop="20261207110000 +0000" channel="CartoonNetwork.us">
     <category lang="en">Animated</category>
     <category lang="en">Sitcom</category>
@@ -24849,6 +24550,13 @@ ACC Huddle, ACC Network's signature football show, airs on Saturday mornings thi
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <icon src="https://iptv-epg.org/images/63PUA4GAUx-DCFLBvTvVbb5rvfpQ_JEhFAgpfpbBzZcSBSQgjk0kSMBWh0zlSTTO7tdOj6JbsYOqTCLwtmbGr6HrEBOrT8yS3MKtrFd5f0w" />
     <title lang="en">Today in Alabama 5:00</title>
+    <new />
+  </programme>
+  <programme start="20261207110000 +0000" stop="20261207120000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <desc lang="en">News coverage to start the day.</desc>
+    <icon src="https://iptv-epg.org/images/4esB_fItjwVPNPF2AmUBEEkc_uCto9_gL9_2gmWgV_ji7qLlL3kEUtO3Y8aMLFkP9JRWepOUw00K2jezV2MVOFvVFKaiHS1ZSjB9ikHAvS8" />
+    <title lang="en">WWL Louisiana Morning News at 5 a.m.</title>
     <new />
   </programme>
   <programme start="20261207110000 +0000" stop="20261207120000 +0000" channel="CBSWest_KCBS.us">
@@ -26243,6 +25951,13 @@ Moe's protégée, Mary Padian, gives new buyer Jenny Grumbles a run for her mone
     <title lang="en">News 4 This Morning at 6a</title>
     <new />
   </programme>
+  <programme start="20261207120000 +0000" stop="20261207130000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <desc lang="en">Stay in the know with Southeast Louisiana's top stories to start your workday.</desc>
+    <icon src="https://iptv-epg.org/images/BbNM0FkPPn_61VbxUKHLyqLRhmEutXVyK4sTwkWkp33_uJpKRWXiU8PWX2AMFBoa3Q82ZQxBlwCJ6Py7cBCHdDpdRB0Ssl0y9ta_4MTnxos" />
+    <title lang="en">WWL Louisiana Morning News at 6 a.m.</title>
+    <new />
+  </programme>
   <programme start="20261207120000 +0000" stop="20261207123000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">News</category>
     <date>2024</date>
@@ -27552,6 +27267,15 @@ Darrell is at risk of losing the title of "The King of Montebello"; Brandi and J
     <title lang="en">The B1G Show</title>
   </programme>
   <programme start="20261207130000 +0000" stop="20261207150000 +0000" channel="CBSWTVY.us">
+    <category lang="en">News</category>
+    <category lang="en">Talk</category>
+    <category lang="en">Series</category>
+    <desc lang="en">Cara Delevingne and Mike Colter announce Golden Globe nominees; entrepreneur Ayesha Curry; actor Michael Shannon.</desc>
+    <icon src="https://iptv-epg.org/images/0BdzKEfu36VwBUVVpEthYcdIIOpyhDpek6Vt4Ualo6jUopSTyeG1NWtrmWndbtO0L6l0psbChbIVzMWPSjiPChwz34UKdOhBFDAHpi4lrsw" />
+    <title lang="en">CBS Mornings</title>
+    <new />
+  </programme>
+  <programme start="20261207130000 +0000" stop="20261207150000 +0000" channel="CBSWWL.us">
     <category lang="en">News</category>
     <category lang="en">Talk</category>
     <category lang="en">Series</category>
@@ -29938,6 +29662,13 @@ Actress Danielle Brooks; actress Nicola Coughlan (Hulu's "Only Murders in the Bu
     <title lang="en">Live with Kelly and Mark</title>
     <new />
   </programme>
+  <programme start="20261207150000 +0000" stop="20261207160000 +0000" channel="CBSWWL.us">
+    <category lang="en">Talk</category>
+    <desc lang="en">Malik Mingo informs on topics such as family, health and wellness, beauty and fashion and more.</desc>
+    <icon src="https://iptv-epg.org/images/Uyr5C5VtzZ01RpYIcJ78FsVxhQvlJL_-oOUcHvX_BfWRyVrmNp3Fmc2x6x-YSIUpSSSq7K_SzHoYBgmM2o2aASHlKnDLh9wDnHgCq1J9ZvA" />
+    <title lang="en">Great Day Louisiana</title>
+    <new />
+  </programme>
   <programme start="20261207150000 +0000" stop="20261207170000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">News</category>
     <category lang="en">Talk</category>
@@ -31165,6 +30896,16 @@ Television's longest-running game show, featuring host Drew Carey, where audienc
     <title lang="en">The Price Is Right</title>
     <new />
   </programme>
+  <programme start="20261207160000 +0000" stop="20261207170000 +0000" channel="CBSWWL.us">
+    <category lang="en">Game show</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S55 E54
+Television's longest-running game show, featuring host Drew Carey, where audience members try to win cash and prizes.</desc>
+    <episode-num>S55 E54</episode-num>
+    <icon src="https://iptv-epg.org/images/GGZFyk9YEKycV0r4uJQ1mfT5aLbPrEJs_DwQP5ho1M5CznmfOl5oVRVmLs_7iZdA4hTfKco9NZNkGfmLZOwnMk0QRHiMn5m0D1ReI2RIt9A" />
+    <title lang="en">The Price Is Right</title>
+    <new />
+  </programme>
   <programme start="20261207160000 +0000" stop="20261207163000 +0000" channel="CartoonNetwork.us">
     <category lang="en">Adventure</category>
     <category lang="en">Animated</category>
@@ -32285,6 +32026,30 @@ The sun beats down in Oceanside, Calif., bringing out all the parasols; Dusty an
     <live />
   </programme>
   <programme start="20261207170000 +0000" stop="20261207180000 +0000" channel="CBSWTVY.us">
+    <category lang="en">Soap</category>
+    <category lang="en">Series</category>
+    <credits>
+      <actor>Peter Bergman</actor>
+      <actor>Eric Braeden</actor>
+      <actor>Christel Khalil</actor>
+      <actor>Melody Scott</actor>
+      <actor>Michelle Stafford</actor>
+      <actor>Sharon Case</actor>
+      <actor>Sean Dominic</actor>
+      <actor>Melissa Egan</actor>
+      <actor>Conner Floyd</actor>
+      <actor>Rory Gibson</actor>
+      <actor>Camryn Grimes</actor>
+      <actor>Mark Grossman</actor>
+    </credits>
+    <desc lang="en">S54 E41
+Victor gives Adam and Claire their marching orders; Victoria and Kyle work together to stop their families feuding; Cane lashes out at Billy.</desc>
+    <episode-num>S54 E41</episode-num>
+    <icon src="https://iptv-epg.org/images/tAlg58MjqJ8ghhdVkW5sozVMqJPMgqidJY-P0tELTFWS7FFDRI1wMAHWi92DLaWv6ZV_eeqfqhCZ2ooMMYCj-T1boiuHIxBtA8sCIRkTm6E" />
+    <title lang="en">The Young and the Restless</title>
+    <new />
+  </programme>
+  <programme start="20261207170000 +0000" stop="20261207180000 +0000" channel="CBSWWL.us">
     <category lang="en">Soap</category>
     <category lang="en">Series</category>
     <credits>
@@ -33706,6 +33471,13 @@ Snap-to-snap 60-minute presentation of a Big Ten Football game.</desc>
     <title lang="en">Live at Lunch</title>
     <new />
   </programme>
+  <programme start="20261207180000 +0000" stop="20261207183000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <desc lang="en">Local and regional news coverage.</desc>
+    <icon src="https://iptv-epg.org/images/lQtjSWoAHcC-Xy_WZKVR8v4MlcPFDMUJc0LIho3WQ9AsUmdedU5AHg2YIUu3EhWVjholM1mhUCcMdur-1I8VYTunLor9CESscjJsqhJENEE" />
+    <title lang="en">WWL Louisiana News at Noon</title>
+    <new />
+  </programme>
   <programme start="20261207180000 +0000" stop="20261207190000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">Game show</category>
     <category lang="en">Series</category>
@@ -34338,6 +34110,32 @@ Steffy desperately tries to explain her actions; Electra learns the truth about 
     <title lang="en">The Bold and the Beautiful</title>
     <new />
   </programme>
+  <programme start="20261207183000 +0000" stop="20261207190000 +0000" channel="CBSWWL.us">
+    <category lang="en">Drama</category>
+    <category lang="en">Romance</category>
+    <category lang="en">Soap</category>
+    <category lang="en">Series</category>
+    <credits>
+      <actor>Katherine Kelly Lang</actor>
+      <actor>Jacqueline MacInnes Wood</actor>
+      <actor>Thorsten Kaye</actor>
+      <actor>Scott Clifton</actor>
+      <actor>Heather Tom</actor>
+      <actor>Don Diamont</actor>
+      <actor>Darin Brooks</actor>
+      <actor>John McCook</actor>
+      <actor>Lawrence Saint-Victor</actor>
+      <actor>Kimberlin Brown</actor>
+      <actor>Alley Mills</actor>
+      <actor>Jeremy Valdez</actor>
+    </credits>
+    <desc lang="en">S40 E63
+Steffy desperately tries to explain her actions; Electra learns the truth about Dylan; Finn makes a vow to Taylor.</desc>
+    <episode-num>S40 E63</episode-num>
+    <icon src="https://iptv-epg.org/images/FhDZE0-89gibPIZhdKu8sBNY9tAUgMPwn42K7PeQOkXrrN-yzDOetcNajVCgcMP-UY9PHEupP4gUBG8km1FCqUEVFB1tgqYx3zyqkkWLNk8" />
+    <title lang="en">The Bold and the Beautiful</title>
+    <new />
+  </programme>
   <programme start="20261207183000 +0000" stop="20261207184500 +0000" channel="CartoonNetwork.us">
     <category lang="en">Action</category>
     <category lang="en">Adventure</category>
@@ -34889,6 +34687,31 @@ In Jefferson, a traffic stop introduces officers to a chihuahua puppy. In Nye Co
     <new />
   </programme>
   <programme start="20261207190000 +0000" stop="20261207200000 +0000" channel="CBSWTVY.us">
+    <category lang="en">Drama</category>
+    <category lang="en">Soap</category>
+    <category lang="en">Series</category>
+    <credits>
+      <actor>Clifton Davis</actor>
+      <actor>Tamara Tunie</actor>
+      <actor>Daphne Duplaix</actor>
+      <actor>Karla Mosley</actor>
+      <actor>Maurice Johnson</actor>
+      <actor>Brandon Claybon</actor>
+      <actor>Sean Freeman</actor>
+      <actor>Timon Kyle Durrett</actor>
+      <actor>Arielle Prepetit</actor>
+      <actor>Marquita Goings</actor>
+      <actor>Ambyr Michelle</actor>
+      <actor>Colby Muhammad</actor>
+    </credits>
+    <desc lang="en">S02 E224
+The Duprees receive long-awaited answers; Kat seeks solace in Martin and Ted; Izaiah tends to Eva; Vanessa grapples with lasting fear.</desc>
+    <episode-num>S02 E224</episode-num>
+    <icon src="https://iptv-epg.org/images/7HdqF7yRU5HhuN567plONVoWD6qlamOQRJATpl5BnbuANPISpTf9asNalNwNutIfFlw88dH767bPqwEH9fCxGCUaun7s-1ht4LkjsSadygw" />
+    <title lang="en">Beyond the Gates</title>
+    <new />
+  </programme>
+  <programme start="20261207190000 +0000" stop="20261207200000 +0000" channel="CBSWWL.us">
     <category lang="en">Drama</category>
     <category lang="en">Soap</category>
     <category lang="en">Series</category>
@@ -36125,6 +35948,16 @@ Contestants in quirky costumes bargain with host Wayne Brady, trading for cash o
     <title lang="en">Let's Make a Deal</title>
     <new />
   </programme>
+  <programme start="20261207200000 +0000" stop="20261207210000 +0000" channel="CBSWWL.us">
+    <category lang="en">Game show</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S18 E54
+Contestants in quirky costumes bargain with host Wayne Brady, trading for cash or mystery prizes.</desc>
+    <episode-num>S18 E54</episode-num>
+    <icon src="https://iptv-epg.org/images/04GoMjHvKZUz26jk9r10CwCSqY-r4kVnjQwJINl6GrQJWWX9GJc2OvBvXRl2IywlDplF4lFYdJJHxglpno4HQzCvv25FnZetyAVxUQdwqQk" />
+    <title lang="en">Let's Make a Deal</title>
+    <new />
+  </programme>
   <programme start="20261207200000 +0000" stop="20261207210000 +0000" channel="CWKTLA.us">
     <category lang="en">News</category>
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
@@ -37341,6 +37174,16 @@ In Richland, police engage in two separate foot chases while searching for a sus
     <previously-shown />
     <title lang="en">Aging Untold</title>
   </programme>
+  <programme start="20261207210000 +0000" stop="20261207213000 +0000" channel="CBSWWL.us">
+    <category lang="en">Game show</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S27 E15
+Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <episode-num>S27 E15</episode-num>
+    <icon src="https://iptv-epg.org/images/zV9LJ6T6tfJaHB6S9y7Q4z_ASaZ5M_Coou9aN_964J-TWZ2B334-A0EdAi7vlgH44vpq2Qrw8KbMPe4o0EFLMeauGtMBLdcD4DAifKZqAPg" />
+    <previously-shown />
+    <title lang="en">Family Feud</title>
+  </programme>
   <programme start="20261207210000 +0000" stop="20261207220000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">Drama</category>
     <category lang="en">Soap</category>
@@ -38035,6 +37878,16 @@ Kiff y Barry tienen que guardar una gran suma de dinero a buen recaudo. / Kiff y
     <title lang="en">Local Mingle</title>
     <new />
   </programme>
+  <programme start="20261207213000 +0000" stop="20261207220000 +0000" channel="CBSWWL.us">
+    <category lang="en">Game show</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S27 E16
+Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <episode-num>S27 E16</episode-num>
+    <icon src="https://iptv-epg.org/images/zV9LJ6T6tfJaHB6S9y7Q4z_ASaZ5M_Coou9aN_964J-TWZ2B334-A0EdAi7vlgH44vpq2Qrw8KbMPe4o0EFLMeauGtMBLdcD4DAifKZqAPg" />
+    <previously-shown />
+    <title lang="en">Family Feud</title>
+  </programme>
   <programme start="20261207213000 +0000" stop="20261207214500 +0000" channel="CartoonNetwork.us">
     <category lang="en">Animated</category>
     <category lang="en">Children</category>
@@ -38441,6 +38294,13 @@ The No. 22 Black Knights (11-1) contest their annual match with the Midshipmen (
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <icon src="https://iptv-epg.org/images/xbP2ix2RX2NzjqNinfdatVb3CKDfuiBL0jI3EeWOXXSm0_oxZTSzaJQxYAOy-4K076BLyb7zyjgLTyUPlcYCUZA8wQwZX1uv6yVGc5wY0OI" />
     <title lang="en">News First at Four</title>
+    <new />
+  </programme>
+  <programme start="20261207220000 +0000" stop="20261207230000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <icon src="https://iptv-epg.org/images/QiAKocy3q27fk50Qn8o4vTOP2xLS7oPPWUaXY9fxp5rHlX4sl6OCXI9lHePQYojH39A4opkzw3wYRoi5mmBcYLlR0GuYePNwHIQADWKON4Y" />
+    <title lang="en">WWL Louisiana News at 4pm</title>
     <new />
   </programme>
   <programme start="20261207220000 +0000" stop="20261207223000 +0000" channel="CBSWest_KCBS.us">
@@ -39734,6 +39594,13 @@ Snap-to-snap 60-minute presentation of a Big Ten Football game.</desc>
     <title lang="en">News4 at 5p</title>
     <new />
   </programme>
+  <programme start="20261207230000 +0000" stop="20261207233000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <desc lang="en">Local and regional news coverage.</desc>
+    <icon src="https://iptv-epg.org/images/XM6w_6KU_j51PwWQpNety1aSwzryZo2kSJr7HSGT7dsIZgjdmnTjH_zQrHPhLW3khgiFFOBrav280_vW5kJKNprWQ1svmn9QTWimKAQgyQ8" />
+    <title lang="en">WWL Louisiana News at 5pm</title>
+    <new />
+  </programme>
   <programme start="20261207230000 +0000" stop="20261207233000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">Law</category>
     <category lang="en">Reality</category>
@@ -40372,6 +40239,14 @@ As Deborah and Ava's feud threatens the future of their show, Jimmy and Kayla ha
     <title lang="en">CBS Evening News</title>
     <new />
   </programme>
+  <programme start="20261207233000 +0000" stop="20261208000000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <category lang="en">Series</category>
+    <desc lang="en">Tony Dokoupil shares the day's most important stories, delivering context and depth to bring greater understanding to one's world.</desc>
+    <icon src="https://iptv-epg.org/images/5ThNFQE_c9gorifNC136JFxgJSJXKVSjhDzjfjrMUR9fMo_S9yduz5gExzFRt_IYK8pnALKfRd5er16TEISp8iextGRBC2mH3c1bvVQJqiM" />
+    <title lang="en">CBS Evening News</title>
+    <new />
+  </programme>
   <programme start="20261207233000 +0000" stop="20261208000000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">Law</category>
     <category lang="en">Reality</category>
@@ -40879,6 +40754,13 @@ In El Paso, officers race to a shots-fired call.</desc>
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <icon src="https://iptv-epg.org/images/9-WeQOy0D7Biqz8TX9N0-ccAF4VDanMx2C3cE7LQV1kKpfY9xFcpxdqjPA2M58PjZBLi26TW_xpdA3M7Nrnx5dH_mxzXv2uEidI0Snxbb6I" />
     <title lang="en">News 4 at 6p</title>
+    <new />
+  </programme>
+  <programme start="20261208000000 +0000" stop="20261208003000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <desc lang="en">Breaking news.</desc>
+    <icon src="https://iptv-epg.org/images/j_2BS1ietBsMzOjZYtCxJ0rNkg7jFEVNQOzqrbuJLf0v5omB8AlSXHXxPmvS1GhFhU2lcOg_jxJQOehJtlOOrUt3fyUVxSPAl74Z7ZSvEtY" />
+    <title lang="en">WWL Louisiana News at 6pm</title>
     <new />
   </programme>
   <programme start="20261208000000 +0000" stop="20261208010000 +0000" channel="CBSWest_KCBS.us">
@@ -41495,6 +41377,18 @@ In a classic game-show version of "Hangman," contestants solve word puzzles for 
     <title lang="en">Wheel of Fortune</title>
     <new />
   </programme>
+  <programme start="20261208003000 +0000" stop="20261208010000 +0000" channel="CBSWWL.us">
+    <category lang="en">Interview</category>
+    <category lang="en">Newsmagazine</category>
+    <category lang="en">Public affairs</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S39 E61 — Michigan Serial Killer
+The discovery in an accused serial killer's garage came as no surprise to his son and stepdaughter.</desc>
+    <episode-num>S39 E61</episode-num>
+    <icon src="https://iptv-epg.org/images/rMjZ3q3JiJwUFN2BvUphy7bFzjrWjTT393Fwpv3PMw3qI4uHmf3hd7fyM_fbUq4ZSE-_KCzqSkbMGPcIJ-QzJZXNqmbe72O0OVGWKpEyge4" />
+    <title lang="en">Inside Edition</title>
+    <new />
+  </programme>
   <programme start="20261208003000 +0000" stop="20261208010000 +0000" channel="CartoonNetwork.us">
     <category lang="en">Animated</category>
     <category lang="en">Sitcom</category>
@@ -41963,6 +41857,28 @@ From Dec. 10, 2012.</desc>
     <title lang="en">Army-Navy Express</title>
   </programme>
   <programme start="20261208010000 +0000" stop="20261208020100 +0000" channel="CBSWTVY.us">
+    <category lang="en">Action</category>
+    <category lang="en">Crime drama</category>
+    <category lang="en">Series</category>
+    <credits>
+      <actor>Missy Peregrym</actor>
+      <actor>Zeeko Zaki</actor>
+      <actor>Jeremy Sisto</actor>
+      <actor>Alana De La Garza</actor>
+      <actor>John Boyd</actor>
+      <actor>Katherine Renee Kane</actor>
+      <actor>Juliana Martinez</actor>
+      <actor>Ebonée Noel</actor>
+      <actor>Sela Ward</actor>
+    </credits>
+    <desc lang="en">S09 E09 — Perdition
+When an IRS Criminal Investigation agent is executed, Maggie and OA work to repair their strained partnership on a trip upstate to join the task force investigating a small-town church leader with a lengthy rap sheet.</desc>
+    <episode-num>S09 E09</episode-num>
+    <icon src="https://iptv-epg.org/images/df21JZYqtFYITQfq3B1UKwAnel0qGGFaGS2sKhE5bpr3YI5QtAg_-PoxrqmdW-lvK8wdXm-XysmWKTR2yh7_U5jvXI6fHWwtZtwsCNGqVvU" />
+    <title lang="en">FBI</title>
+    <new />
+  </programme>
+  <programme start="20261208010000 +0000" stop="20261208020100 +0000" channel="CBSWWL.us">
     <category lang="en">Action</category>
     <category lang="en">Crime drama</category>
     <category lang="en">Series</category>
@@ -43623,6 +43539,22 @@ Nikki enlists the help of the FBI's Jubal Valentine to investigate the disappear
     <title lang="en">CIA</title>
     <new />
   </programme>
+  <programme start="20261208020100 +0000" stop="20261208030000 +0000" channel="CBSWWL.us">
+    <category lang="en">Crime drama</category>
+    <category lang="en">Series</category>
+    <credits>
+      <actor>Tom Ellis</actor>
+      <actor>Nick Gehlfuss</actor>
+      <actor>Necar Zadegan</actor>
+      <actor>Natalee Linez</actor>
+    </credits>
+    <desc lang="en">S02 E09 — Past Lives
+Nikki enlists the help of the FBI's Jubal Valentine to investigate the disappearance of her former asset and his family from a sleepy suburban block.</desc>
+    <episode-num>S02 E09</episode-num>
+    <icon src="https://iptv-epg.org/images/tyyQ4OUys9DQHyLAqAQkEJnAFKQ9lUy3sY_PBkPQ2bsdB80XSpqVf_FemV48X6jiNseXIuZGG7UCAQ1HsVzZTzQgJevjTTrOfmfPcIR8Geo" />
+    <title lang="en">CIA</title>
+    <new />
+  </programme>
   <programme start="20261208020100 +0000" stop="20261208031500 +0000" channel="Starz.us">
     <category lang="en">Drama</category>
     <category lang="en">Series</category>
@@ -44292,6 +44224,16 @@ The No. 22 Black Knights (11-1) contest their annual match with the Midshipmen (
     <title lang="en">College Football</title>
   </programme>
   <programme start="20261208030000 +0000" stop="20261208040000 +0000" channel="CBSWTVY.us">
+    <category lang="en">Crime</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S02 E09 — Last Seen Online
+When teenager Britney Ujlaky vanishes from Elko, Nevada, a mysterious cowboy's pickup truck sends police chasing shadows, and a community has to ask: how well do we really know the people we trust?</desc>
+    <episode-num>S02 E09</episode-num>
+    <icon src="https://iptv-epg.org/images/sHANPRR1pLIUmaFO8YHzi5a5T1BUfrHb-hUw349BwRTuzh0ZkFgzYnDjKjA2pehrtUp42CYcCf6qvOMDQ7f4qEkxcC-FHEX0vCk3LmDRhGQ" />
+    <title lang="en">Harlan Coben's Final Twist</title>
+    <new />
+  </programme>
+  <programme start="20261208030000 +0000" stop="20261208040000 +0000" channel="CBSWWL.us">
     <category lang="en">Crime</category>
     <category lang="en">Series</category>
     <desc lang="en">S02 E09 — Last Seen Online
@@ -45333,6 +45275,13 @@ El Pompilius está atracado en el Calliope. El almirante Nemo y Rama invitan a D
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <icon src="https://iptv-epg.org/images/7y1cIwk21BvoRI1OcQRJk38SWd38h6hEE_y0N0SZ2O4eq9Pf9iRJUBMmiFOtXhINhskUe6wsGpIzyIEmdOfO539AAwBSInSltZR9fz7xT9c" />
     <title lang="en">News 4 at 10</title>
+    <new />
+  </programme>
+  <programme start="20261208040000 +0000" stop="20261208043500 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <icon src="https://iptv-epg.org/images/281OahLQLOK1kgpPPLWL9uS0rRNM9bWJE_aueZslW_Fu2qRdmG4uIUqfwuj3yAPKYpXXcN6ljQqcv2ZaYQpLwgA5NCnU4wwfw7Q_ZNUv-e0" />
+    <title lang="en">WWL Louisiana News at 10pm</title>
     <new />
   </programme>
   <programme start="20261208040000 +0000" stop="20261208050100 +0000" channel="CBSWest_KCBS.us">
@@ -46449,6 +46398,16 @@ Olga Namer; Donnivin Jordan; Harland Williams; Francisco Ramos.</desc>
     <previously-shown />
     <title lang="en">Comics Unleashed With Byron Allen</title>
   </programme>
+  <programme start="20261208043500 +0000" stop="20261208050500 +0000" channel="CBSWWL.us">
+    <category lang="en">Comedy</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S04 E147 — Olga Namer; Donnivin Jordan; Harland Williams; Francisco Ramos
+Olga Namer; Donnivin Jordan; Harland Williams; Francisco Ramos.</desc>
+    <episode-num>S04 E147</episode-num>
+    <icon src="https://iptv-epg.org/images/9SdjDwE8ocw-ez3x3Q31EvRYaowuJgK0xtYGu2cRWKiPIHeNliKqJnjidy5wjzTLnggWgO-bSlDTtuKvXYfhyFQjI9UuQD9XaVpLTEgqRXg" />
+    <previously-shown />
+    <title lang="en">Comics Unleashed With Byron Allen</title>
+  </programme>
   <programme start="20261208043500 +0000" stop="20261208052500 +0000" channel="SkyCinemaAction.uk">
     <category lang="en">Entertainment</category>
     <date>2026</date>
@@ -47273,6 +47232,16 @@ Bret Ernst; Donnell Rawlings; Adam Yenser; Liz Glazer.</desc>
     <previously-shown />
     <title lang="en">Comics Unleashed With Byron Allen</title>
   </programme>
+  <programme start="20261208050500 +0000" stop="20261208053500 +0000" channel="CBSWWL.us">
+    <category lang="en">Comedy</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S04 E17 — Bret Ernst; Donnell Rawlings; Adam Yenser; Liz Glazer
+Bret Ernst; Donnell Rawlings; Adam Yenser; Liz Glazer.</desc>
+    <episode-num>S04 E17</episode-num>
+    <icon src="https://iptv-epg.org/images/9SdjDwE8ocw-ez3x3Q31EvRYaowuJgK0xtYGu2cRWKiPIHeNliKqJnjidy5wjzTLnggWgO-bSlDTtuKvXYfhyFQjI9UuQD9XaVpLTEgqRXg" />
+    <previously-shown />
+    <title lang="en">Comics Unleashed With Byron Allen</title>
+  </programme>
   <programme start="20261208050500 +0000" stop="20261208060000 +0000" channel="SkyAtlantic.uk">
     <category lang="en">Documentary</category>
     <desc lang="en">S1 E4
@@ -47725,6 +47694,17 @@ Nur recuerda cómo se deshizo de la prometida de Tufan y logró tentarlo. La his
     <title lang="en">Leyla</title>
   </programme>
   <programme start="20261208053500 +0000" stop="20261208060500 +0000" channel="CBSWTVY.us">
+    <category lang="en">Comedy</category>
+    <category lang="en">Game show</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S10 E17 — Jamie Kennedy; Sheryl Underwood; Adam Carolla; Byron Allen; Caroline Rhea; Brad Williams
+Jamie Kennedy; Sheryl Underwood; Adam Carolla; Byron Allen; Caroline Rhea; Brad Williams.</desc>
+    <episode-num>S10 E17</episode-num>
+    <icon src="https://iptv-epg.org/images/H9tcBiVzuP9UDuihF4N1sD1pNX8yLWYAJXywir8I54gtPzvtdTM5TgUhg-WrEsxkQ6Q1jWwiSofQhNvRGaSGy8n2wAjCZ_zA_tF0vnljwRw" />
+    <previously-shown />
+    <title lang="en">Funny You Should Ask</title>
+  </programme>
+  <programme start="20261208053500 +0000" stop="20261208060500 +0000" channel="CBSWWL.us">
     <category lang="en">Comedy</category>
     <category lang="en">Game show</category>
     <category lang="en">Series</category>
@@ -48431,6 +48411,17 @@ Adam Carolla; Jackée Harry; Billy Gardell; Byron Allen; Annie Lederman; Brad Wi
     <previously-shown />
     <title lang="en">Funny You Should Ask</title>
   </programme>
+  <programme start="20261208060500 +0000" stop="20261208063500 +0000" channel="CBSWWL.us">
+    <category lang="en">Comedy</category>
+    <category lang="en">Game show</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S09 E19
+Adam Carolla; Jackée Harry; Billy Gardell; Byron Allen; Annie Lederman; Brad Williams.</desc>
+    <episode-num>S09 E19</episode-num>
+    <icon src="https://iptv-epg.org/images/H9tcBiVzuP9UDuihF4N1sD1pNX8yLWYAJXywir8I54gtPzvtdTM5TgUhg-WrEsxkQ6Q1jWwiSofQhNvRGaSGy8n2wAjCZ_zA_tF0vnljwRw" />
+    <previously-shown />
+    <title lang="en">Funny You Should Ask</title>
+  </programme>
   <programme start="20261208060500 +0000" stop="20261208074100 +0000" channel="CinemaxClassicsPacific.us">
     <category lang="en">Comedy</category>
     <category lang="en">Movie</category>
@@ -48916,6 +48907,18 @@ The discovery in an accused serial killer's garage came as no surprise to his so
     <icon src="https://iptv-epg.org/images/rMjZ3q3JiJwUFN2BvUphy7bFzjrWjTT393Fwpv3PMw3qI4uHmf3hd7fyM_fbUq4ZSE-_KCzqSkbMGPcIJ-QzJZXNqmbe72O0OVGWKpEyge4" />
     <title lang="en">Inside Edition</title>
     <new />
+  </programme>
+  <programme start="20261208063500 +0000" stop="20261208070500 +0000" channel="CBSWWL.us">
+    <category lang="en">Interview</category>
+    <category lang="en">Newsmagazine</category>
+    <category lang="en">Public affairs</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S39 E61 — Michigan Serial Killer
+The discovery in an accused serial killer's garage came as no surprise to his son and stepdaughter.</desc>
+    <episode-num>S39 E61</episode-num>
+    <icon src="https://iptv-epg.org/images/rMjZ3q3JiJwUFN2BvUphy7bFzjrWjTT393Fwpv3PMw3qI4uHmf3hd7fyM_fbUq4ZSE-_KCzqSkbMGPcIJ-QzJZXNqmbe72O0OVGWKpEyge4" />
+    <previously-shown />
+    <title lang="en">Inside Edition</title>
   </programme>
   <programme start="20261208063800 +0000" stop="20261208072300 +0000" channel="AMCPlus.us">
     <category lang="en">Drama</category>
@@ -49729,6 +49732,16 @@ Kandi moves in with Alan, causing tension in the house, since Charlie is having 
     <previously-shown />
     <title lang="en">Two and a Half Men</title>
   </programme>
+  <programme start="20261208070500 +0000" stop="20261208073500 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S01 E73
+Host Matt Iseman goes beyond the field of play to break down the most important cultural, entertainment and business stories in the world of sports.</desc>
+    <episode-num>S01 E73</episode-num>
+    <icon src="https://iptv-epg.org/images/krJ3B2Eu6lxgfw3BXn3356FbFrEOJiTBB5rfcs5Zi0KuYYEOWKMX9ibWBJpT34Y-bIaHPqtpBq87WQwRnMbnFUIsSVh2f6HSi8fDA9G7RbA" />
+    <title lang="en">Front Office Sports Tonight</title>
+    <new />
+  </programme>
   <programme start="20261208070500 +0000" stop="20261208084200 +0000" channel="HBOComedy.us">
     <category lang="en">Adventure</category>
     <category lang="en">Animated</category>
@@ -50102,6 +50115,14 @@ An entertaining daily business news show giving everyday Americans an edge in th
     <icon src="https://iptv-epg.org/images/L2y2BEfyASZ8TotqgMySttAzV3gu7fqeDUlapmsvoGSzrD-_zKERhim_8-Xo_mCyyVq3t2lb_ZaPqej3_CZnvubMabGuaAPoMlqpHZ_jhE0" />
     <title lang="en">Business First With Angela Miles</title>
     <new />
+  </programme>
+  <programme start="20261208073500 +0000" stop="20261208080500 +0000" channel="CBSWWL.us">
+    <category lang="en">Consumer</category>
+    <category lang="en">Shopping</category>
+    <category lang="en">Variety</category>
+    <desc lang="en">Paid programming.</desc>
+    <icon src="https://iptv-epg.org/images/l94SjPcRIYJoiCooeiuJ5OEF2D-vKypyantKVvBqCdCZP1bTHxkzIP6knENKzfJtois3t9ITpMtFVo6_sN2NtFkdNxN06lpAntGm27jcm64" />
+    <title lang="en">Paid Programming</title>
   </programme>
   <programme start="20261208073500 +0000" stop="20261208080500 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">Comedy</category>
@@ -51026,6 +51047,16 @@ In Richland, a high-speed pursuit ends in a crash; in Indiana, a wily coyote out
     <title lang="en">CBS News Roundup</title>
     <new />
   </programme>
+  <programme start="20261208080500 +0000" stop="20261208083500 +0000" channel="CBSWWL.us">
+    <category lang="en">Crime</category>
+    <category lang="en">Reality</category>
+    <category lang="en">Series</category>
+    <desc lang="en">Apartment Resident Strangles Neighbor; Penske Truck High Speed Chase Ends in Rollover Crash
+Crimes from across the country that have been captured by ordinary people on their smartphones; stories of victims, witnesses, law enforcement and the videographers themselves.</desc>
+    <icon src="https://iptv-epg.org/images/xgycFmbE0inJUNVlx0XoHXKo5s_FFFPExV7QPEZPwp2Eyr8egY75MhMpy3o8wGvZ05J-6g-Zu_ZDNjvo5zRiVAVryBtR6BFbt-BF-7X-w8A" />
+    <previously-shown />
+    <title lang="en">iCRIME With Elizabeth Vargas</title>
+  </programme>
   <programme start="20261208080500 +0000" stop="20261208083500 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">Comedy</category>
     <category lang="en">Series</category>
@@ -51421,6 +51452,16 @@ La abuela desafía al dueño del restaurante local a un "juego de pasteles" para
     <icon src="https://iptv-epg.org/images/wB0Rb3qZig4_Q-Pg9zWuk76aVBFc0q-yfoC8iWnmk652j41I0XVqs4nHddOEvLKZx5bg9EXZNQ_TJzxNs3tq0g35RDrwCFmPX-PIHcdJM7oogHoqPDBRLwqoCmCwgKu28TV34fgaFIYYAqi8MhemLOZGpmQI9wJLv49LUQfXxz8q14A" />
     <title lang="es">Los Green en la gran ciudad</title>
     <title lang="en">Big City Greens</title>
+  </programme>
+  <programme start="20261208083500 +0000" stop="20261208090500 +0000" channel="CBSWWL.us">
+    <category lang="en">Crime</category>
+    <category lang="en">Reality</category>
+    <category lang="en">Series</category>
+    <desc lang="en">Suspect Sought Following Arson; \"Pool Pirates\" Caught on Camera Stealing Kiddie Pool
+Crimes from across the country that have been captured by ordinary people on their smartphones; stories of victims, witnesses, law enforcement and the videographers themselves.</desc>
+    <icon src="https://iptv-epg.org/images/xgycFmbE0inJUNVlx0XoHXKo5s_FFFPExV7QPEZPwp2Eyr8egY75MhMpy3o8wGvZ05J-6g-Zu_ZDNjvo5zRiVAVryBtR6BFbt-BF-7X-w8A" />
+    <previously-shown />
+    <title lang="en">iCRIME With Elizabeth Vargas</title>
   </programme>
   <programme start="20261208083500 +0000" stop="20261208090500 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">Comedy</category>
@@ -52210,6 +52251,14 @@ The SVU struggles to find a serial predator who uses a date rape drug that leave
     <icon src="https://iptv-epg.org/images/euuOaM_iCYF68_mqodkULQFihTJbQaMoDEHfxIKl1p8L_Vv1XLGRYZRw4sp_dWFyEfMOMVbDC82F2XBOK76dcLCj09YGNQh1z6AqZ2pK2Lg" />
     <title lang="en">Overwhelmed with IRS Debt? Keys to Resolving Tax Debt</title>
   </programme>
+  <programme start="20261208090500 +0000" stop="20261208100000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <date>2024</date>
+    <desc lang="en">The headlines one needs to know overnight... plus, a roundup of MoneyWatch, health, consumer and up-to-the-minute technology news, the latest weather, and inspiring stories of kindness and hope.</desc>
+    <icon src="https://iptv-epg.org/images/P1vuDo4UpYXRGHPxdn_FZlKDffkc-evvvTopC-EIAzx9V7w9KDdw1gYrskQcm1VEw2yusgppTCNNdduME7k-GIwnw-PYwONXagkgBAd6ICU" />
+    <title lang="en">CBS News Roundup</title>
+    <new />
+  </programme>
   <programme start="20261208090500 +0000" stop="20261208093500 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">Comedy</category>
     <category lang="en">Game show</category>
@@ -52944,6 +52993,14 @@ A daredevil from Naples uses Hurricane Irma as an excuse to throw a party for hi
     <desc lang="en">The show keeps it pretty simple, emphasizing the fun personalities and stories behind the players, injecting lifestyle and reality aspects to the game.</desc>
     <icon src="https://iptv-epg.org/images/VB2wXfeRPZTpG_7WnC0dEB3w1HAdj2DxnURy-OwvbDNjQEP3RW4ruywPLarWO8Ngcgc1SEhOXF_OtyQVL8iUsmkk3yFge-AkAKp0S3l2x9I" />
     <title lang="en">Poker Night in America</title>
+  </programme>
+  <programme start="20261208100000 +0000" stop="20261208103000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <date>2024</date>
+    <desc lang="en">CBS News Mornings broadcasts on weekdays and offers viewers up-to-date news, comprehensive weather forecasts, and highlights from the world of sports.</desc>
+    <icon src="https://iptv-epg.org/images/VSh0WwnnRguV7o4QzMwrl6JiXWB687KyYOMMeA9U2OCocpdNK-xEfWKLmgjiY_tmjplfMpp_El3bwQ13tKDsB3-JoBLDk8dHhOlErUPm7F8" />
+    <title lang="en">CBS News Mornings</title>
+    <new />
   </programme>
   <programme start="20261208100000 +0000" stop="20261208103000 +0000" channel="CartoonNetwork.us">
     <category lang="en">Action</category>
@@ -53746,6 +53803,14 @@ Nancy Green, la rebelde mamá de Grillo y Tilly, acaba de salir de prisión y pi
     <title lang="en">CBS News Mornings</title>
     <new />
   </programme>
+  <programme start="20261208103000 +0000" stop="20261208110000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <date>2024</date>
+    <desc lang="en">CBS News Mornings broadcasts on weekdays and offers viewers up-to-date news, comprehensive weather forecasts, and highlights from the world of sports.</desc>
+    <icon src="https://iptv-epg.org/images/VSh0WwnnRguV7o4QzMwrl6JiXWB687KyYOMMeA9U2OCocpdNK-xEfWKLmgjiY_tmjplfMpp_El3bwQ13tKDsB3-JoBLDk8dHhOlErUPm7F8" />
+    <title lang="en">CBS News Mornings</title>
+    <new />
+  </programme>
   <programme start="20261208103000 +0000" stop="20261208110000 +0000" channel="CartoonNetwork.us">
     <category lang="en">Action</category>
     <category lang="en">Anime</category>
@@ -54192,6 +54257,13 @@ Kagami piensa que Adrien no la ama y, como él también es Cat Noir, siempre tie
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <icon src="https://iptv-epg.org/images/63PUA4GAUx-DCFLBvTvVbb5rvfpQ_JEhFAgpfpbBzZcSBSQgjk0kSMBWh0zlSTTO7tdOj6JbsYOqTCLwtmbGr6HrEBOrT8yS3MKtrFd5f0w" />
     <title lang="en">Today in Alabama 5:00</title>
+    <new />
+  </programme>
+  <programme start="20261208110000 +0000" stop="20261208120000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <desc lang="en">News coverage to start the day.</desc>
+    <icon src="https://iptv-epg.org/images/4esB_fItjwVPNPF2AmUBEEkc_uCto9_gL9_2gmWgV_ji7qLlL3kEUtO3Y8aMLFkP9JRWepOUw00K2jezV2MVOFvVFKaiHS1ZSjB9ikHAvS8" />
+    <title lang="en">WWL Louisiana Morning News at 5 a.m.</title>
     <new />
   </programme>
   <programme start="20261208110000 +0000" stop="20261208111200 +0000" channel="CartoonNetwork.us">
@@ -55524,6 +55596,13 @@ In Lewisville, Texas, Victor and Lesa fight over a locker containing a player pi
     <title lang="en">News 4 This Morning at 6a</title>
     <new />
   </programme>
+  <programme start="20261208120000 +0000" stop="20261208130000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <desc lang="en">Stay in the know with Southeast Louisiana's top stories to start your workday.</desc>
+    <icon src="https://iptv-epg.org/images/BbNM0FkPPn_61VbxUKHLyqLRhmEutXVyK4sTwkWkp33_uJpKRWXiU8PWX2AMFBoa3Q82ZQxBlwCJ6Py7cBCHdDpdRB0Ssl0y9ta_4MTnxos" />
+    <title lang="en">WWL Louisiana Morning News at 6 a.m.</title>
+    <new />
+  </programme>
   <programme start="20261208120000 +0000" stop="20261208123000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">News</category>
     <date>2024</date>
@@ -56843,6 +56922,15 @@ The auction action moves to downtown Los Angeles, where Darrell and Brandon seek
     <title lang="en">B1G Hockey in 60</title>
   </programme>
   <programme start="20261208130000 +0000" stop="20261208150000 +0000" channel="CBSWTVY.us">
+    <category lang="en">News</category>
+    <category lang="en">Talk</category>
+    <category lang="en">Series</category>
+    <desc lang="en">Actor David Corenswet; journalist David Begnaud.</desc>
+    <icon src="https://iptv-epg.org/images/0BdzKEfu36VwBUVVpEthYcdIIOpyhDpek6Vt4Ualo6jUopSTyeG1NWtrmWndbtO0L6l0psbChbIVzMWPSjiPChwz34UKdOhBFDAHpi4lrsw" />
+    <title lang="en">CBS Mornings</title>
+    <new />
+  </programme>
+  <programme start="20261208130000 +0000" stop="20261208150000 +0000" channel="CBSWWL.us">
     <category lang="en">News</category>
     <category lang="en">Talk</category>
     <category lang="en">Series</category>
@@ -59290,6 +59378,13 @@ Melissa McCarthy chats with the hosts; ABC's "Dancing With the Stars" winner Ezr
     <title lang="en">Live with Kelly and Mark</title>
     <new />
   </programme>
+  <programme start="20261208150000 +0000" stop="20261208160000 +0000" channel="CBSWWL.us">
+    <category lang="en">Talk</category>
+    <desc lang="en">Malik Mingo informs on topics such as family, health and wellness, beauty and fashion and more.</desc>
+    <icon src="https://iptv-epg.org/images/Uyr5C5VtzZ01RpYIcJ78FsVxhQvlJL_-oOUcHvX_BfWRyVrmNp3Fmc2x6x-YSIUpSSSq7K_SzHoYBgmM2o2aASHlKnDLh9wDnHgCq1J9ZvA" />
+    <title lang="en">Great Day Louisiana</title>
+    <new />
+  </programme>
   <programme start="20261208150000 +0000" stop="20261208170000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">News</category>
     <category lang="en">Talk</category>
@@ -60628,6 +60723,16 @@ Television's longest-running game show, featuring host Drew Carey, where audienc
     <title lang="en">The Price Is Right</title>
     <new />
   </programme>
+  <programme start="20261208160000 +0000" stop="20261208170000 +0000" channel="CBSWWL.us">
+    <category lang="en">Game show</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S55 E55
+Television's longest-running game show, featuring host Drew Carey, where audience members try to win cash and prizes.</desc>
+    <episode-num>S55 E55</episode-num>
+    <icon src="https://iptv-epg.org/images/GGZFyk9YEKycV0r4uJQ1mfT5aLbPrEJs_DwQP5ho1M5CznmfOl5oVRVmLs_7iZdA4hTfKco9NZNkGfmLZOwnMk0QRHiMn5m0D1ReI2RIt9A" />
+    <title lang="en">The Price Is Right</title>
+    <new />
+  </programme>
   <programme start="20261208160000 +0000" stop="20261208163000 +0000" channel="CartoonNetwork.us">
     <category lang="en">Adventure</category>
     <category lang="en">Animated</category>
@@ -61807,6 +61912,30 @@ A woman berates airline staff at an Atlanta airport after apparently being remov
     <live />
   </programme>
   <programme start="20261208170000 +0000" stop="20261208180000 +0000" channel="CBSWTVY.us">
+    <category lang="en">Soap</category>
+    <category lang="en">Series</category>
+    <credits>
+      <actor>Peter Bergman</actor>
+      <actor>Eric Braeden</actor>
+      <actor>Christel Khalil</actor>
+      <actor>Melody Scott</actor>
+      <actor>Michelle Stafford</actor>
+      <actor>Sharon Case</actor>
+      <actor>Sean Dominic</actor>
+      <actor>Melissa Egan</actor>
+      <actor>Conner Floyd</actor>
+      <actor>Rory Gibson</actor>
+      <actor>Camryn Grimes</actor>
+      <actor>Mark Grossman</actor>
+    </credits>
+    <desc lang="en">S54 E42
+Victor forces Phyllis' hand; Sharon looks forward to starting a new chapter; Nate stands his ground with Dr. Bishop; Jack tries to keep the peace between Diane and Nikki.</desc>
+    <episode-num>S54 E42</episode-num>
+    <icon src="https://iptv-epg.org/images/tAlg58MjqJ8ghhdVkW5sozVMqJPMgqidJY-P0tELTFWS7FFDRI1wMAHWi92DLaWv6ZV_eeqfqhCZ2ooMMYCj-T1boiuHIxBtA8sCIRkTm6E" />
+    <title lang="en">The Young and the Restless</title>
+    <new />
+  </programme>
+  <programme start="20261208170000 +0000" stop="20261208180000 +0000" channel="CBSWWL.us">
     <category lang="en">Soap</category>
     <category lang="en">Series</category>
     <credits>
@@ -63139,6 +63268,13 @@ Snap-to-snap 60-minute presentation of a Big Ten Football game.</desc>
     <title lang="en">Live at Lunch</title>
     <new />
   </programme>
+  <programme start="20261208180000 +0000" stop="20261208183000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <desc lang="en">Local and regional news coverage.</desc>
+    <icon src="https://iptv-epg.org/images/lQtjSWoAHcC-Xy_WZKVR8v4MlcPFDMUJc0LIho3WQ9AsUmdedU5AHg2YIUu3EhWVjholM1mhUCcMdur-1I8VYTunLor9CESscjJsqhJENEE" />
+    <title lang="en">WWL Louisiana News at Noon</title>
+    <new />
+  </programme>
   <programme start="20261208180000 +0000" stop="20261208190000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">Game show</category>
     <category lang="en">Series</category>
@@ -64078,6 +64214,32 @@ Carter's guilt threatens to expose everything to Ridge; Li fears what will happe
     <title lang="en">The Bold and the Beautiful</title>
     <new />
   </programme>
+  <programme start="20261208183000 +0000" stop="20261208190000 +0000" channel="CBSWWL.us">
+    <category lang="en">Drama</category>
+    <category lang="en">Romance</category>
+    <category lang="en">Soap</category>
+    <category lang="en">Series</category>
+    <credits>
+      <actor>Katherine Kelly Lang</actor>
+      <actor>Jacqueline MacInnes Wood</actor>
+      <actor>Thorsten Kaye</actor>
+      <actor>Scott Clifton</actor>
+      <actor>Heather Tom</actor>
+      <actor>Don Diamont</actor>
+      <actor>Darin Brooks</actor>
+      <actor>John McCook</actor>
+      <actor>Lawrence Saint-Victor</actor>
+      <actor>Kimberlin Brown</actor>
+      <actor>Alley Mills</actor>
+      <actor>Jeremy Valdez</actor>
+    </credits>
+    <desc lang="en">S40 E64
+Carter's guilt threatens to expose everything to Ridge; Li fears what will happen if Steffy's secret comes out; Steffy prepares to reveal everything to Finn.</desc>
+    <episode-num>S40 E64</episode-num>
+    <icon src="https://iptv-epg.org/images/FhDZE0-89gibPIZhdKu8sBNY9tAUgMPwn42K7PeQOkXrrN-yzDOetcNajVCgcMP-UY9PHEupP4gUBG8km1FCqUEVFB1tgqYx3zyqkkWLNk8" />
+    <title lang="en">The Bold and the Beautiful</title>
+    <new />
+  </programme>
   <programme start="20261208183000 +0000" stop="20261208184500 +0000" channel="CartoonNetwork.us">
     <category lang="en">Action</category>
     <category lang="en">Adventure</category>
@@ -64521,6 +64683,31 @@ On a cruise ship in Miami, Florida, a bar side dispute takes a messy turn when a
     <live />
   </programme>
   <programme start="20261208190000 +0000" stop="20261208200000 +0000" channel="CBSWTVY.us">
+    <category lang="en">Drama</category>
+    <category lang="en">Soap</category>
+    <category lang="en">Series</category>
+    <credits>
+      <actor>Clifton Davis</actor>
+      <actor>Tamara Tunie</actor>
+      <actor>Daphne Duplaix</actor>
+      <actor>Karla Mosley</actor>
+      <actor>Maurice Johnson</actor>
+      <actor>Brandon Claybon</actor>
+      <actor>Sean Freeman</actor>
+      <actor>Timon Kyle Durrett</actor>
+      <actor>Arielle Prepetit</actor>
+      <actor>Marquita Goings</actor>
+      <actor>Ambyr Michelle</actor>
+      <actor>Colby Muhammad</actor>
+    </credits>
+    <desc lang="en">S02 E225
+Dani and Vanessa struggle to process their trauma; Hayley reveals a new business venture; a determined Jacob searches for answers.</desc>
+    <episode-num>S02 E225</episode-num>
+    <icon src="https://iptv-epg.org/images/7HdqF7yRU5HhuN567plONVoWD6qlamOQRJATpl5BnbuANPISpTf9asNalNwNutIfFlw88dH767bPqwEH9fCxGCUaun7s-1ht4LkjsSadygw" />
+    <title lang="en">Beyond the Gates</title>
+    <new />
+  </programme>
+  <programme start="20261208190000 +0000" stop="20261208200000 +0000" channel="CBSWWL.us">
     <category lang="en">Drama</category>
     <category lang="en">Soap</category>
     <category lang="en">Series</category>
@@ -65811,6 +65998,16 @@ Contestants in quirky costumes bargain with host Wayne Brady, trading for cash o
     <title lang="en">Let's Make a Deal</title>
     <new />
   </programme>
+  <programme start="20261208200000 +0000" stop="20261208210000 +0000" channel="CBSWWL.us">
+    <category lang="en">Game show</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S18 E55
+Contestants in quirky costumes bargain with host Wayne Brady, trading for cash or mystery prizes.</desc>
+    <episode-num>S18 E55</episode-num>
+    <icon src="https://iptv-epg.org/images/04GoMjHvKZUz26jk9r10CwCSqY-r4kVnjQwJINl6GrQJWWX9GJc2OvBvXRl2IywlDplF4lFYdJJHxglpno4HQzCvv25FnZetyAVxUQdwqQk" />
+    <title lang="en">Let's Make a Deal</title>
+    <new />
+  </programme>
   <programme start="20261208200000 +0000" stop="20261208210000 +0000" channel="CWKTLA.us">
     <category lang="en">News</category>
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
@@ -67092,6 +67289,16 @@ At a pawn shop in Maine, two men reach an unlikely agreement about an allegedly 
     <previously-shown />
     <title lang="en">Aging Untold</title>
   </programme>
+  <programme start="20261208210000 +0000" stop="20261208213000 +0000" channel="CBSWWL.us">
+    <category lang="en">Game show</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S27 E17
+Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <episode-num>S27 E17</episode-num>
+    <icon src="https://iptv-epg.org/images/zV9LJ6T6tfJaHB6S9y7Q4z_ASaZ5M_Coou9aN_964J-TWZ2B334-A0EdAi7vlgH44vpq2Qrw8KbMPe4o0EFLMeauGtMBLdcD4DAifKZqAPg" />
+    <previously-shown />
+    <title lang="en">Family Feud</title>
+  </programme>
   <programme start="20261208210000 +0000" stop="20261208220000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">Drama</category>
     <category lang="en">Soap</category>
@@ -67874,6 +68081,16 @@ Customers brawl over an all-you-can-eat crab legs buffet in Queens, NY; trash ta
     <title lang="en">Local Mingle</title>
     <new />
   </programme>
+  <programme start="20261208213000 +0000" stop="20261208220000 +0000" channel="CBSWWL.us">
+    <category lang="en">Game show</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S27 E18
+Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <episode-num>S27 E18</episode-num>
+    <icon src="https://iptv-epg.org/images/zV9LJ6T6tfJaHB6S9y7Q4z_ASaZ5M_Coou9aN_964J-TWZ2B334-A0EdAi7vlgH44vpq2Qrw8KbMPe4o0EFLMeauGtMBLdcD4DAifKZqAPg" />
+    <previously-shown />
+    <title lang="en">Family Feud</title>
+  </programme>
   <programme start="20261208213000 +0000" stop="20261208214500 +0000" channel="CartoonNetwork.us">
     <category lang="en">Animated</category>
     <category lang="en">Children</category>
@@ -68231,6 +68448,13 @@ A driver burning rubber in Times Square nearly runs over an NYPD officer; a Flor
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <icon src="https://iptv-epg.org/images/xbP2ix2RX2NzjqNinfdatVb3CKDfuiBL0jI3EeWOXXSm0_oxZTSzaJQxYAOy-4K076BLyb7zyjgLTyUPlcYCUZA8wQwZX1uv6yVGc5wY0OI" />
     <title lang="en">News First at Four</title>
+    <new />
+  </programme>
+  <programme start="20261208220000 +0000" stop="20261208230000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <icon src="https://iptv-epg.org/images/QiAKocy3q27fk50Qn8o4vTOP2xLS7oPPWUaXY9fxp5rHlX4sl6OCXI9lHePQYojH39A4opkzw3wYRoi5mmBcYLlR0GuYePNwHIQADWKON4Y" />
+    <title lang="en">WWL Louisiana News at 4pm</title>
     <new />
   </programme>
   <programme start="20261208220000 +0000" stop="20261208223000 +0000" channel="CBSWest_KCBS.us">
@@ -69479,6 +69703,13 @@ From Dec. 10, 2012.</desc>
     <title lang="en">News4 at 5p</title>
     <new />
   </programme>
+  <programme start="20261208230000 +0000" stop="20261208233000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <desc lang="en">Local and regional news coverage.</desc>
+    <icon src="https://iptv-epg.org/images/XM6w_6KU_j51PwWQpNety1aSwzryZo2kSJr7HSGT7dsIZgjdmnTjH_zQrHPhLW3khgiFFOBrav280_vW5kJKNprWQ1svmn9QTWimKAQgyQ8" />
+    <title lang="en">WWL Louisiana News at 5pm</title>
+    <new />
+  </programme>
   <programme start="20261208230000 +0000" stop="20261208233000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">Law</category>
     <category lang="en">Reality</category>
@@ -70199,6 +70430,14 @@ In California, an alleged carjacking goes awry, damaging several cars and puttin
     <title lang="en">CBS Evening News</title>
     <new />
   </programme>
+  <programme start="20261208233000 +0000" stop="20261209000000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <category lang="en">Series</category>
+    <desc lang="en">Tony Dokoupil shares the day's most important stories, delivering context and depth to bring greater understanding to one's world.</desc>
+    <icon src="https://iptv-epg.org/images/5ThNFQE_c9gorifNC136JFxgJSJXKVSjhDzjfjrMUR9fMo_S9yduz5gExzFRt_IYK8pnALKfRd5er16TEISp8iextGRBC2mH3c1bvVQJqiM" />
+    <title lang="en">CBS Evening News</title>
+    <new />
+  </programme>
   <programme start="20261208233000 +0000" stop="20261209000000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">Law</category>
     <category lang="en">Reality</category>
@@ -70686,6 +70925,13 @@ On a rural highway in Iowa, a driver and his passenger both fall asleep while on
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <icon src="https://iptv-epg.org/images/9-WeQOy0D7Biqz8TX9N0-ccAF4VDanMx2C3cE7LQV1kKpfY9xFcpxdqjPA2M58PjZBLi26TW_xpdA3M7Nrnx5dH_mxzXv2uEidI0Snxbb6I" />
     <title lang="en">News 4 at 6p</title>
+    <new />
+  </programme>
+  <programme start="20261209000000 +0000" stop="20261209003000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <desc lang="en">Breaking news.</desc>
+    <icon src="https://iptv-epg.org/images/j_2BS1ietBsMzOjZYtCxJ0rNkg7jFEVNQOzqrbuJLf0v5omB8AlSXHXxPmvS1GhFhU2lcOg_jxJQOehJtlOOrUt3fyUVxSPAl74Z7ZSvEtY" />
+    <title lang="en">WWL Louisiana News at 6pm</title>
     <new />
   </programme>
   <programme start="20261209000000 +0000" stop="20261209010000 +0000" channel="CBSWest_KCBS.us">
@@ -71432,6 +71678,13 @@ In a classic game-show version of "Hangman," contestants solve word puzzles for 
     <title lang="en">Wheel of Fortune</title>
     <new />
   </programme>
+  <programme start="20261209003000 +0000" stop="20261209010000 +0000" channel="CBSWWL.us">
+    <category lang="en">Community</category>
+    <category lang="en">Special</category>
+    <desc lang="en">WWL Louisiana Sports Special: Saints vs. Carolina Panthers Show</desc>
+    <icon src="https://iptv-epg.org/images/8l9SqR9SRDktnDYdYC0V2tVc6SGBRt5Ilz-jJkWQyydUlx_HvkWf5GeanubWxBH0trwyiITcmmSKvFTV1550gkF2W2UoHDbvnFt0u5TYrgk" />
+    <title lang="en">WWL Louisiana Sports Special: Saints vs. Carolina Panthers Show</title>
+  </programme>
   <programme start="20261209003000 +0000" stop="20261209010000 +0000" channel="CartoonNetwork.us">
     <category lang="en">Animated</category>
     <category lang="en">Sitcom</category>
@@ -71953,6 +72206,33 @@ Adam Zucker, Rick Neuheisel and Brian Jones discuss college football news and pr
     <new />
   </programme>
   <programme start="20261209010000 +0000" stop="20261209020000 +0000" channel="CBSWTVY.us">
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Crime drama</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Series</category>
+    <credits>
+      <actor>Sean Murray</actor>
+      <actor>Wilmer Valderrama</actor>
+      <actor>Brian Dietzen</actor>
+      <actor>Diona Reasonover</actor>
+      <actor>Katrina Law</actor>
+      <actor>Rocky Carroll</actor>
+      <actor>Gary Cole</actor>
+      <actor>David McCallum</actor>
+      <actor>Maria Bello</actor>
+      <actor>Emily Wickersham</actor>
+      <actor>Jennifer Esposito</actor>
+      <actor>Michael Weatherly</actor>
+    </credits>
+    <desc lang="en">S24 E08 — The Chair
+After a U.S. operative is taken hostage, Director DiNozzo goes back through the case file, questioning whether he made the right call, but the case isn't quite as closed as it looks.</desc>
+    <episode-num>S24 E08</episode-num>
+    <icon src="https://iptv-epg.org/images/KSTAi26bOit_WO6gR9XHkiLwpWj2LM55Au704owrz-Q6DL-oqNZ9WRqmh84uWIdlAlGJeMrx2tZclksj8ayWq9RM3HU2ICp_JMXSAhLUo4w" />
+    <title lang="en">NCIS</title>
+    <new />
+  </programme>
+  <programme start="20261209010000 +0000" stop="20261209020000 +0000" channel="CBSWWL.us">
     <category lang="en">Action</category>
     <category lang="en">Adventure</category>
     <category lang="en">Crime drama</category>
@@ -72982,6 +73262,27 @@ A fight erupts between two men at a gas station in Tennessee. A motorcyclist att
     <title lang="en">Inside College Football</title>
   </programme>
   <programme start="20261209020000 +0000" stop="20261209030000 +0000" channel="CBSWTVY.us">
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Series</category>
+    <credits>
+      <actor>LL Cool J</actor>
+      <actor>Scott Caan</actor>
+      <actor>Jennifer Beals</actor>
+      <actor>Jacqueline Byers</actor>
+      <actor>Shane Harper</actor>
+      <actor>Devin Druid</actor>
+    </credits>
+    <desc lang="en">S01 E08 — Statuario
+When a financial consultant to the Navy is found dead after a late-night bike ride, the team is called in to track down the motorcyclist who shot her; Addy pushes Wyatt to go out with a girl he met on the job.</desc>
+    <episode-num>S01 E08</episode-num>
+    <icon src="https://iptv-epg.org/images/3jqKKG_6rIUGVJuZNBDPP_knkD0k3_FdcQiCWkToQS4MCr21YQCUF-sLmBAnynLEtSlkeoXu5orPDHSPHAbuSgGSc7eDVe0eirlkYnDRmwQ" />
+    <title lang="en">NCIS: New York</title>
+    <new />
+  </programme>
+  <programme start="20261209020000 +0000" stop="20261209030000 +0000" channel="CBSWWL.us">
     <category lang="en">Action</category>
     <category lang="en">Adventure</category>
     <category lang="en">Crime</category>
@@ -74182,6 +74483,26 @@ In the present, Gibbs reunites with close ally Tobias Fornell on a timely missio
     <title lang="en">NCIS: Origins</title>
     <new />
   </programme>
+  <programme start="20261209030000 +0000" stop="20261209040000 +0000" channel="CBSWWL.us">
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Crime drama</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Series</category>
+    <credits>
+      <actor>Austin Stowell</actor>
+      <actor>Kyle Schmid</actor>
+      <actor>Mariel Molino</actor>
+      <actor>Tyla Abercrumbie</actor>
+      <actor>Diany Rodriguez</actor>
+    </credits>
+    <desc lang="en">S03 E08 — Luis
+In the present, Gibbs reunites with close ally Tobias Fornell on a timely mission; in 1993, a dead lieutenant and stolen GPS at a Navy munitions bunker spur Lala to reconnect with a former flame.</desc>
+    <episode-num>S03 E08</episode-num>
+    <icon src="https://iptv-epg.org/images/FOYZI8Y3xaKQDXcGKieV5AfF--HToVITHgn1mqcbwx29oJeTgRxnf6BdHf16XiNyNmT0VeKx-cDnKpll0YNXB3re29fapOlmQ1Eaaw0poz0" />
+    <title lang="en">NCIS: Origins</title>
+    <new />
+  </programme>
   <programme start="20261209030000 +0000" stop="20261209033000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">Interview</category>
     <category lang="en">Newsmagazine</category>
@@ -75305,6 +75626,13 @@ From Dec. 2, 2006.</desc>
     <title lang="en">News 4 at 10</title>
     <new />
   </programme>
+  <programme start="20261209040000 +0000" stop="20261209043500 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <icon src="https://iptv-epg.org/images/281OahLQLOK1kgpPPLWL9uS0rRNM9bWJE_aueZslW_Fu2qRdmG4uIUqfwuj3yAPKYpXXcN6ljQqcv2ZaYQpLwgA5NCnU4wwfw7Q_ZNUv-e0" />
+    <title lang="en">WWL Louisiana News at 10pm</title>
+    <new />
+  </programme>
   <programme start="20261209040000 +0000" stop="20261209050000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">Action</category>
     <category lang="en">Adventure</category>
@@ -76290,6 +76618,16 @@ Actor Will Arnett; actress Hunter Schafer; Fran Lebowitz; Busta Rhymes ft. Commo
     <previously-shown />
     <title lang="en">The Tonight Show Starring Jimmy Fallon</title>
   </programme>
+  <programme start="20261209043500 +0000" stop="20261209050500 +0000" channel="CBSWWL.us">
+    <category lang="en">Comedy</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S04 E148 — Sally Mullins; Martin Urbano; Mike E. Winfield; Jamie Kennedy
+Sally Mullins; Martin Urbano; Mike E. Winfield; Jamie Kennedy.</desc>
+    <episode-num>S04 E148</episode-num>
+    <icon src="https://iptv-epg.org/images/9SdjDwE8ocw-ez3x3Q31EvRYaowuJgK0xtYGu2cRWKiPIHeNliKqJnjidy5wjzTLnggWgO-bSlDTtuKvXYfhyFQjI9UuQD9XaVpLTEgqRXg" />
+    <previously-shown />
+    <title lang="en">Comics Unleashed With Byron Allen</title>
+  </programme>
   <programme start="20261209043500 +0000" stop="20261209050500 +0000" channel="SkyAtlantic.uk">
     <category lang="en">Sitcom</category>
     <category lang="en">Comedy</category>
@@ -77074,6 +77412,16 @@ A traffic stop in Florida goes off the rails when a CEO loses his cool with an o
     <previously-shown />
     <title lang="en">Road Wars</title>
   </programme>
+  <programme start="20261209050500 +0000" stop="20261209053500 +0000" channel="CBSWWL.us">
+    <category lang="en">Comedy</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S04 E18 — Crystal Marie; Paul Morrissey; Nicky Paris; Ian Edwards
+Crystal Marie; Paul Morrissey; Nicky Paris; Ian Edwards.</desc>
+    <episode-num>S04 E18</episode-num>
+    <icon src="https://iptv-epg.org/images/9SdjDwE8ocw-ez3x3Q31EvRYaowuJgK0xtYGu2cRWKiPIHeNliKqJnjidy5wjzTLnggWgO-bSlDTtuKvXYfhyFQjI9UuQD9XaVpLTEgqRXg" />
+    <previously-shown />
+    <title lang="en">Comics Unleashed With Byron Allen</title>
+  </programme>
   <programme start="20261209050500 +0000" stop="20261209060000 +0000" channel="SkyAtlantic.uk">
     <category lang="en">Documentary</category>
     <desc lang="en">S1 E6
@@ -77503,6 +77851,17 @@ A daredevil from Naples uses Hurricane Irma as an excuse to throw a party for hi
     <icon src="https://iptv-epg.org/images/Zspxok8_g0l8w8ep3kiO0UvZo4lZW_VAeoJjYvS8UiRQULy6Z9_Fj-3GvX7uCAUWvDGy9ETm8jSQ4hqYqVnniECiG3OIeGYtnb76FDhz5pQ" />
     <previously-shown />
     <title lang="en">It's Florida, Man</title>
+  </programme>
+  <programme start="20261209053500 +0000" stop="20261209060500 +0000" channel="CBSWWL.us">
+    <category lang="en">Comedy</category>
+    <category lang="en">Game show</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S10 E18 — Jamie Kennedy; Sheryl Underwood; Adam Carolla; Byron Allen; Caroline Rhea; Brad Williams
+Jamie Kennedy; Sheryl Underwood; Adam Carolla; Byron Allen; Caroline Rhea; Brad Williams.</desc>
+    <episode-num>S10 E18</episode-num>
+    <icon src="https://iptv-epg.org/images/H9tcBiVzuP9UDuihF4N1sD1pNX8yLWYAJXywir8I54gtPzvtdTM5TgUhg-WrEsxkQ6Q1jWwiSofQhNvRGaSGy8n2wAjCZ_zA_tF0vnljwRw" />
+    <previously-shown />
+    <title lang="en">Funny You Should Ask</title>
   </programme>
   <programme start="20261209053500 +0000" stop="20261209063400 +0000" channel="NBCKXAS.us">
     <category lang="en">Comedy</category>
@@ -78233,6 +78592,17 @@ Eric welcomes Jon Hamm and Blac Chyna; a priest and a rabbi walk into a confessi
     <previously-shown />
     <title lang="en">The Eric Andre Show</title>
   </programme>
+  <programme start="20261209060500 +0000" stop="20261209063500 +0000" channel="CBSWWL.us">
+    <category lang="en">Comedy</category>
+    <category lang="en">Game show</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S09 E20
+Adam Carolla; Jackée Harry; Billy Gardell; Byron Allen; Annie Lederman; Brad Williams.</desc>
+    <episode-num>S09 E20</episode-num>
+    <icon src="https://iptv-epg.org/images/H9tcBiVzuP9UDuihF4N1sD1pNX8yLWYAJXywir8I54gtPzvtdTM5TgUhg-WrEsxkQ6Q1jWwiSofQhNvRGaSGy8n2wAjCZ_zA_tF0vnljwRw" />
+    <previously-shown />
+    <title lang="en">Funny You Should Ask</title>
+  </programme>
   <programme start="20261209060500 +0000" stop="20261209074500 +0000" channel="ShowtimeExtreme.us">
     <category lang="en">Thriller</category>
     <category lang="en">Movie</category>
@@ -78684,6 +79054,18 @@ Stan finally decides to do something about his secret baldness and enlists the h
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
     <icon src="https://iptv-epg.org/images/DV8WZ-YVa_SKO1TSUExqZWvptGjd5-YaLQKdHd4sdWxYqwp1kf0j_q1VEXFvAgf5KyMldO-w8KKAYVOWQGaKH8WChpYvsLO-5kmuGNpb2Pk" />
     <title lang="en">NBC5 News at 10PM (R)</title>
+  </programme>
+  <programme start="20261209063500 +0000" stop="20261209070500 +0000" channel="CBSWWL.us">
+    <category lang="en">Interview</category>
+    <category lang="en">Newsmagazine</category>
+    <category lang="en">Public affairs</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S39 E62
+A syndicated news magazine includes investigative reports, interviews with newsmakers, human interest stories and celebrity and pop-culture features.</desc>
+    <episode-num>S39 E62</episode-num>
+    <icon src="https://iptv-epg.org/images/rMjZ3q3JiJwUFN2BvUphy7bFzjrWjTT393Fwpv3PMw3qI4uHmf3hd7fyM_fbUq4ZSE-_KCzqSkbMGPcIJ-QzJZXNqmbe72O0OVGWKpEyge4" />
+    <title lang="en">Inside Edition</title>
+    <new />
   </programme>
   <programme start="20261209063500 +0000" stop="20261209080400 +0000" channel="CinemaxClassicsPacific.us">
     <category lang="en">Children</category>
@@ -79465,6 +79847,16 @@ Bertha and Larry take charge of George's business troubles; Marian weighs her op
     <previously-shown />
     <title lang="en">The Gilded Age</title>
   </programme>
+  <programme start="20261209070500 +0000" stop="20261209073500 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S01 E74
+Host Matt Iseman goes beyond the field of play to break down the most important cultural, entertainment and business stories in the world of sports.</desc>
+    <episode-num>S01 E74</episode-num>
+    <icon src="https://iptv-epg.org/images/krJ3B2Eu6lxgfw3BXn3356FbFrEOJiTBB5rfcs5Zi0KuYYEOWKMX9ibWBJpT34Y-bIaHPqtpBq87WQwRnMbnFUIsSVh2f6HSi8fDA9G7RbA" />
+    <title lang="en">Front Office Sports Tonight</title>
+    <new />
+  </programme>
   <programme start="20261209070900 +0000" stop="20261209073900 +0000" channel="NBCKXAS.us">
     <category lang="en">News</category>
     <category lang="en">Series</category>
@@ -79915,6 +80307,14 @@ Actor Jesse Eisenberg; actress Lily-Rose Depp; T.I. performs; Chrissi Poland sit
     <icon src="https://iptv-epg.org/images/HmPgozQ125Dwl8aqfq9ltvScUEPjnS8VPkIpqlt474FypOmZLEmlQXVAPNkBm_Ypn6Zr36OTPc9wJKljK2JAysHyzhLzRCBnmj2mU7m-KzU" />
     <title lang="en">Jimmy Kimmel Live!</title>
     <new />
+  </programme>
+  <programme start="20261209073500 +0000" stop="20261209080500 +0000" channel="CBSWWL.us">
+    <category lang="en">Consumer</category>
+    <category lang="en">Shopping</category>
+    <category lang="en">Variety</category>
+    <desc lang="en">Paid programming.</desc>
+    <icon src="https://iptv-epg.org/images/l94SjPcRIYJoiCooeiuJ5OEF2D-vKypyantKVvBqCdCZP1bTHxkzIP6knENKzfJtois3t9ITpMtFVo6_sN2NtFkdNxN06lpAntGm27jcm64" />
+    <title lang="en">Paid Programming</title>
   </programme>
   <programme start="20261209073500 +0000" stop="20261209080500 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">Comedy</category>
@@ -80694,6 +81094,16 @@ In Fort Lauderdale, Florida, a customer clashes with a fast-food employee over a
     <previously-shown />
     <title lang="en">Customer Wars</title>
   </programme>
+  <programme start="20261209080500 +0000" stop="20261209083500 +0000" channel="CBSWWL.us">
+    <category lang="en">Crime</category>
+    <category lang="en">Reality</category>
+    <category lang="en">Series</category>
+    <desc lang="en">Intoxicated Man Caught Driving With Funny Remarks; Liquor Store Owner Shoots at Thieves
+Crimes from across the country that have been captured by ordinary people on their smartphones; stories of victims, witnesses, law enforcement and the videographers themselves.</desc>
+    <icon src="https://iptv-epg.org/images/xgycFmbE0inJUNVlx0XoHXKo5s_FFFPExV7QPEZPwp2Eyr8egY75MhMpy3o8wGvZ05J-6g-Zu_ZDNjvo5zRiVAVryBtR6BFbt-BF-7X-w8A" />
+    <previously-shown />
+    <title lang="en">iCRIME With Elizabeth Vargas</title>
+  </programme>
   <programme start="20261209080500 +0000" stop="20261209083500 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">Comedy</category>
     <category lang="en">Series</category>
@@ -81159,6 +81569,16 @@ At a Dallas airport, confusion over seating on a plane ends with police interven
     <icon src="https://iptv-epg.org/images/c3ZPp2oiMftgmHi2triKcITCOP0U9A94rTcB2jFBpjC6gaA4BhgO1zoPuoFlib4wXU5p5_siOyQMWgHCCaurR7kry4lF8n9WKh3bcLQ255Y" />
     <previously-shown />
     <title lang="en">Customer Wars</title>
+  </programme>
+  <programme start="20261209083500 +0000" stop="20261209090500 +0000" channel="CBSWWL.us">
+    <category lang="en">Crime</category>
+    <category lang="en">Reality</category>
+    <category lang="en">Series</category>
+    <desc lang="en">Walmart Fight in Deer Park, TX; Dodge Challenger T-Bones Civic
+Crimes from across the country that have been captured by ordinary people on their smartphones; stories of victims, witnesses, law enforcement and the videographers themselves.</desc>
+    <icon src="https://iptv-epg.org/images/xgycFmbE0inJUNVlx0XoHXKo5s_FFFPExV7QPEZPwp2Eyr8egY75MhMpy3o8wGvZ05J-6g-Zu_ZDNjvo5zRiVAVryBtR6BFbt-BF-7X-w8A" />
+    <previously-shown />
+    <title lang="en">iCRIME With Elizabeth Vargas</title>
   </programme>
   <programme start="20261209083500 +0000" stop="20261209090500 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">Comedy</category>
@@ -81766,6 +82186,14 @@ The parents of Kristin Smart speak out in their first network exclusive intervie
     <desc lang="en">See how one company is changing people's lives by helping them put their tax problems to rest.</desc>
     <icon src="https://iptv-epg.org/images/euuOaM_iCYF68_mqodkULQFihTJbQaMoDEHfxIKl1p8L_Vv1XLGRYZRw4sp_dWFyEfMOMVbDC82F2XBOK76dcLCj09YGNQh1z6AqZ2pK2Lg" />
     <title lang="en">Overwhelmed with IRS Debt? Keys to Resolving Tax Debt</title>
+  </programme>
+  <programme start="20261209090500 +0000" stop="20261209100000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <date>2024</date>
+    <desc lang="en">The headlines one needs to know overnight... plus, a roundup of MoneyWatch, health, consumer and up-to-the-minute technology news, the latest weather, and inspiring stories of kindness and hope.</desc>
+    <icon src="https://iptv-epg.org/images/P1vuDo4UpYXRGHPxdn_FZlKDffkc-evvvTopC-EIAzx9V7w9KDdw1gYrskQcm1VEw2yusgppTCNNdduME7k-GIwnw-PYwONXagkgBAd6ICU" />
+    <title lang="en">CBS News Roundup</title>
+    <new />
   </programme>
   <programme start="20261209090500 +0000" stop="20261209093500 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">Comedy</category>
@@ -82646,6 +83074,14 @@ Logan's motives are revealed; Sarah, Dwight, and Luciana negotiate for the sake 
     <icon src="https://iptv-epg.org/images/zIlM9Thd9y1TJrhVTUGo_oGgoy7a8FNkGxa7J8LimOtmgW7FmsCi22QsTX4PfzjZjahmhwiSLg-BIOlrtQ26tUg4M2fzX8LWKsUjreRGvnw" />
     <title lang="en">ACC Network Basketball Podcast</title>
   </programme>
+  <programme start="20261209100000 +0000" stop="20261209103000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <date>2024</date>
+    <desc lang="en">CBS News Mornings broadcasts on weekdays and offers viewers up-to-date news, comprehensive weather forecasts, and highlights from the world of sports.</desc>
+    <icon src="https://iptv-epg.org/images/VSh0WwnnRguV7o4QzMwrl6JiXWB687KyYOMMeA9U2OCocpdNK-xEfWKLmgjiY_tmjplfMpp_El3bwQ13tKDsB3-JoBLDk8dHhOlErUPm7F8" />
+    <title lang="en">CBS News Mornings</title>
+    <new />
+  </programme>
   <programme start="20261209100000 +0000" stop="20261209103000 +0000" channel="CartoonNetwork.us">
     <category lang="en">Action</category>
     <category lang="en">Anime</category>
@@ -83306,6 +83742,14 @@ A whirlwind catch-up from matchday 14 of the Premier League, including Chelsea v
     <title lang="en">CBS News Mornings</title>
     <new />
   </programme>
+  <programme start="20261209103000 +0000" stop="20261209110000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <date>2024</date>
+    <desc lang="en">CBS News Mornings broadcasts on weekdays and offers viewers up-to-date news, comprehensive weather forecasts, and highlights from the world of sports.</desc>
+    <icon src="https://iptv-epg.org/images/VSh0WwnnRguV7o4QzMwrl6JiXWB687KyYOMMeA9U2OCocpdNK-xEfWKLmgjiY_tmjplfMpp_El3bwQ13tKDsB3-JoBLDk8dHhOlErUPm7F8" />
+    <title lang="en">CBS News Mornings</title>
+    <new />
+  </programme>
   <programme start="20261209103000 +0000" stop="20261209110000 +0000" channel="CartoonNetwork.us">
     <category lang="en">Action</category>
     <category lang="en">Anime</category>
@@ -83886,6 +84330,13 @@ The Stooges are artists living in Paris; when the landlord comes after the overd
     <desc lang="en">CBS News Mornings broadcasts on weekdays and offers viewers up-to-date news, comprehensive weather forecasts, and highlights from the world of sports.</desc>
     <icon src="https://iptv-epg.org/images/VSh0WwnnRguV7o4QzMwrl6JiXWB687KyYOMMeA9U2OCocpdNK-xEfWKLmgjiY_tmjplfMpp_El3bwQ13tKDsB3-JoBLDk8dHhOlErUPm7F8" />
     <title lang="en">CBS News Mornings</title>
+    <new />
+  </programme>
+  <programme start="20261209110000 +0000" stop="20261209120000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <desc lang="en">News coverage to start the day.</desc>
+    <icon src="https://iptv-epg.org/images/4esB_fItjwVPNPF2AmUBEEkc_uCto9_gL9_2gmWgV_ji7qLlL3kEUtO3Y8aMLFkP9JRWepOUw00K2jezV2MVOFvVFKaiHS1ZSjB9ikHAvS8" />
+    <title lang="en">WWL Louisiana Morning News at 5 a.m.</title>
     <new />
   </programme>
   <programme start="20261209110000 +0000" stop="20261209111200 +0000" channel="CartoonNetwork.us">
@@ -85113,6 +85564,13 @@ Snap-to-snap 60-minute presentation of a Big Ten Football game.</desc>
     <title lang="en">News 4 This Morning at 6a</title>
     <new />
   </programme>
+  <programme start="20261209120000 +0000" stop="20261209130000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <desc lang="en">Stay in the know with Southeast Louisiana's top stories to start your workday.</desc>
+    <icon src="https://iptv-epg.org/images/BbNM0FkPPn_61VbxUKHLyqLRhmEutXVyK4sTwkWkp33_uJpKRWXiU8PWX2AMFBoa3Q82ZQxBlwCJ6Py7cBCHdDpdRB0Ssl0y9ta_4MTnxos" />
+    <title lang="en">WWL Louisiana Morning News at 6 a.m.</title>
+    <new />
+  </programme>
   <programme start="20261209120000 +0000" stop="20261209123000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">News</category>
     <date>2024</date>
@@ -86319,6 +86777,15 @@ Brandi surprises Jarrod with a thick bankroll in hopes of getting the best unit 
     <title lang="en">The B1G Show</title>
   </programme>
   <programme start="20261209130000 +0000" stop="20261209150000 +0000" channel="CBSWTVY.us">
+    <category lang="en">News</category>
+    <category lang="en">Talk</category>
+    <category lang="en">Series</category>
+    <desc lang="en">Producer DJ Khaled; actress Isabel May.</desc>
+    <icon src="https://iptv-epg.org/images/0BdzKEfu36VwBUVVpEthYcdIIOpyhDpek6Vt4Ualo6jUopSTyeG1NWtrmWndbtO0L6l0psbChbIVzMWPSjiPChwz34UKdOhBFDAHpi4lrsw" />
+    <title lang="en">CBS Mornings</title>
+    <new />
+  </programme>
+  <programme start="20261209130000 +0000" stop="20261209150000 +0000" channel="CBSWWL.us">
     <category lang="en">News</category>
     <category lang="en">Talk</category>
     <category lang="en">Series</category>
@@ -88685,6 +89152,13 @@ Samuel L. Jackson stops by; Live's Holiday Checklist continues with Amy Nofziger
     <title lang="en">Live with Kelly and Mark</title>
     <new />
   </programme>
+  <programme start="20261209150000 +0000" stop="20261209160000 +0000" channel="CBSWWL.us">
+    <category lang="en">Talk</category>
+    <desc lang="en">Malik Mingo informs on topics such as family, health and wellness, beauty and fashion and more.</desc>
+    <icon src="https://iptv-epg.org/images/Uyr5C5VtzZ01RpYIcJ78FsVxhQvlJL_-oOUcHvX_BfWRyVrmNp3Fmc2x6x-YSIUpSSSq7K_SzHoYBgmM2o2aASHlKnDLh9wDnHgCq1J9ZvA" />
+    <title lang="en">Great Day Louisiana</title>
+    <new />
+  </programme>
   <programme start="20261209150000 +0000" stop="20261209170000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">News</category>
     <category lang="en">Talk</category>
@@ -89965,6 +90439,16 @@ Television's longest-running game show, featuring host Drew Carey, where audienc
     <title lang="en">The Price Is Right</title>
     <new />
   </programme>
+  <programme start="20261209160000 +0000" stop="20261209170000 +0000" channel="CBSWWL.us">
+    <category lang="en">Game show</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S55 E56
+Television's longest-running game show, featuring host Drew Carey, where audience members try to win cash and prizes.</desc>
+    <episode-num>S55 E56</episode-num>
+    <icon src="https://iptv-epg.org/images/GGZFyk9YEKycV0r4uJQ1mfT5aLbPrEJs_DwQP5ho1M5CznmfOl5oVRVmLs_7iZdA4hTfKco9NZNkGfmLZOwnMk0QRHiMn5m0D1ReI2RIt9A" />
+    <title lang="en">The Price Is Right</title>
+    <new />
+  </programme>
   <programme start="20261209160000 +0000" stop="20261209163000 +0000" channel="CartoonNetwork.us">
     <category lang="en">Adventure</category>
     <category lang="en">Animated</category>
@@ -91166,6 +91650,30 @@ An allegedly intoxicated woman suggests cops lock her up; an uncle enters the wr
     <live />
   </programme>
   <programme start="20261209170000 +0000" stop="20261209180000 +0000" channel="CBSWTVY.us">
+    <category lang="en">Soap</category>
+    <category lang="en">Series</category>
+    <credits>
+      <actor>Peter Bergman</actor>
+      <actor>Eric Braeden</actor>
+      <actor>Christel Khalil</actor>
+      <actor>Melody Scott</actor>
+      <actor>Michelle Stafford</actor>
+      <actor>Sharon Case</actor>
+      <actor>Sean Dominic</actor>
+      <actor>Melissa Egan</actor>
+      <actor>Conner Floyd</actor>
+      <actor>Rory Gibson</actor>
+      <actor>Camryn Grimes</actor>
+      <actor>Mark Grossman</actor>
+    </credits>
+    <desc lang="en">S54 E43
+Jack leans into his history with Phyllis to strike a deal; Claire challenges Adam's authority; Sharon and Diane bond over their issues with Nikki; Mariah and Tessa face an important decision.</desc>
+    <episode-num>S54 E43</episode-num>
+    <icon src="https://iptv-epg.org/images/tAlg58MjqJ8ghhdVkW5sozVMqJPMgqidJY-P0tELTFWS7FFDRI1wMAHWi92DLaWv6ZV_eeqfqhCZ2ooMMYCj-T1boiuHIxBtA8sCIRkTm6E" />
+    <title lang="en">The Young and the Restless</title>
+    <new />
+  </programme>
+  <programme start="20261209170000 +0000" stop="20261209180000 +0000" channel="CBSWWL.us">
     <category lang="en">Soap</category>
     <category lang="en">Series</category>
     <credits>
@@ -92529,6 +93037,13 @@ A look at some strange arrests from across the country; a woman poops in the mid
     <title lang="en">Live at Lunch</title>
     <new />
   </programme>
+  <programme start="20261209180000 +0000" stop="20261209183000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <desc lang="en">Local and regional news coverage.</desc>
+    <icon src="https://iptv-epg.org/images/lQtjSWoAHcC-Xy_WZKVR8v4MlcPFDMUJc0LIho3WQ9AsUmdedU5AHg2YIUu3EhWVjholM1mhUCcMdur-1I8VYTunLor9CESscjJsqhJENEE" />
+    <title lang="en">WWL Louisiana News at Noon</title>
+    <new />
+  </programme>
   <programme start="20261209180000 +0000" stop="20261209190000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">Game show</category>
     <category lang="en">Series</category>
@@ -93442,6 +93957,32 @@ Li is on a mission; Carter begins to unravel.</desc>
     <title lang="en">The Bold and the Beautiful</title>
     <new />
   </programme>
+  <programme start="20261209183000 +0000" stop="20261209190000 +0000" channel="CBSWWL.us">
+    <category lang="en">Drama</category>
+    <category lang="en">Romance</category>
+    <category lang="en">Soap</category>
+    <category lang="en">Series</category>
+    <credits>
+      <actor>Katherine Kelly Lang</actor>
+      <actor>Jacqueline MacInnes Wood</actor>
+      <actor>Thorsten Kaye</actor>
+      <actor>Scott Clifton</actor>
+      <actor>Heather Tom</actor>
+      <actor>Don Diamont</actor>
+      <actor>Darin Brooks</actor>
+      <actor>John McCook</actor>
+      <actor>Lawrence Saint-Victor</actor>
+      <actor>Kimberlin Brown</actor>
+      <actor>Alley Mills</actor>
+      <actor>Jeremy Valdez</actor>
+    </credits>
+    <desc lang="en">S40 E65
+Li is on a mission; Carter begins to unravel.</desc>
+    <episode-num>S40 E65</episode-num>
+    <icon src="https://iptv-epg.org/images/FhDZE0-89gibPIZhdKu8sBNY9tAUgMPwn42K7PeQOkXrrN-yzDOetcNajVCgcMP-UY9PHEupP4gUBG8km1FCqUEVFB1tgqYx3zyqkkWLNk8" />
+    <title lang="en">The Bold and the Beautiful</title>
+    <new />
+  </programme>
   <programme start="20261209183000 +0000" stop="20261209184500 +0000" channel="CartoonNetwork.us">
     <category lang="en">Action</category>
     <category lang="en">Adventure</category>
@@ -93951,6 +94492,31 @@ Snap-to-snap 60-minute presentation of a Big Ten Football game.</desc>
     <live />
   </programme>
   <programme start="20261209190000 +0000" stop="20261209200000 +0000" channel="CBSWTVY.us">
+    <category lang="en">Drama</category>
+    <category lang="en">Soap</category>
+    <category lang="en">Series</category>
+    <credits>
+      <actor>Clifton Davis</actor>
+      <actor>Tamara Tunie</actor>
+      <actor>Daphne Duplaix</actor>
+      <actor>Karla Mosley</actor>
+      <actor>Maurice Johnson</actor>
+      <actor>Brandon Claybon</actor>
+      <actor>Sean Freeman</actor>
+      <actor>Timon Kyle Durrett</actor>
+      <actor>Arielle Prepetit</actor>
+      <actor>Marquita Goings</actor>
+      <actor>Ambyr Michelle</actor>
+      <actor>Colby Muhammad</actor>
+    </credits>
+    <desc lang="en">S02 E226
+Dani and Andre's relationship hits a snag; Joey keeps a close eye on Hayley; Eva urges Leslie to take a step back from a new friendship; Jacob gets a shocking surprise.</desc>
+    <episode-num>S02 E226</episode-num>
+    <icon src="https://iptv-epg.org/images/7HdqF7yRU5HhuN567plONVoWD6qlamOQRJATpl5BnbuANPISpTf9asNalNwNutIfFlw88dH767bPqwEH9fCxGCUaun7s-1ht4LkjsSadygw" />
+    <title lang="en">Beyond the Gates</title>
+    <new />
+  </programme>
+  <programme start="20261209190000 +0000" stop="20261209200000 +0000" channel="CBSWWL.us">
     <category lang="en">Drama</category>
     <category lang="en">Soap</category>
     <category lang="en">Series</category>
@@ -95149,6 +95715,16 @@ From Bollaert-Delelis Stadium in Lens, Nord-Pas-de-Calais, France.</desc>
     <live />
   </programme>
   <programme start="20261209200000 +0000" stop="20261209210000 +0000" channel="CBSWTVY.us">
+    <category lang="en">Game show</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S18 E56
+Contestants in quirky costumes bargain with host Wayne Brady, trading for cash or mystery prizes.</desc>
+    <episode-num>S18 E56</episode-num>
+    <icon src="https://iptv-epg.org/images/04GoMjHvKZUz26jk9r10CwCSqY-r4kVnjQwJINl6GrQJWWX9GJc2OvBvXRl2IywlDplF4lFYdJJHxglpno4HQzCvv25FnZetyAVxUQdwqQk" />
+    <title lang="en">Let's Make a Deal</title>
+    <new />
+  </programme>
+  <programme start="20261209200000 +0000" stop="20261209210000 +0000" channel="CBSWWL.us">
     <category lang="en">Game show</category>
     <category lang="en">Series</category>
     <desc lang="en">S18 E56
@@ -96392,6 +96968,16 @@ The troopers start their shift in the dangerous region of the Mat-Su Valley.</de
     <previously-shown />
     <title lang="en">Aging Untold</title>
   </programme>
+  <programme start="20261209210000 +0000" stop="20261209213000 +0000" channel="CBSWWL.us">
+    <category lang="en">Game show</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S27 E19
+Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <episode-num>S27 E19</episode-num>
+    <icon src="https://iptv-epg.org/images/zV9LJ6T6tfJaHB6S9y7Q4z_ASaZ5M_Coou9aN_964J-TWZ2B334-A0EdAi7vlgH44vpq2Qrw8KbMPe4o0EFLMeauGtMBLdcD4DAifKZqAPg" />
+    <previously-shown />
+    <title lang="en">Family Feud</title>
+  </programme>
   <programme start="20261209210000 +0000" stop="20261209220000 +0000" channel="CBSWest_KCBS.us">
     <category lang="en">Drama</category>
     <category lang="en">Soap</category>
@@ -97058,6 +97644,16 @@ Helen acepta lanzarle un hechizo de natación a Barry, si Kiff le presenta al pa
     <title lang="en">Local Mingle</title>
     <new />
   </programme>
+  <programme start="20261209213000 +0000" stop="20261209220000 +0000" channel="CBSWWL.us">
+    <category lang="en">Game show</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S27 E20
+Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <episode-num>S27 E20</episode-num>
+    <icon src="https://iptv-epg.org/images/zV9LJ6T6tfJaHB6S9y7Q4z_ASaZ5M_Coou9aN_964J-TWZ2B334-A0EdAi7vlgH44vpq2Qrw8KbMPe4o0EFLMeauGtMBLdcD4DAifKZqAPg" />
+    <previously-shown />
+    <title lang="en">Family Feud</title>
+  </programme>
   <programme start="20261209213000 +0000" stop="20261209214500 +0000" channel="CartoonNetwork.us">
     <category lang="en">Animated</category>
     <category lang="en">Children</category>
@@ -97251,5 +97847,710 @@ Stay up to speed with the evening's football up and down the country as goals go
     <desc lang="en">Set in a lawless, post-apocalyptic wilderness. To retrieve his camel train, hero Max enters the seedy, savage, rough-hewn precincts of Bartertown. Forced to fight for his possessions, he breaks the only rule of the city and is banished. In the desert, he is rescued by a tribe of feral children who see him as a prophesied saviour.</desc>
     <icon src="https://iptv-epg.org/images/HpEgn9K3b1Rfxc8FdJnd8TzAsS5xmuwQvYR9g29lcGoGwpD5130JVsRRbEmRrm3ycMZ61dXgGProKSMAi4mXZNrSmRZwU_Wu53eNAEjhLdE3RWiYvYqyVmH6RxlvjnFkF0RwjLr47mJsibUJxseg1yfL-YlvOG5Xqnu1fMSH9n5ky0mcGOFiq-uo5skLQ_VtJfjcArffuL4nngw70Iym-y8iixLbzTJ8c5YL1q9gKO61eNquNeTGdNTgOHw7FBQulTxTlyhUhVuz2yMvIAtUbgdBaCCh2YI7RS8bFMa_lvEWyqY1nHUfNAVd1qD7h-srxag" />
     <title lang="en">Mad Max Beyond Thunderdome</title>
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="ABCKABC.us">
+    <category lang="en">Drama</category>
+    <category lang="en">Medical</category>
+    <category lang="en">Romance</category>
+    <category lang="en">Soap</category>
+    <category lang="en">Series</category>
+    <credits>
+      <actor>Maurice Benard</actor>
+      <actor>Steve Burton</actor>
+      <actor>Michael Easton</actor>
+      <actor>Genie Francis</actor>
+      <actor>Nancy Grahn</actor>
+      <actor>Rebecca Herbst</actor>
+      <actor>Roger Howarth</actor>
+      <actor>Finola Hughes</actor>
+      <actor>Kelly Monaco</actor>
+      <actor>Kirsten Storms</actor>
+      <actor>Donnell Turner</actor>
+      <actor>Maura West</actor>
+    </credits>
+    <desc lang="en">S64 E65
+Liz makes a big decision; Brook Lynn loses her cool; Curtis puts Jordan on the spot; Isaiah turns on the charm; Nina meets with Ava.</desc>
+    <episode-num>S64 E65</episode-num>
+    <icon src="https://iptv-epg.org/images/5zxHVYjqQERkBDQkV16LRXgiXv0Gb5xC3S7LbgvRCH0UylpJ5D0TJAJAayvgiT2mS34q4qo-Wyzz41l0TaFT0xl9rOPdofeWtODz7LhiU84" />
+    <title lang="en">General Hospital</title>
+    <new />
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="ACCNetwork.us">
+    <category lang="en">Football</category>
+    <category lang="en">News</category>
+    <category lang="en">Sports</category>
+    <credits>
+      <actor>EJ Manuel</actor>
+      <actor>Roddy Jones</actor>
+    </credits>
+    <date>2025</date>
+    <desc lang="en">This podcast covers all things ACC football. Hosted by first round NFL Draft pick and former Florida State quarterback EJ Manuel and former Georgia Tech running back Roddy Jones.</desc>
+    <icon src="https://iptv-epg.org/images/ZpxTOI-jAIYZgY0JPOxRA-QM5vm50TzJqnFubfCFuoxU4ZYn4UckCtGi8TOLz5V_1uMFf2GjljPYY-Q4KV6KE-0qalTpt5SsJQwWimxrl30" />
+    <title lang="en">ACC Network Football Podcast</title>
+    <new />
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="AandENetwork.us">
+    <category lang="en">Crime</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Outdoors</category>
+    <category lang="en">Reality</category>
+    <category lang="en">Series</category>
+    <category>Sports</category>
+    <desc lang="en">S07 E05 — Head-On Collision
+Icy roads of Alaska cause issues for residents and the state troopers trying to keep them safe.</desc>
+    <episode-num>S07 E05</episode-num>
+    <icon src="https://iptv-epg.org/images/HR5hryLwBbFQ_IVYMJKSvWkNADbIFx7yQgOQyFXTg4telLTI2_qlzsxjvg5_XNPerb2RY5Kw1nrBQbJVR2ajOk4Uo5wXm2wcj9IFXVZs-Fg" />
+    <previously-shown />
+    <title lang="en">Alaska State Troopers</title>
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="BigTen.us">
+    <category lang="en">Series</category>
+    <desc lang="en">Hear from B1G analysts, coaches, players and more as they break down the biggest stories of the day from around the Big Ten.</desc>
+    <icon src="https://iptv-epg.org/images/gps-2N3-M89BT83DnZB6vf_e9pD_DJx0rw70YQJ8CcQJ8PXnvrRWEGbbyySKJvGI1H2km28qyptlog7f8fLbJPKAUG1Nnqb1fPTF662Ou2c" />
+    <previously-shown />
+    <title lang="en">B1G Today</title>
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="CBSSportsNetwork.us">
+    <category lang="en">Soccer</category>
+    <category lang="en">Sports</category>
+    <date>2020</date>
+    <desc lang="en">Highlights and analysis of the day's matchups.</desc>
+    <icon src="https://iptv-epg.org/images/gnYC0FT3fH5hXtqbDCfKRrXn9vPIugu2ECSPrfxW8K-HxY_98P5qupA3EpzBTCF1OP8e2wejZfIN04k0zs6XVums-qeyTUobdTFozo9AeYc" />
+    <title lang="en">UEFA Champions League Post Match Show</title>
+    <live />
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209223000 +0000" channel="CBSWTVY.us">
+    <category lang="en">News</category>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <icon src="https://iptv-epg.org/images/xbP2ix2RX2NzjqNinfdatVb3CKDfuiBL0jI3EeWOXXSm0_oxZTSzaJQxYAOy-4K076BLyb7zyjgLTyUPlcYCUZA8wQwZX1uv6yVGc5wY0OI" />
+    <title lang="en">News First at Four</title>
+    <new />
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="CBSWWL.us">
+    <category lang="en">News</category>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <icon src="https://iptv-epg.org/images/QiAKocy3q27fk50Qn8o4vTOP2xLS7oPPWUaXY9fxp5rHlX4sl6OCXI9lHePQYojH39A4opkzw3wYRoi5mmBcYLlR0GuYePNwHIQADWKON4Y" />
+    <title lang="en">WWL Louisiana News at 4pm</title>
+    <new />
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209223000 +0000" channel="CBSWest_KCBS.us">
+    <category lang="en">Entertainment</category>
+    <category lang="en">Talk</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S07 E119 — Kate O'Flynn
+Kate O'Flynn talks about her new film "Tender Loving Care."</desc>
+    <episode-num>S07 E119</episode-num>
+    <icon src="https://iptv-epg.org/images/zq9CVkzSn6aA6W-dnm0s3oAvi4ttwySR_DbI3zWfYCiwdVr81Klk577rN7-HF2_yqexyqJ28b7wHn3NXDVkfSyMpt9O0NBw1YYJ-AewpyRQ" />
+    <title lang="en">The Drew Barrymore Show</title>
+    <new />
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="CWKTLA.us">
+    <category lang="en">Community</category>
+    <category lang="en">Entertainment</category>
+    <desc lang="en">Chris Schauble, Megan Henderson and Henry DiCarlo give viewers their take on the tech trends, superhero news, healthy headlines and more; they show their favorite Southern California spots while discovering more.</desc>
+    <icon src="https://iptv-epg.org/images/Uplay_biVS4V6PsnQKgfJ_2fAb4wrOwkw9LUJMi9WJBJsZIrTg-XuW_2Xiaey25o9rEBlxuuDedR7gpDnmTmNfTTRjDn49FROPC96ZiI9DQ" />
+    <title lang="en">Off the Clock</title>
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209223000 +0000" channel="CartoonNetwork.us">
+    <category lang="en">Adventure</category>
+    <category lang="en">Animated</category>
+    <category lang="en">Children</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Family</category>
+    <category lang="en">Series</category>
+    <date>2000</date>
+    <desc lang="en">S01 E07 — King Ramses' Curse; The Clutching Foot
+Courage discovers an ancient artifact that was stolen from a museum; Eustace's foot is infected with a fungus.</desc>
+    <episode-num>S01 E07</episode-num>
+    <icon src="https://iptv-epg.org/images/nL4jVnKovWcvDCrbFycriqWXn4Nvge9irGdVjl3psjQ032E14pvVo7II22JipOuzlpvC1LDJu_4OG9cPCi7Cns4DMl_knNNLW7R3fsiholM" />
+    <previously-shown />
+    <title lang="en">Courage the Cowardly Dog</title>
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="ChicagoSportsNetwork.us">
+    <category lang="en">Basketball</category>
+    <category lang="en">Sports talk</category>
+    <category>Sports</category>
+    <date>2026</date>
+    <desc lang="en">Camron Smith and K. C. Johnson break down the latest news, interviews, and insider updates from around the team.</desc>
+    <icon src="https://iptv-epg.org/images/EtWuOphUmutLv7w17q_VtuZZfJ2Mm2WMRx5VwaBXPyGFwHB05C6MjymQTNUfIVls8DrtKIzwHCtI-Qog7g7a34AGLVrtQeqCIdFfQBTfeRk" />
+    <title lang="en">Bulls Podcast</title>
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="CrimeandInvestigationNetwork.us">
+    <category lang="en">Crime</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Law</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S06 E10 — Cross Country Connection; Eyes at the Window
+The 1988 rape and murder of a California woman; a jailhouse snitch.</desc>
+    <episode-num>S06 E10</episode-num>
+    <icon src="https://iptv-epg.org/images/UdNYUd4odlDDiTB15dW7ziG3XYXLeIlmageo3JX8WTgevb10E71b2LVbrkHdp3vD23F3WoXf2xtX3lMJkgqVXc6XavHVP30YT86Xe-sHux0" />
+    <previously-shown />
+    <title lang="en">Cold Case Files</title>
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="DiscoveryChannel.us">
+    <category lang="en">Adventure</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">History</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Travel</category>
+    <category lang="en">Series</category>
+    <credits>
+      <producer>Emilie Dumay</producer>
+    </credits>
+    <desc lang="en">S13 E01 — Hunt for Alexander the Great
+Josh is on the hunt for the lost tomb of Alexander the Great; he dives Egypt's coast, revealing ruins of Alexander's Royal Quarter; he tunnels under modern Alexandria, but a water pump malfunction puts everything at risk.</desc>
+    <episode-num>S13 E01</episode-num>
+    <icon src="https://iptv-epg.org/images/RtduIquTI9QECuc8tE2ag_J6Mt8WJhGcik0MFd04LuGJ_zMYYpg7yX8MxECbmzoOp9DTcr60NcU3FdRwK7XSTiyKw8EE1Xl3UalTnpVBJw4" />
+    <previously-shown />
+    <title lang="en">Expedition Unknown</title>
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209223000 +0000" channel="DisneyChannel.mx">
+    <desc lang="es">S1 E8 — Cuando Bucky conoció a Barky / Entre más lo entierres, menos sentirás
+Bucky adopta un perro zombie llamado Barky para aumentar sus seguidores en línea; Wyatt se une a un monstruo que promete ayudarlo a superar su pelea con Eliza.</desc>
+    <episode-num>S1 E8</episode-num>
+    <icon src="https://iptv-epg.org/images/oXrsmUJaf70yHrJEs8GsBY_XPnIcXsK4sI6WL8srxhE0fZ_6CbL3_7NYf9JJqsGkSxjAlJmbMSDd1gFdG5WwLvTHCIoP2n35a_xWT2s5v3BjOg52HODvlXxX4mkfQM_nuNyX_9zLVnvS59taRv2f3hBz5Q0QKik6FtfnApeWs62nGHHzCrI7nQeuRJuft0t56C52Fglu" />
+    <title lang="es">ZOMBIES: La serie re-animada</title>
+    <title lang="en">ZOMBIES: The Re-Animated Series</title>
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209223000 +0000" channel="ESPN.au">
+    <category lang="en">Sports</category>
+    <category lang="en">Series</category>
+    <desc lang="en">SportsCenter
+ESPN's must-see news show, featuring highlights and analysis of the biggest stories in sports. Da-Da-Da, Da-Da-Da.</desc>
+    <icon src="https://iptv-epg.org/images/je1P81xbpi-yit5sZHhaNGdWXAjGrnktIUI_hEbMqQacQGpK7VajLyc8XpPgjhbLAZ5_u7DlF4FfvriL8m-vpfAqGwIwsug-mWB0FSVxHsyXx5nK_PJgg0x5GqteAWSxZv3ZNXUNY5mfxMHae5ERGaS6dUvGjHPmBmiavAug5VtuuyIzer0Yre3Cc3IQzDltYDol-aar66BmENyNNcsM" />
+    <title lang="en">SportsCenter with Scott Van Pelt</title>
+    <live />
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209223000 +0000" channel="ESPN.us">
+    <category lang="en">News</category>
+    <category lang="en">Sports talk</category>
+    <category>Sports</category>
+    <date>1979</date>
+    <desc lang="en">ESPN's flagship program provides sports news, highlights and analysis.</desc>
+    <icon src="https://iptv-epg.org/images/AZc-LpdcctpAyHbpxVdEVEtKtx3i3PI4oyhzmgaZABn1Mr1iw4ZDlh8VQfm3V9v6MU4eMQss_TQbrTyjIoN7EsTO3KqjSBGjXjx1V0Tc2ok" />
+    <title lang="en">SportsCenter</title>
+    <live />
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="ESPN2.us">
+    <category lang="en">Football</category>
+    <category lang="en">Sports</category>
+    <date>2003</date>
+    <desc lang="en">Features the likes of Marcus Spears, Dan Orlovsky, Mina Kimes and Adam Schefter, who offer the news and analysis from across the NFL.</desc>
+    <icon src="https://iptv-epg.org/images/_R_YAue2qHREABP5gwAJId4Cot_uV9GDm5Dw7lmMWoMjix_4xjTr-6PssFpZ0zcCaI5UUY1mgmpXmU3_vYt8tG5lp1UCB0T9Bbap9F4arNc" />
+    <title lang="en">NFL Live</title>
+    <new />
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209233000 +0000" channel="ESPNU.us">
+    <category lang="en">Documentary</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S02 E20 — Playing for the Mob
+Mobster Henry Hill once helped to orchestrate the fixing of Boston College basketball games. Narrated by Ray Liotta, who portrayed Hill in the movie "Goodfellas."</desc>
+    <episode-num>S02 E20</episode-num>
+    <icon src="https://iptv-epg.org/images/ocRZ0l6IVQ8lZLpL_95rVjAXTZiVBpTBfkid7c6yuybc9OBObyJLtKVAP8LBLYo25ewZJkms0i7S5_Pi5VG5KmwWgxfv8cvwNTW9yYBre20" />
+    <previously-shown />
+    <title lang="en">30 for 30</title>
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="FOXWJBK.us">
+    <category lang="en">News</category>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <icon src="https://iptv-epg.org/images/8lLtumhim2P46BZ23XV2Hd5M9dfRKKkpg_IzsjyaY_tdjYOgbn3LAhXaohN1dxP1tZU1CxyNLzqMumB-XckPT-HsyzAwqMcW37TRzJScAUA" />
+    <title lang="en">FOX 2 News at 5pm</title>
+    <new />
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="FOXWNYW.us">
+    <category lang="en">News</category>
+    <desc lang="en">Local, national and international news.</desc>
+    <icon src="https://iptv-epg.org/images/1Og_HV78B4n8vU7YIwdbYaxCSqt3WAaOpA0yocR8sX99LZfeB0NPPTbsLuv_KccRVsEmAGAYecFdnrO_uWdQ9zp1ayzCLs02vMvgEF0p3Mk" />
+    <title lang="en">The 5 O'Clock News</title>
+    <new />
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209223000 +0000" channel="FOXWSVN.us">
+    <category lang="en">News</category>
+    <desc lang="en">Local and regional news coverage.</desc>
+    <icon src="https://iptv-epg.org/images/zMhV5ZaRy2-U5JY3wKQG9WbIOIeeGGwJeGDzQbHtBrPSD8ghDQUjNpViuE8a4x9qSYVqLkC0pKeIvhgo7bS6xifW3B3rIoei_N2zm4BnoPw" />
+    <title lang="en">Ch. 7 News at 5:00</title>
+    <new />
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="FoxDeportes.us">
+    <category lang="en">Sports</category>
+    <category lang="en">Soccer</category>
+    <desc lang="en">Una mezcla de entretenimiento, información y análisis relajado, en la que se buscan las tendencias en redes y temas virales con enlaces a todas las sedes.</desc>
+    <icon src="https://iptv-epg.org/images/7K6JMX2TmA_E6aRrUBROz1AEwsZIoShSBvIyLuEyXIgnjuzwMVVuWJYVvWkcr2hYnlRwAoovZKH33buJNeS1FLP-GuvQoWz1agt9HgtM85c" />
+    <title lang="en">Mother Soccer</title>
+    <live />
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209223000 +0000" channel="IFC.us">
+    <category lang="en">Sitcom</category>
+    <category lang="en">Series</category>
+    <credits>
+      <actor>John Ritter</actor>
+      <actor>Joyce DeWitt</actor>
+      <actor>Suzanne Somers</actor>
+      <actor>Richard Kline</actor>
+      <actor>Don Knotts</actor>
+      <actor>Priscilla Barnes</actor>
+      <actor>Norman Fell</actor>
+      <actor>Jenilee Harrison</actor>
+      <actor>Audra Lindley</actor>
+      <actor>Ann Wedgeworth</actor>
+    </credits>
+    <date>1978</date>
+    <desc lang="en">S02 E18 — Home Movies
+Chrissy gets a film camera through her boyfriend to make some home movies; the projector is put to deviant use when Larry acquires a porn movie.</desc>
+    <episode-num>S02 E18</episode-num>
+    <icon src="https://iptv-epg.org/images/aIFUvSAFM4HmcmlCVuldwGpdtUzbPnLgvseQ1aXqEo76_xb-Q9YrBnL2EADgONXvY_NsW6bwsURpy6oqqcrr-PsA7Nkkwg940OoQwSPJGKI" />
+    <previously-shown />
+    <title lang="en">Three's Company</title>
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="InvestigationDiscovery.us">
+    <category lang="en">Crime</category>
+    <category lang="en">Law</category>
+    <category lang="en">Newsmagazine</category>
+    <category lang="en">News</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S38 E18 — It's About Danni
+Investigators initially believe a 15-year-old Montana girl's mysterious death was a tragic accident, but her family suspects something more sinister.</desc>
+    <episode-num>S38 E18</episode-num>
+    <icon src="https://iptv-epg.org/images/8nckIIgxc7faSLPv8lLxO_bZqp2XBIY1ZgHBdsTWMaZ-w6P2F2G1IU6TLP0XLHn28oVxm870gEEkbzOpYS2OVwyLbauheeHsta6heN4Kpqk" />
+    <previously-shown />
+    <title lang="en">48 Hours</title>
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="MLBNetwork.us">
+    <category lang="en">Baseball</category>
+    <category lang="en">Sports talk</category>
+    <category>Sports</category>
+    <date>2009</date>
+    <desc lang="en">Offseason news, live analysis, debates and interviews. With Matt Vasgersian and Harold Reynolds.</desc>
+    <icon src="https://iptv-epg.org/images/HanEESy7w6T0oo6javUahHoTqvBS4Uz3_qXlqL429aRPMYLl_Gy54mE5KR1IqGU5PD-7a22DNYNW6QSjMrpbA9roKz09vMYcwVE4nI3Wadw" />
+    <title lang="en">Hot Stove</title>
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261210000000 +0000" channel="MarqueeSports.us">
+    <category lang="en">News</category>
+    <category lang="en">Sports talk</category>
+    <category>Sports</category>
+    <date>2020</date>
+    <desc lang="en">Sports gambling veterans Mitch Moss and Pauly Howard discuss the latest sports news and offer their advice on the best bets of the day.</desc>
+    <icon src="https://iptv-epg.org/images/kYjujYZZP-d-oF5wYw0T5_r_S__2m4PFy9TCOx7QWTuoD_aRWoJu5Dktyf7Llszl92eOqTkoFCl9F4eB7WCXSrBe4Nut2g4DZZRSD6JUXtQ" />
+    <title lang="en">Follow the Money</title>
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="NBCKNSD.us">
+    <category lang="en">News</category>
+    <desc lang="en">Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.</desc>
+    <icon src="https://iptv-epg.org/images/HKK-KxM1E4Qa3uQEbDktq6bn-nAGSe9Q38aINyFy9WczNfDAeKfhXPTsyqk3V5FEgoFxgWbfhD43gnEznhBW_TIq6FHBgAc2qDxkwtSC8-I" />
+    <title lang="en">Hallie Jackson NOW</title>
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="NBCKXAS.us">
+    <category lang="en">News</category>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+    <icon src="https://iptv-epg.org/images/ayuZvtBtCYNNc8JESSwrM_p1nFBNiTRmQWyKAleooe2QrjrCApDupHF0VcwSL53n8LE7Cyu51yXBZIvu4meW7ld7wN3N-zt1nP2RIUslOIg" />
+    <title lang="en">NBC5 First at Four</title>
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="NBCSportsBayArea.us">
+    <category lang="en">Sports talk</category>
+    <category>Sports</category>
+    <desc lang="en">Scores, highlights and features from high school sports across the Bay Area.</desc>
+    <icon src="https://iptv-epg.org/images/V_meBOtRJgewYcfWX7WX5nHrbagA0CoSxUeO29j6dqgTqors74scvRzePxZ4ot2zfrmPNKOyssjyUX-dSBbl3PWxZ9IWc670583oVHaluOw" />
+    <title lang="en">49ers Cal-Hi Sports Report</title>
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="NationalGeographic.us">
+    <category lang="en">Crime</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Series</category>
+    <desc lang="en">S10 E03 — High Caliber Highway
+HSI St. Louis pursues gun traffickers; CBP stops siblings hiding money.</desc>
+    <episode-num>S10 E03</episode-num>
+    <icon src="https://iptv-epg.org/images/dgOsxDgXoGqCp2WN5eXuo_abOhT5Ize2CenvJ993O8jb4b6jXpYfLwc5hVscIZxJmyKuGmPQCfP_nDnzylQDeZmuSYIMXLTuo7xhqIMLusg" />
+    <previously-shown />
+    <title lang="en">To Catch a Smuggler</title>
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="Showcase.ca">
+    <category lang="en">Action</category>
+    <category lang="en">Crime drama</category>
+    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
+    <credits>
+      <actor>Heida Reed</actor>
+      <actor>Carter Redwood</actor>
+      <actor>Vinessa Vidotto</actor>
+      <actor>Eva-Jane Willis</actor>
+      <actor>Christina Wolfe</actor>
+      <actor>Jesse Soffer</actor>
+      <actor>Luke Kleintank</actor>
+      <actor>Christiane Paul</actor>
+    </credits>
+    <desc lang="en">S04 E04 — The Unwinnable War
+The deputy inspector general calls on Tate, who is fluent in Spanish, to take on her first undercover field mission, joining Wes and the team in Spain as they investigate a seemingly dirty U.S. Drug Enforcement Administration special agent.</desc>
+    <episode-num>S04 E04</episode-num>
+    <icon src="https://iptv-epg.org/images/O5leT4u3VbNW90jlGGTD_SZEpfb1PuxUeBe75ng9c1htMnFzGvrG8v6Xj0s89BrBou_vQFAwAOjyBwCGpQhDWYqyKkOQl9mvU7dXs6OxALk" />
+    <previously-shown />
+    <title lang="en">FBI: International</title>
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261210002000 +0000" channel="SkyCinemaThriller.uk">
+    <category lang="en">Film</category>
+    <category lang="en">Thriller</category>
+    <credits>
+      <director>Gavin O'Connor</director>
+      <actor>Ben Affleck</actor>
+      <actor>Anna Kendrick</actor>
+      <actor>J.K. Simmons</actor>
+      <actor>Jon Bernthal</actor>
+      <actor>Jeffrey Tambor</actor>
+      <actor>Cynthia Addai-Robinson</actor>
+      <actor>John Lithgow</actor>
+      <actor>Jean Smart</actor>
+      <actor>Andy Umberger</actor>
+      <actor>Alison Wright</actor>
+      <producer>Mark Williams</producer>
+      <producer>Lynette Howell Taylor</producer>
+      <producer>Jamie Patricof</producer>
+    </credits>
+    <date>2016</date>
+    <desc lang="en">He balances books by day and bodies by night. A maths savant hiding behind a CPA desk, Christian Wolff crunches numbers for cartels and killers - until one error adds him to the equation.</desc>
+    <icon src="https://iptv-epg.org/images/nVdTxIJ-u-uc6YGkk_Q1eh1Z8G2TjDNgh2UOOkyxzilCxLLHJ-aBFJPKvLtA8OTREQeiFk_vJyK0HIo46BPhynca6ZU2EIscm5haEbIS8ck09MJzXlvFAzNRqFvTpvNdPQDFN0JmSKRa40hxfhxLqwjzX-xh0gtVvaKrzis9RUKbkYKaQzLLb-7gJ581pujf4AMJWjetnAuLdTpLUE9p4AdZDbXmicaoZZMQOLgc1awd8OjYXIYJYRrS618Cd2wYllxMi0E56obNaN7EhuoZIwNZcqUgjBMzxjnlgO9Vzv3DBuub9IU1FgEgZGsPlKMDgudyMPi0" />
+    <title lang="en">The Accountant</title>
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="SkySportsAction.uk">
+    <category lang="en">Sports</category>
+    <category lang="en">American Football</category>
+    <date>2026</date>
+    <desc lang="en">E77 — Episode 77
+Featuring the top NFL fantasy experts and analysts, this is the perfect companion to dominate your fantasy football leagues, providing key insights to build the best line-up.</desc>
+    <episode-num>E77</episode-num>
+    <icon src="https://iptv-epg.org/images/b3Bf4owfIiNTPQsiaqWXTGfJNB78ca6FfjTvcx3EyIqRnwNOWlhfuyXEVW2Bxmwed-spz_EYnwoO1EcDdWHlOuUIYEz9FI_CRZmGY0FQpzLwKrrfeq9VWcJCqSUwPegb1G6O1PmHyS24-NNzPMPxmWloRiSZ3X1YzNGZIHRKSjuygpKSKu0Wsi9dPA-mqkOcF2nwqE0K5UlegTLfRWQVCZ3xV9VY6EgveIQY_UOx0m5dXTyrphh-sqCGTFJavnRH57QWkGB9X34_Ew5NPR8H_4M_gtMfkO3klLnbqbXIuTDUwFHA3N2xAk9HPbSH-j09choMWtjf" />
+    <title lang="en">NFL Fantasy</title>
+    <live />
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="SkySportsMix.uk">
+    <category lang="en">Sports</category>
+    <category lang="en">Motorsport</category>
+    <date>2026</date>
+    <desc lang="en">Mexico City Grand Prix: Highlights
+It's lights out for the Mexico City Grand Prix. Lewis Hamilton takes a record 105th career pole, and a first for Ferrari. George Russell and Charles Leclerc complete the top three.</desc>
+    <icon src="https://iptv-epg.org/images/kvfEuv-TrpxvQ_YpCzTtXcMkwdk_J17haZPYmCEI9Fz81HdofRVzsyJTLx-fN-I811W8zJyUXCR30ZxGCGzyhtt9GwlQtXykIMUR1eDtAHStwY_RB5DoG_qhVzh2c-Qh7sE5UWNhT_zQY6pC37QIPYmwJwOwl8XmvRasULDg7ewrErrq6oBsAYF8WD_CL_Hqdceadgi_3iahpIsh9KIHA03IgtjgNjS7k-F9WlcOgT6PkPsI6QdRsk6yCJ3MpKXg4V9-Nly4lLzBozJ0ppDiJnch_PFVLsmoIHh1xxmueM52jWtPbYKZsZ70bwS_uYCyhgT2Q0Ge" />
+    <title lang="en">Formula 1</title>
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261210010000 +0000" channel="SpectrumSportsNetLADodgers.us">
+    <category lang="en">Baseball</category>
+    <category lang="en">Series</category>
+    <category>Sports</category>
+    <date>2025</date>
+    <desc lang="en">Giants @ Dodgers
+Teoscar Hernandez added a two-run homer in the sixth, Miguel Rojas homered in the eighth inning, and both Andy Pages and Michael Conforto batted in runs. The Los Angeles Dodgers' batting power led to a big win over the San Francisco Giants 11-5.</desc>
+    <icon src="https://iptv-epg.org/images/TuaMp311YO36WbAkltkm911nPUmK9ek4yasOKYzBCir3aSqthFwgZxVc8GqDWMXYBTi5GGtJk-PzvfApj1FTiL1day-2DafuY7m_7zb6l7o" />
+    <previously-shown />
+    <title lang="en">Dodgers Rewind</title>
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209223000 +0000" channel="SportsNetPittsburgh.us">
+    <category lang="en">Sports talk</category>
+    <category lang="en">Series</category>
+    <category>Sports</category>
+    <desc lang="en">Women's Hoops
+An inside perspective featuring coaches from Duquesne University, recapping previous games and previewing upcoming opponents.</desc>
+    <icon src="https://iptv-epg.org/images/wcw01QFTG9tHyyiPXklZ6TQCsGGC09sm58hbfhHrH5f1DyGOL6b1QXtDkMyEjoCV5gbkaq2V-KAeol5Tc4L85CJWa1cDExOAEVDb_EtYKv8" />
+    <previously-shown />
+    <title lang="en">Duquesne Coaches Show</title>
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="SundanceTV.us">
+    <category lang="en">Crime drama</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
+    <credits>
+      <actor>Hugh Dancy</actor>
+      <actor>Odelya Halevi</actor>
+      <actor>Tony Goldwyn</actor>
+      <actor>Mehcad Brooks</actor>
+      <actor>Reid Scott</actor>
+      <actor>Linus Roache</actor>
+      <actor>Michael Moriarty</actor>
+      <actor>Carey Lowell</actor>
+      <actor>Fred Thompson</actor>
+      <actor>Elisabeth Röhm</actor>
+      <actor>S. Merkerson</actor>
+      <actor>Steven Hill</actor>
+    </credits>
+    <date>1993</date>
+    <desc lang="en">S04 E08 — American Dream
+Stone and Kincaid (Michael Moriarty, Jill Hennessy) investigate further when a businessman (guest star Zeljko Ivanek) is acquitted of murder.</desc>
+    <episode-num>S04 E08</episode-num>
+    <icon src="https://iptv-epg.org/images/ShjWEEsO3QOiIzhycCBp_O1KwydtO-0KKBSjFF73MpzMCQhFDGiT7mfiH5CKxGqoFiQaeg_E06RFBDATGnb4Obw66QSwddek1FlgRLuJeoI" />
+    <previously-shown />
+    <title lang="en">Law &amp; Order</title>
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209223000 +0000" channel="TBSPacific.us">
+    <category lang="en">Sitcom</category>
+    <category lang="en">Series</category>
+    <credits>
+      <actor>Jennifer Aniston</actor>
+      <actor>Courteney Cox</actor>
+      <actor>Lisa Kudrow</actor>
+      <actor>Matt LeBlanc</actor>
+      <actor>Matthew Perry</actor>
+      <actor>David Schwimmer</actor>
+    </credits>
+    <date>2000</date>
+    <desc lang="en">S06 E13 — The One With Rachel's Sister
+Rachel is worried about her sister's flirtation with Ross; sickly Monica is well enough to seduce Chandler; Joey uses free food to lure women to date him.</desc>
+    <episode-num>S06 E13</episode-num>
+    <icon src="https://iptv-epg.org/images/-JXo07jQBiV4wGYxmrj35GBwDrUj0kO5vXWYzahDDPWS98ocgR7h7VPyTXNK5VsOjCsohyXP64FzM6fMHLC5yz_HgetKUIfH8pn2XDErAD0" />
+    <previously-shown />
+    <title lang="en">Friends</title>
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209223000 +0000" channel="TelemundoWSCV.us">
+    <category lang="en">News</category>
+    <desc lang="en">Lo último del acontecer noticioso del sur de la Florida, el reporte del tiempo, el tráfico, noticias de entretenimiento y más.</desc>
+    <icon src="https://iptv-epg.org/images/JWMqnDcHcGPMzM2fRM5R5wv-qouKslEa7xv6GkCW8-gx5lbAO3-SxRzH8CXN1Q5gnkB0c-g_TWmCj18T2n5CscxtiBSBva8gMufg9PfX_FI" />
+    <title lang="en">Noticiero 51 at 5PM</title>
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="UNIVERSO.us">
+    <category lang="en">Drama</category>
+    <category lang="en">Soap</category>
+    <category lang="en">Series</category>
+    <credits>
+      <actor>María Magán</actor>
+      <actor>Mauricio Islas</actor>
+      <actor>Alejandra Lazcano</actor>
+      <actor>Jack Duarte</actor>
+      <actor>Pedro Sicard</actor>
+      <actor>Silvia Pasquel</actor>
+    </credits>
+    <date>2021</date>
+    <desc lang="en">S01 E23 — La búsqueda
+No hay misión imposible para el comandante Beto, de 11 años. Cuando la señora del tiempo le informa que debe cumplir el reto más importante de su vida, él se esfuerza al máximo para lograrlo.</desc>
+    <episode-num>S01 E23</episode-num>
+    <icon src="https://iptv-epg.org/images/aa2I32tdN-PPhL-naWyI_xtDxETxJzzI43es2hku5WsBxrvUpcVbL7TexlHRxIQpNEa6QK7Ipo8M71HpXCKowser4CmnKYEUg6hOBguHjrw" />
+    <previously-shown />
+    <title lang="en">Un día para vivir</title>
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="USANetwork.us">
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Series</category>
+    <credits>
+      <actor>Angela Bassett</actor>
+      <actor>Oliver Stark</actor>
+      <actor>Elijah Cooper</actor>
+      <actor>Aisha Hinds</actor>
+      <actor>Kenneth Choi</actor>
+      <actor>Jennifer Hewitt</actor>
+      <actor>Ryan Guzman</actor>
+      <actor>Corinne Massiah</actor>
+      <actor>Gavin McHugh</actor>
+      <actor>Marcanthonee Reis</actor>
+      <actor>Peter Krause</actor>
+      <actor>Rockmond Dunbar</actor>
+    </credits>
+    <desc lang="en">S02 E02 — 7.1
+A massive earthquake rocks Los Angeles; the first responders rush to rescue victims from a crumbling high-rise hotel; Athena must deal with wreckage from a collapsed freeway overpass; Maddie faces her first crisis as a 911 dispatcher.</desc>
+    <episode-num>S02 E02</episode-num>
+    <icon src="https://iptv-epg.org/images/-i2ZXkQI3vkfZlhKR3DUzHJCg317yTDbMFF2e95z2U__dKg1yd7HAv2_ntZaw98ZpOzwOWun0w91Rncg3K1qwfBc0eIUJHr9vSayBWQXQSQ" />
+    <previously-shown />
+    <title lang="en">9-1-1</title>
+  </programme>
+  <programme start="20261209220100 +0000" stop="20261209234500 +0000" channel="CinemaxClassicsPacific.us">
+    <category lang="en">Horror</category>
+    <category lang="en">Science fiction</category>
+    <category lang="en">Thriller</category>
+    <category lang="en">Movie</category>
+    <credits>
+      <director>David Cronenberg</director>
+      <producer>Claude Héroux</producer>
+      <actor>Stephen Lack</actor>
+      <actor>Jennifer O'Neill</actor>
+      <actor>Patrick McGoohan</actor>
+      <actor>Lawrence Dane</actor>
+      <actor>Adam Ludwig</actor>
+      <actor>Michael Ironside</actor>
+      <actor>Victor Désy</actor>
+      <actor>Mavor Moore</actor>
+      <actor>Robert Silverman</actor>
+    </credits>
+    <date>1981</date>
+    <desc lang="en">A scientist (Patrick McGoohan) sends a "scanner" (Stephen Lack) to hunt others like him with explosive psychic powers.</desc>
+    <icon src="https://iptv-epg.org/images/Ww1wyh2GzkLksyfp93Sr47ONrHwyU6U3AbtNL-HEBRPWbhqHpGYMdbdlB1nuyvD6UaxnnWa_5APxaX-eGUhQQ0XEaIiJuL2ElmRIJYlbiFs" />
+    <title lang="en">Scanners</title>
+  </programme>
+  <programme start="20261209220200 +0000" stop="20261209234300 +0000" channel="HBOComedy.us">
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Family</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Movie</category>
+    <credits>
+      <director>Jared Hess</director>
+      <producer>Roy Lee</producer>
+      <producer>Jon Berg</producer>
+      <actor>Jason Momoa</actor>
+      <actor>Jack Black</actor>
+      <actor>Sebastian Hansen</actor>
+      <actor>Emma Myers</actor>
+      <actor>Danielle Brooks</actor>
+      <actor>Jennifer Coolidge</actor>
+      <actor>Allan Henry</actor>
+      <actor>Bram Scott-Breheny</actor>
+      <actor>Moana Williams</actor>
+      <actor>Jemaine Clement</actor>
+    </credits>
+    <date>2025</date>
+    <desc lang="en">A mysterious portal pulls four misfits into the Overworld, a bizarre, cubic wonderland that thrives on imagination. To get back home, they'll have to master the terrain while embarking on a magical quest with an unexpected crafter named Steve.</desc>
+    <icon src="https://iptv-epg.org/images/1B3Efw1SOZExNS-jws7e6mHgkoPO7irSr3dM0Cf8blzGbydpoevZ4BLc-URqa7ZzqxWhlayE5JU_nq0PzY1DeESaSHSqY56y_sXxSdcEKx0" />
+    <title lang="en">A Minecraft Movie</title>
+  </programme>
+  <programme start="20261209220400 +0000" stop="20261209230500 +0000" channel="NationalGeographicWild.us">
+    <category lang="en">Animals</category>
+    <category lang="en">Reality</category>
+    <category lang="en">Series</category>
+    <credits>
+      <producer>James Felter</producer>
+      <producer>Erin Reuss</producer>
+    </credits>
+    <date>2014</date>
+    <desc lang="en">S04 E01 — Noah's Bark
+Downpour in Michigan forces a family to make a difficult decision about their dog; Charles tries to break cabin fever in the clinic.</desc>
+    <episode-num>S04 E01</episode-num>
+    <icon src="https://iptv-epg.org/images/vcO2uuqyPEf70BbBF6jj194hWiFzOtTCa9T8Sj0BCUniXrZmr0CCl5RmGxQXT8_MyzKvW4omtd6yn4Rh9YKnx6D7M6hDZ3J5-NBOX4XJUb8" />
+    <previously-shown />
+    <title lang="en">The Incredible Dr. Pol</title>
+  </programme>
+  <programme start="20261209220500 +0000" stop="20261210010500 +0000" channel="FXPacific.us">
+    <category lang="en">Romantic comedy</category>
+    <category lang="en">Movie</category>
+    <credits>
+      <director>Brett Ratner</director>
+      <producer>Marc Abraham</producer>
+      <producer>Tony Ludwig</producer>
+      <actor>Nicolas Cage</actor>
+      <actor>Téa Leoni</actor>
+      <actor>Don Cheadle</actor>
+      <actor>Jeremy Piven</actor>
+      <actor>Saul Rubinek</actor>
+      <actor>Josef Sommer</actor>
+      <actor>Makenzie Vega</actor>
+      <actor>Jake Milkovich</actor>
+      <actor>Ryan Milkovich</actor>
+      <actor>Lisa Thornhill</actor>
+      <actor>Harve Presnell</actor>
+      <actor>Mary Hurt</actor>
+    </credits>
+    <date>2000</date>
+    <desc lang="en">A Wall Street playboy wakes to find himself married to the college sweetheart he left in order to pursue a career 13 years earlier.</desc>
+    <icon src="https://iptv-epg.org/images/vCRIMMZx2MzA8ygIyqZYhH2AxcTR59OiFOXSxymidVfZvvDpVh6uic-mVNCVRX74pEEXMTlC5h8cW0XCaVjP1J57KPv_MJFCRlAK6gumhso" />
+    <title lang="en">The Family Man</title>
+  </programme>
+  <programme start="20261209220500 +0000" stop="20261210001500 +0000" channel="SkyCinemaComedy.uk">
+    <category lang="en">Film</category>
+    <category lang="en">Comedy</category>
+    <credits>
+      <director>Paul Feig</director>
+      <actor>Kristen Wiig</actor>
+      <actor>Maya Rudolph</actor>
+      <actor>Rose Byrne</actor>
+      <actor>Ellie Kemper</actor>
+      <actor>Wendi McLendon-Covey</actor>
+      <actor>Melissa McCarthy</actor>
+      <actor>Chris O'Dowd</actor>
+      <actor>Matt Lucas</actor>
+      <actor>Jill Clayburgh</actor>
+      <actor>Rebel Wilson</actor>
+      <producer>Judd Apatow</producer>
+      <producer>Clayton Townsend</producer>
+      <producer>Barry Mendel</producer>
+    </credits>
+    <date>2011</date>
+    <desc lang="en">Asked to be maid of honour, the best friend of a bride must suddenly face off with an alpha bridesmaid, a woman who clearly wants to take over her job and her best friend status.</desc>
+    <icon src="https://iptv-epg.org/images/i_53ABIKaAcUVwH3moCicRuUFE4MCjFwvtg_MVsPn7WojJTUMVAmRsa18vkAdOoUi0H6A74xlIfuJPzaULBXHX6rc1SAn4OpFAjclntrtZkeOqzju9Ydu9rdompED4tspZ_4dFSfRG8ZHzDYtPWIYNGum8DRxVzI1eacGH-C6SveWZWVstTkepHcShW8KbPO84d-orRDfvWghF9h9XRBbSGWmRSoei3zpWspJZiSv9PeERah30JyN9VU6U9ogAUf_JRvQbFyrTyWCAAkii_o97sjYbaV5MUNrdqyhIbZvwSeUW8NpS682m2wt1RZ0Rr17SZOsgo" />
+    <title lang="en">Bridesmaids</title>
+  </programme>
+  <programme start="20261209220500 +0000" stop="20261209230500 +0000" channel="SkyComedy.uk">
+    <category lang="en">Standup Comedy</category>
+    <credits>
+      <actor>Ellie Taylor</actor>
+    </credits>
+    <desc lang="en">Comedian, presenter and actor Ellie Taylor performs at the Bloomsbury Theatre, covering everything from how to keep the spark alive in marriage to her stint on 'Strictly'.</desc>
+    <icon src="https://iptv-epg.org/images/AqrDLxIbG0wAOwT8mtf6xjlzjCmOkdcyL5QFONxi_rCZrhSJ9YJo3ih12WqiVn5tF5xUF6YCVmiPNICdpTvsumRUkOp39E0rCnRUKTUTF6561MO44CDfPeCZI1Ji-TytA9xRVtAwDiearCH9J2id6ofx3oYpnJ-hoB5z4fpmmVVXCtnRRiR5AcShc2Q2neWVkuZVBGhVuEbzBSynhITe5tuwr2sOuSue9ngxAuNxrsKIinSJ0lm53k_RZoswDwRzUpFb9T3k3LJzXNEjlzkig9pXKX75oXMbNxU3254ZcYre2LlR3i-Ten_RuqEg0r8uXkIkJqucsYNLQcLj_QsmGLU" />
+    <title lang="en">Ellie Taylor: Palavering!</title>
+  </programme>
+  <programme start="20261209220800 +0000" stop="20261210000000 +0000" channel="HBOHits.us">
+    <category lang="en">Horror</category>
+    <category lang="en">Thriller</category>
+    <category lang="en">Movie</category>
+    <credits>
+      <director>Michael Chaves</director>
+      <producer>James Wan</producer>
+      <producer>Peter Safran</producer>
+      <actor>Patrick Wilson</actor>
+      <actor>Vera Farmiga</actor>
+      <actor>Ruairi O'Connor</actor>
+      <actor>Sarah Hook</actor>
+      <actor>Julian Hilliard</actor>
+      <actor>John Noble</actor>
+      <actor>Eugenie Bondurant</actor>
+      <actor>Shannon Kook</actor>
+      <actor>Ronnie Blevins</actor>
+      <actor>Keith Bolden</actor>
+      <actor>Steve Coulter</actor>
+      <actor>Vince Pisani</actor>
+    </credits>
+    <date>2021</date>
+    <desc lang="en">Paranormal investigators Ed and Lorraine Warren take on one of the most sensational cases of their careers when a young murder suspect claims demonic possession as his defense.</desc>
+    <icon src="https://iptv-epg.org/images/SwElLtv7QkEPmhq3FX8ng04et2l71FmC_HBHmN0O-V5sGoexQ_0Gi0kNtvci7GH5gldkNt2sZMxAseZAyUK5qlJbRAXy647sECJBEzfUClE" />
+    <title lang="en">The Conjuring: The Devil Made Me Do It</title>
+  </programme>
+  <programme start="20261209221000 +0000" stop="20261210003000 +0000" channel="ShowtimeNext.us">
+    <category lang="en">Historical drama</category>
+    <category lang="en">War</category>
+    <category lang="en">Movie</category>
+    <credits>
+      <director>Brett Smith</director>
+      <producer>A.J. Winslow</producer>
+      <producer>James Pidgeon</producer>
+      <actor>Gerran Howell</actor>
+      <actor>RJ Cyler</actor>
+      <actor>Ewen Bremner</actor>
+      <actor>Harrison Gilbertson</actor>
+      <actor>Carol Sutton</actor>
+      <actor>Steven Swadling</actor>
+      <actor>Afemo Omilami</actor>
+      <actor>Thomas Byrd</actor>
+      <actor>Mia Tucker</actor>
+    </credits>
+    <date>2022</date>
+    <desc lang="en">When Union soldier William runs from battle, he's taken to safety by a heroic young Black man. Kitch is part of a secret community of freed slaves running a section of the Underground Railroad, but a desperate slave catcher is on their trail.</desc>
+    <icon src="https://iptv-epg.org/images/v0B0_QSb8_R6aL4YNFWbnkTeyDkxff_NO95KXcP8l-CcUOwDx2ENQqHg6CD5b32TkR_46742vdCHBTCYJSpFQc31cr8T9P5g3tY4-M2EbPI" />
+    <title lang="en">Freedom's Path</title>
+  </programme>
+  <programme start="20261209221300 +0000" stop="20261209230300 +0000" channel="AMCPlus.us">
+    <category lang="en">Drama</category>
+    <category lang="en">Series</category>
+    <credits>
+      <producer>Anne Rice</producer>
+      <producer>Christopher Rice</producer>
+      <actor>Jacob Anderson</actor>
+      <actor>Sam Reid</actor>
+      <actor>Delainey Hayles</actor>
+      <actor>Eric Bogosian</actor>
+      <actor>Assad Zaman</actor>
+      <actor>Ben Daniels</actor>
+      <actor>Bailey Bass</actor>
+    </credits>
+    <desc lang="en">S02 E06 — Like the Light by Which God Made the World Before He Made Light
+Claudia asks Louis for a life-changing favor.</desc>
+    <episode-num>S02 E06</episode-num>
+    <icon src="https://iptv-epg.org/images/u1g0fiYFjkVnNOg_0Pl8U0yMxsv9PhjkprbWPMCtcVmnjU4j3AAnq2ApaT9qTy3eOigRKV8Hi4a75pHrwLYI-Vol-ebPi786daTW_pZ1f94" />
+    <previously-shown />
+    <title lang="en">Interview With the Vampire</title>
+  </programme>
+  <programme start="20261209221500 +0000" stop="20261209224500 +0000" channel="SkySportsF1.uk">
+    <category lang="en">Sports</category>
+    <category lang="en">Motorsport</category>
+    <credits>
+      <director>Ted Kravitz</director>
+    </credits>
+    <date>2026</date>
+    <desc lang="en">Abu Dhabi Grand Prix: Race
+Ted Kravitz is live following the Abu Dhabi Grand Prix, as he shares his thoughts on the race while gathering reaction from the paddock.</desc>
+    <icon src="https://iptv-epg.org/images/v9LTxJj-kAv-jvpOdceoBMRa46eHvboXGioJZjVIB2yG5hgUhjMxzptEsVh5NT-dfomMskDAItZw_byKCvP4zRkzEofgacEvSt4cZmaJB2sGl_Pwa6tySETP3XX8u8JC_IeRw0t1e3Npxl6ZwB8uHTbVJ8WITm_WJ3z98pva27AHfWkjWhzNcZDS4VkofWTD20eJ9TimvHL2aLnv17USDqpsA-IsjzHToKv9crzLmIRIAwhPSAPPwCVC99rw61UnytGFc-_5GvNYtL1Ixj9GpWCQnYcg0wVnGpEH7K02Gne8xXnFtPDMyi7uVSt2w9PybsvTg0c3" />
+    <title lang="en">Ted's Notebook</title>
   </programme>
 </tv>
