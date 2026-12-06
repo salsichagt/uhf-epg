@@ -9,6 +9,7 @@ CartoonNetwork.us
 CBSSportsNetwork.us
 CBSWest_KCBS.us
 CBSWTVY.us
+CBSWWL.us
 ChicagoSportsNetwork.us
 CinemaxActionPacific.us
 CinemaxClassicsPacific.us
