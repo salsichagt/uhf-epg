@@ -25,6 +25,7 @@ ESPNU.us
 FoxDeportes.us
 FOXWJBK.us
 FOXWNYW.us
+FOXWSVN.us
 Freeform.us
 FXMovies.us
 FXPacific.us
