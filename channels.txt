@@ -73,6 +73,7 @@ SkySportsFootball.uk
 SkySportsMainEventUHD.uk
 SkySportsMix.uk
 SkySportsPlus.uk
+SkySportsPremierLeague.uk
 SNY.us
 SpectrumSportsNetLADodgers.us
 SportsNetPittsburgh.us
