@@ -130,6 +130,7 @@ def main():
     window_start = now - timedelta(hours=PAST_HOURS)
     window_end = now + timedelta(days=FUTURE_DAYS)
 
+    previous = ET.parse(OUT_XML).getroot() if OUT_XML.exists() else ET.Element("tv")
     found_channels = {}
     programmes = []
     per_source = {}
@@ -137,7 +138,24 @@ def main():
     for suffix in suffixes:
         source_ids = {cid for cid in wanted if cid.lower().endswith("." + suffix)}
         url = SOURCE_BY_SUFFIX[suffix]
-        channels, shows = fetch_relevant(url, source_ids, window_start, window_end)
+        error = None
+        try:
+            channels, shows = fetch_relevant(url, source_ids, window_start, window_end)
+            if not channels or not shows:
+                raise ValueError("Empty source feed")
+        except Exception as exc:
+            error = str(exc)
+            print(f"Using cached {suffix} guide: {error}", flush=True)
+            channels = [copy.deepcopy(c) for c in previous.findall("channel") if c.get("id") in source_ids]
+            shows = []
+            for p in previous.findall("programme"):
+                if p.get("channel") not in source_ids:
+                    continue
+                start = parse_xmltv_time(p.get("start"))
+                stop = parse_xmltv_time(p.get("stop"))
+                if start and stop and stop >= window_start and start <= window_end:
+                    shows.append(copy.deepcopy(p))
+
 
         for channel in channels:
             found_channels[channel.get("id")] = channel
@@ -148,7 +166,13 @@ def main():
             "found_channels": len({c.get("id") for c in channels}),
             "programmes": len(shows),
             "source": url,
+            "mode": "cached" if error else "fresh",
+            "error": error,
+            "coverage_end_utc": max((parse_xmltv_time(p.get("stop")).isoformat() for p in shows if parse_xmltv_time(p.get("stop"))), default=None),
         }
+
+    if not any(s['mode'] == 'fresh' for s in per_source.values()):
+        raise SystemExit('All sources failed; preserving existing guide')
 
     tv = ET.Element(
         "tv",
@@ -183,6 +207,7 @@ def main():
         "epg_xml_bytes": OUT_XML.stat().st_size,
         "epg_gz_bytes": OUT_GZ.stat().st_size,
         "sources": per_source,
+        "degraded": any(s["mode"] == "cached" for s in per_source.values()),
     }
     STATUS.write_text(json.dumps(status, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(status, indent=2))
