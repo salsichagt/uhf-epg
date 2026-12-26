@@ -1,47 +1,47 @@
 {
-  "updated_utc": "2026-12-25T17:41:42.169798+00:00",
-  "requested_unique_channels": 93,
-  "found_channels": 92,
+  "updated_utc": "2026-12-26T00:17:36.113731+00:00",
+  "requested_unique_channels": 98,
+  "found_channels": 97,
   "missing_channels": [
     "ShowtimeFamilyZone.us"
   ],
-  "programmes": 4982,
-  "window_start_utc": "2026-12-25T09:41:42.169798+00:00",
-  "window_end_utc": "2026-12-28T17:41:42.169798+00:00",
-  "epg_xml_bytes": 4243453,
-  "epg_gz_bytes": 1379071,
+  "programmes": 6610,
+  "window_start_utc": "2026-12-25T16:17:36.113731+00:00",
+  "window_end_utc": "2026-12-29T00:17:36.113731+00:00",
+  "epg_xml_bytes": 5723948,
+  "epg_gz_bytes": 1686330,
   "sources": {
     "au": {
       "requested_channels": 2,
       "found_channels": 2,
-      "programmes": 119,
+      "programmes": 117,
       "source": "https://iptv-epg.org/files/epg-au.xml.gz",
       "mode": "fresh",
       "error": null,
-      "coverage_end_utc": "2026-12-28T19:00:00+00:00"
+      "coverage_end_utc": "2026-12-29T01:00:00+00:00"
     },
     "ca": {
-      "requested_channels": 1,
-      "found_channels": 1,
-      "programmes": 32,
+      "requested_channels": 6,
+      "found_channels": 6,
+      "programmes": 388,
       "source": "https://iptv-epg.org/files/epg-ca.xml.gz",
       "mode": "fresh",
       "error": null,
-      "coverage_end_utc": "2026-12-28T20:00:00+00:00"
+      "coverage_end_utc": "2026-12-29T02:00:00+00:00"
     },
     "mx": {
       "requested_channels": 1,
       "found_channels": 1,
-      "programmes": 159,
+      "programmes": 156,
       "source": "https://iptv-epg.org/files/epg-mx.xml.gz",
       "mode": "fresh",
       "error": null,
-      "coverage_end_utc": "2026-12-28T18:00:00+00:00"
+      "coverage_end_utc": "2026-12-29T00:32:00+00:00"
     },
     "uk": {
       "requested_channels": 24,
       "found_channels": 24,
-      "programmes": 1120,
+      "programmes": 976,
       "source": "https://iptv-epg.org/files/epg-gb.xml.gz",
       "mode": "cached",
       "error": "HTTP Error 404: Not Found",
@@ -50,11 +50,11 @@
     "us": {
       "requested_channels": 65,
       "found_channels": 64,
-      "programmes": 3552,
+      "programmes": 4973,
       "source": "https://iptv-epg.org/files/epg-us.xml.gz",
-      "mode": "cached",
-      "error": "Compressed file ended before the end-of-stream marker was reached",
-      "coverage_end_utc": "2026-12-27T20:00:00+00:00"
+      "mode": "fresh",
+      "error": null,
+      "coverage_end_utc": "2026-12-29T03:00:00+00:00"
     }
   },
   "degraded": true
