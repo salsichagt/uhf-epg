@@ -88,6 +88,11 @@ TNTSports2.uk
 TNTSports3.uk
 TNTSports4.uk
 TNTSportsUltimate.uk
+TSN1.ca
+TSN2.ca
+TSN3.ca
+TSN4.ca
+TSN5.ca
 UNIVERSO.us
 UnivisionKMEX.us
 USANetwork.us
