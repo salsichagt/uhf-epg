@@ -16,7 +16,7 @@ STATUS = ROOT / "status.json"
 
 SOURCE_BY_SUFFIX = {
     "us": "https://iptv-epg.org/files/epg-us.xml.gz",
-    "uk": "https://iptv-epg.org/files/epg-gb.xml.gz",
+    "uk": "https://iptv-epg.org/files/epg-uk.xml.gz",
     "ca": "https://iptv-epg.org/files/epg-ca.xml.gz",
     "mx": "https://iptv-epg.org/files/epg-mx.xml.gz",
     "au": "https://iptv-epg.org/files/epg-au.xml.gz",
