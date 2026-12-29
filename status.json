@@ -1,42 +1,42 @@
 {
-  "updated_utc": "2026-12-28T20:48:54.173943+00:00",
+  "updated_utc": "2026-12-29T17:59:28.103036+00:00",
   "requested_unique_channels": 98,
   "found_channels": 97,
   "missing_channels": [
     "ShowtimeFamilyZone.us"
   ],
-  "programmes": 5871,
-  "window_start_utc": "2026-12-28T12:48:54.173943+00:00",
-  "window_end_utc": "2026-12-31T20:48:54.173943+00:00",
-  "epg_xml_bytes": 4889414,
-  "epg_gz_bytes": 1257059,
+  "programmes": 5847,
+  "window_start_utc": "2026-12-29T09:59:28.103036+00:00",
+  "window_end_utc": "2027-01-01T17:59:28.103036+00:00",
+  "epg_xml_bytes": 4859486,
+  "epg_gz_bytes": 1249522,
   "sources": {
     "au": {
       "requested_channels": 2,
       "found_channels": 2,
-      "programmes": 115,
+      "programmes": 113,
       "source": "https://iptv-epg.org/files/epg-au.xml.gz",
       "mode": "fresh",
       "error": null,
-      "coverage_end_utc": "2027-01-01T00:15:00+00:00"
+      "coverage_end_utc": "2027-01-01T20:40:00+00:00"
     },
     "ca": {
       "requested_channels": 6,
       "found_channels": 6,
-      "programmes": 441,
+      "programmes": 453,
       "source": "https://iptv-epg.org/files/epg-ca.xml.gz",
       "mode": "fresh",
       "error": null,
-      "coverage_end_utc": "2026-12-31T23:00:00+00:00"
+      "coverage_end_utc": "2027-01-01T20:30:00+00:00"
     },
     "mx": {
       "requested_channels": 1,
       "found_channels": 1,
-      "programmes": 181,
+      "programmes": 182,
       "source": "https://iptv-epg.org/files/epg-mx.xml.gz",
       "mode": "fresh",
       "error": null,
-      "coverage_end_utc": "2026-12-31T21:00:00+00:00"
+      "coverage_end_utc": "2027-01-01T18:01:00+00:00"
     },
     "uk": {
       "requested_channels": 24,
@@ -50,11 +50,11 @@
     "us": {
       "requested_channels": 65,
       "found_channels": 64,
-      "programmes": 5134,
+      "programmes": 5099,
       "source": "https://iptv-epg.org/files/epg-us.xml.gz",
       "mode": "fresh",
       "error": null,
-      "coverage_end_utc": "2027-01-01T00:15:00+00:00"
+      "coverage_end_utc": "2027-01-01T20:30:00+00:00"
     }
   },
   "degraded": true
