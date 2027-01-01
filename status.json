@@ -1,20 +1,20 @@
 {
-  "updated_utc": "2026-12-31T17:53:51.321954+00:00",
+  "updated_utc": "2027-01-01T17:55:11.723932+00:00",
   "requested_unique_channels": 98,
   "found_channels": 97,
   "missing_channels": [
     "ShowtimeFamilyZone.us"
   ],
-  "programmes": 7307,
-  "window_start_utc": "2026-12-31T09:53:51.321954+00:00",
-  "window_end_utc": "2027-01-03T17:53:51.321954+00:00",
-  "epg_xml_bytes": 6476864,
-  "epg_gz_bytes": 1993257,
+  "programmes": 7212,
+  "window_start_utc": "2027-01-01T09:55:11.723932+00:00",
+  "window_end_utc": "2027-01-04T17:55:11.723932+00:00",
+  "epg_xml_bytes": 6386483,
+  "epg_gz_bytes": 1958945,
   "sources": {
     "au": {
       "requested_channels": 2,
       "found_channels": 2,
-      "programmes": 79,
+      "programmes": 45,
       "source": "https://iptv-epg.org/files/epg-au.xml.gz",
       "mode": "fresh",
       "error": null,
@@ -23,39 +23,46 @@
     "ca": {
       "requested_channels": 6,
       "found_channels": 6,
-      "programmes": 419,
+      "programmes": 409,
       "source": "https://iptv-epg.org/files/epg-ca.xml.gz",
       "mode": "fresh",
       "error": null,
-      "coverage_end_utc": "2027-01-03T19:30:00+00:00"
+      "coverage_end_utc": "2027-01-04T20:00:00+00:00"
     },
     "mx": {
       "requested_channels": 1,
       "found_channels": 1,
-      "programmes": 169,
+      "programmes": 162,
       "source": "https://iptv-epg.org/files/epg-mx.xml.gz",
       "mode": "fresh",
       "error": null,
-      "coverage_end_utc": "2027-01-03T18:38:00+00:00"
+      "coverage_end_utc": "2027-01-04T18:00:00+00:00"
     },
     "uk": {
       "requested_channels": 24,
       "found_channels": 24,
-      "programmes": 1621,
+      "programmes": 1586,
       "source": "https://iptv-epg.org/files/epg-uk.xml.gz",
       "mode": "fresh",
       "error": null,
-      "coverage_end_utc": "2027-01-04T00:30:00+00:00"
+      "coverage_end_utc": "2027-01-04T20:00:00+00:00"
     },
     "us": {
       "requested_channels": 65,
       "found_channels": 64,
-      "programmes": 5019,
+      "programmes": 5010,
       "source": "https://iptv-epg.org/files/epg-us.xml.gz",
       "mode": "fresh",
       "error": null,
-      "coverage_end_utc": "2027-01-03T21:30:00+00:00"
+      "coverage_end_utc": "2027-01-04T20:30:00+00:00"
     }
+  },
+  "tsn_programmes": {
+    "TSN1.ca": 61,
+    "TSN2.ca": 100,
+    "TSN3.ca": 63,
+    "TSN4.ca": 74,
+    "TSN5.ca": 74
   },
   "degraded": false
 }
