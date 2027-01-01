@@ -182,6 +182,27 @@ def main():
         },
     )
 
+    tsn_counts = {}
+    for n in range(1, 6):
+        cid = f"TSN{n}.ca"
+        if cid not in wanted:
+            continue
+        channel = found_channels.get(cid)
+        count = sum(p.get("channel") == cid for p in programmes)
+        tsn_counts[cid] = count
+        if channel is None or not count:
+            print(f"::warning::Missing channel or listings for {cid}")
+        if channel is None:
+            continue
+        # Keep upstream names and avoid accumulating aliases on cached builds.
+        for name in (f"TSN{n}", f"TSN {n}"):
+            for old in channel.findall("display-name"):
+                if old.text == name:
+                    channel.remove(old)
+            alias = ET.Element("display-name")
+            alias.text = name
+            channel.insert(0, alias)
+
     for channel_id in sorted(found_channels):
         tv.append(found_channels[channel_id])
 
@@ -207,6 +228,7 @@ def main():
         "epg_xml_bytes": OUT_XML.stat().st_size,
         "epg_gz_bytes": OUT_GZ.stat().st_size,
         "sources": per_source,
+        "tsn_programmes": tsn_counts,
         "degraded": any(s["mode"] == "cached" for s in per_source.values()),
     }
     STATUS.write_text(json.dumps(status, indent=2) + "\n", encoding="utf-8")
